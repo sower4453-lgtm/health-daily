@@ -1,6 +1,284 @@
 {
- "updatedAt": "2026-11-28T04:27:16+00:00",
+ "updatedAt": "2026-11-29T03:25:16+00:00",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "d3e2695f45a01c66",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrOFFueUliRmR2Ym9JcXFRUEZwdHdoTnFjOWtKOUtKNkNJbTBYOXF4ZS1YT045OTVVR1hyUjlMUnBBamlwRk5HVVY3SHhTMkI5MUlsWWdmM0VkNEk2ZUNLeGpaRDZ0UHNVcU5N0gFwQVVfeXFMUExTVkJITGpwUndReURFeHA0Z2ZRSm1QNVJULWdoMXBOMzhkX0ZRZlA0azlRbU9RZDhtN296YlVlNmtHWTJUU1JRTWY5d1NyWUhBQVhBNFBjcGR0ckpWWXlwaGI2a016ejBDVW9EbDUxUg?oc=5",
+     "title": "'자정~새벽 4시' 일하면 사이잠·추가휴식…노사정, 첫 야간노동 권고안 - 머니투데이",
+     "summary": "노사정이 자정부터 새벽 4시 사이의 초심야 노동에 대해 추가 휴식과 사이잠을 권고하는 첫 야간노동 보호 가이드라인을 마련했습니다.",
+     "point": "야간작업 근로자의 건강보호 가이드라인 개편 내용을 확인하고 사내 야간 근무 체계 및 휴식 제도를 점검하세요.",
+     "tags": [
+      "야간노동",
+      "근로자건강",
+      "노사정"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "c4c2e81f7076acc8",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LZEJrODBZLWFsbWY1SVNieWo4OVpDRlFGY0Y1VUNyaXV3dEtnZVU4VE5sQnl2el80WlZBeTJPODBZTE1lSkRLXzB2YkFQNk1GZURiSXZ3ZHZGYTAt?oc=5",
+     "title": "0~4시 '초심야' 일하면 더 쉰다…노사정 첫 야간노동 보호 가이드",
+     "summary": "자정부터 새벽 4시 사이의 초심야 근무에 대해 추가 휴식 시간을 부여하는 노사정의 첫 야간노동 보호 가이드가 발표되었습니다.",
+     "point": "초심야 근무 근로자의 휴게 시간과 건강보호 조치가 강화됨에 따라 사업장 내 교대근무 운영 방식을 검토하세요.",
+     "tags": [
+      "야간노동",
+      "휴게시간",
+      "노동정책"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "42d4135d5e963c1b",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vR2dnd09TOWFEemliYzVHT1FCMjhEQ2c3V0R2ZXhQZERxc3RPbTJWdFprbUR2MWR0VDAtdnpKdVNfY293X0ZjLVFsbzhOVkxGVF94cE1sVTRwTmk4bnJZVHZNVQ?oc=5",
+     "title": "자정~새벽 4시 더 쉬고, 야간근무는 3일 이하로…정부 가이드 마련",
+     "summary": "정부가 자정~새벽 4시 근무 시 추가 휴식을 보장하고 야간근무를 3일 이하로 권고하는 야간노동 보호 가이드를 마련했습니다.",
+     "point": "야간작업 특화 건강장해 예방 가이드에 맞춰 현업 야간 근무자의 휴식 및 교대 일정을 조정하세요.",
+     "tags": [
+      "야간노동",
+      "정부정책",
+      "근로조건"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "e0c3f8c5be944c1b",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03WDR5Vm05WUtpS1BTeXBvb2lLaU9CUGFPdUcxbU9aUkFuY213alNlQk5XcWRLSzZRSVFmMWVFSF9EdWl4OHlwUEVkb25EVVNVX09TYVpPYWtfbzBKN1M4UA?oc=5",
+     "title": "나흘 연속 야간근무하면 사업주 제재? 새벽배송 기사는?[일문일답]",
+     "summary": "나흘 연속 야간근무 제한 등 새롭게 도입되는 야간노동 보호 가이드라인의 주요 내용과 적용 방식에 대한 질의응답이 공개되었습니다.",
+     "point": "연속 야간근무 제한 권고에 따라 교대제 근로자의 스케줄 관리와 건강 장해 예방 대책을 확인하세요.",
+     "tags": [
+      "야간근무",
+      "교대제",
+      "근로자건강"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "cd227c2a2e138078",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMkZNc3BsZDExSGxDUmRBeHpISVdCbWRJQl8xRTlvNnNIOTNTTnA2NTZ1UmNQWmx1ZGdXNE5VZGZnc0NOX3BDVjdUOVlOdHBsWWtpZHpGWVZjTFZocHNqTTJsTHVLMkNyd1JONi1obGc2X0NTMFZTMHBEMWozOVhOdDNsbENEMmpQbHBiTTRma3dHaUYyLVZRRllYcjRpcHVmMjBLenNqS2RkZEFCOG91eFdaZkRxb2hjS00yR1RDQVhaZTVMRjNPSmJ4andrcUZ3TUZKWUwyaWtLeXBkemJ0WHBrVEtUaFZyMkVoMTlpcUR3Yzhoblo5LS01bm84S2pXU0NzZEFXcEEtYVdtQ2ZXQmRDMjB2dXc?oc=5",
+     "title": "새벽배송 밤샘 노동에 제동…초심야 근무 줄이면 내년부터 재정지원",
+     "summary": "초심야 노동 강도를 줄이는 사업장을 대상으로 내년부터 재정 지원이 이루어지는 등 야간 노동에 대한 제도가 개선됩니다.",
+     "point": "초심야 근무 감축 기업 대상 정부 지원 사업을 확인하고 사업장 제도 개선에 활용하세요.",
+     "tags": [
+      "야간노동",
+      "정부지원",
+      "재정지원"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "21a45bee1540cc14",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKRk9ncU1aS1Q0MzQwQktNS1ZtZ2Y2OXNPckl0NE5aZW5MSTlSVWRkOHNXVVR5VmZrUENZRkQ4NkF6ODJJMUwzU2hfdzJDdjc2VUQ4cQ?oc=5",
+     "title": "'0~4시 근무시' 사이잠ㆍ휴가 권고⋯야간노동 줄이면 20만원 추가 지원",
+     "summary": "0시부터 4시 사이 근무 시 사이잠과 휴가를 권고하며 야간노동을 줄이는 사업장에 추가 지원금을 지급하는 방안이 추진됩니다.",
+     "point": "야간근로 단축 시 주어지는 지원 혜택을 파악하여 사내 근무 환경 개선 계획에 반영하세요.",
+     "tags": [
+      "야간노동",
+      "지원금",
+      "근로자휴식"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "5578c96c674d216d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsVWNaT1JOamd5OS1LMWpaMXdrX29hbGJ4cmFoOF9mWE5QcUszQ3A5U0ZXcl9rbFNnMDNXVnJNMXlrSUdMRGZkNHpwZFVYdw?oc=5",
+     "title": "정부, 새벽 0~4시 '초심야노동' 특별 관리…노동시간 단축 사업장 지원",
+     "summary": "정부가 새벽 시간대인 초심야 노동을 특별 관리하며 노동시간 단축을 추진하는 사업장에 대한 지원을 강화합니다.",
+     "point": "야간작업이 있는 사업장에서는 교대근무 개편 및 노동시간 단축 관련 정부 지원 정책을 확인해 보세요.",
+     "tags": [
+      "초심야노동",
+      "야간작업",
+      "노동시간단축"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "ab4be86b944241c8",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdFhWa1AtN2ZFTnZjNFNuTWlBeHk4R2JMckxGUjl3Q2VRY29yZ2txbVZwMWFJckM4SWRKd0ZuT01Od2g2NmNsTzkyWWdGb1pxbjlxTUhEYlo0VknSAWBBVV95cUxOVlRZTVd1LVFrMFpoQTd0RTgyUktvZXE0MlFYeHM5bHYwRzI5elVVczZ4cWJRTFUxTk9jZEJhalB3clhjZTRBeVFlNFZOa0NKUk5tbWJUOU05c3dpMnJlUkw?oc=5",
+     "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나",
+     "summary": "초심야 근로자에 대한 추가 휴식 권고가 논의되면서 향후 물류 및 새벽배송 등 관련 업계의 근로환경 변화가 예상됩니다.",
+     "point": "심야 근로자의 건강보호와 피로도 관리를 위한 추가 휴식 부여 방안을 미리 검토하세요.",
+     "tags": [
+      "야간근로",
+      "휴식시간",
+      "건강보호"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "ad24c842d7534638",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-11-29",
+     "source": "로톡",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11T0VrR0pWMl9pdmtXWTR3aDI2YUxZdHphVUJJaW00eDU3cGNoQnhXLVFuYW9HVHUyaElOX0R3U0p3NHVyWVI3VWh1N3ZhUkk?oc=5",
+     "title": "산재 은폐와 해고 협박, 형사책임 확인",
+     "summary": "산업재해 은폐와 해고 협박 행위에 대해 엄중한 형사책임이 인정되었습니다.",
+     "point": "사업장 내 산업재해 발생 시 은폐를 시도하지 않고 즉시 보고 및 대처하는 체계를 유지하세요.",
+     "tags": [
+      "산재은폐",
+      "법적책임",
+      "산업안전보건"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "6594677b5ad333c7",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-28",
+     "source": "헤럴드경제 미주판",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85aHhVLXdtdVlfelNoYUR0Z1Q5NlEwMXlPUVpUQ0NISWM3YlhwXzFWNFFaZm9rQWlpOV9JN1l1SkJKdWViQXY1VDdpUkd5UkNhczVCZVIxX09kSEFBcWx6ag?oc=5",
+     "title": "[Q&A] 새벽 2시에 일하면 더 쉴 수 있나…야간노동 가이드 문답",
+     "summary": "새벽 시간대 근무 시 추가 휴식 여부 등 새롭게 시행되는 야간노동 가이드라인의 세부 사항을 문답 형식으로 정리했습니다.",
+     "point": "야간노동 가이드라인 관련 현장 적용 시 궁금증을 해소하고 보건 관리 지침에 참고하세요.",
+     "tags": [
+      "야간노동",
+      "가이드라인",
+      "QA"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "e2f10d3c149f8ed3",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-28",
+     "source": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QNDlXcTFZQmpUYkZYTlg4MFRoVXlXNzZnaUZEWGc4NGlERjgyZUw5YlRmZGs0TkJaX3lxazFpbkFsMmNHRUZ4MUM3Tk42cTJtYlhJ?oc=5",
+     "title": "연속 야간근무 3일 이하로 제한된다고? 고용노동부 권고안 내용 총정리 🌙",
+     "summary": "고용노동부가 연속 야간근무를 3일 이하로 제한하는 내용을 담은 권고안을 발표했습니다.",
+     "point": "교대근무제를 운영하는 사업장에서는 야간근무 연속 일수 제한 권고안에 맞춰 근무표 편성을 점검하세요.",
+     "tags": [
+      "야간근무",
+      "교대근무",
+      "고용노동부권고"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "e9b3ec4e93c0e9e1",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-11-29",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYTBTVDRpUXo0a3c2NHhtU0xBQ3F3RE9GWERYQldoT241Z0RWXzhPZC1DZ2pMYld1djBpbnZqY3l2bEhrTlp6NUhLSVBEOUl0cTQ0dWNVcWFjQ2FudXZpa9IBeEFVX3lxTFBONmVOR3B1RHdlU3NmekpXQjVNR2NOZk9DOGVNZ21Yc2dQNWt1YktQZW82TWNzRTZMSzBGR01XcFBYMWNTTHdUVTdwU1prMlRvOVl0eHRlc3hiY2w5Y21EdXZXWVdDZEJCcHc5VUZYUTlfeTBWUGx2UA?oc=5",
+     "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
+     "summary": "근로복지공단이 업무상 질병 처리 기간을 대폭 단축하여 조직혁신대상을 수상했습니다.",
+     "point": "산재 신청 및 업무상 질병 조사 과정의 처리 기간 단축 동향을 참고하세요.",
+     "tags": [
+      "근로복지공단",
+      "업무상질병",
+      "산재"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "26ca4b098b2fcaa9",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-11-29",
+     "source": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5OWFDcmVxS0ZlQ0xyVUVsWVozZnRucU91MUt5a1FSOHFFWWNQU0xraTdLOEZ2c1ZvMzQ3aVRkN2N1b1dQZTl2akc2LS1Ba2I0RE5PUTNn?oc=5",
+     "title": "근로복지공단, 업무상 질병 처리기간 57.5일 단축…조직혁신대상 ‘대상’",
+     "summary": "근로복지공단의 업무상 질병 처리 기간이 단축되면서 산재 처리 절차가 신속해졌습니다.",
+     "point": "질병 진단 및 산재 승인 절차 진행 시 단축된 처리 기간을 참고 업무에 활용하세요.",
+     "tags": [
+      "근로복지공단",
+      "산재처리",
+      "업무상질병"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "3494ebdc666cde3e",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-11-29",
+     "source": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWWtmeFp3MzdKZzhHRVk3Z09OeGpZcHFQcVlwNXQtN2FkVnQtOTJaZXVFZGJHRHI1dnlQRDhXLTB0aWZGd2VxX1hoTzZNbV9iSjZ4U3dLbXktQdIBWEFVX3lxTE1GVkw2TnlXYVZwNVJsdThnTXg3RVdOTFp0SXVmUEZ2UjRnaFQwY0s1ek1BMzFyeWNiblppMW9PTkVaU2ctVEswWXlTcGJTS3QtSU90eER6NnA?oc=5",
+     "title": "근복, 한국조직학회 조직혁신대상 대상…질병 처리기간 단축 인정",
+     "summary": "근로복지공단이 질병 처리 기간 단축 성과를 인정받아 한국조직학회 조직혁신대상을 받았습니다.",
+     "point": "업무상 질병 판정 및 산재 업무 처리 흐름의 변화를 파악해 두세요.",
+     "tags": [
+      "근로복지공단",
+      "산재",
+      "업무상질병"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "8bdd132bbc1240b2",
+     "cat": "info",
+     "imp": 1,
+     "date": "2026-11-28",
+     "source": "안전정보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSDJHZkV1ZHZ1cEtlMjJQSUhnZzFjVmJKQ3h4MjJucVk0TkxGMjNpN0lOeGcxcnc2Wm5yN3JCNHl2TTNpN05LSkNLRmY3a0VRczNRS0wydmE3SUljQ29qY0JBcFQxYjRTb19R?oc=5",
+     "title": "2026년 산업안전보건 10대 뉴스",
+     "summary": "한 해 동안 산업안전보건 분야에서 주목받은 주요 10대 뉴스가 정리되어 발표되었습니다.",
+     "point": "올해의 주요 산업안전보건 이슈를 파악하여 내년도 사업장 보건관리 계획 수립에 참고하세요.",
+     "tags": [
+      "산업안전보건",
+      "10대뉴스",
+      "동향"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    },
+    {
+     "id": "91c3173f9245b241",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-11-28",
+     "source": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRG84bXZ0MGFacjRXcXQ2aWNmTWRYb1F2b2ItV1I5OHRJckNkU1V2MGlPMTdNRUZLd0puWTFneFBRaUJZd2ctTmhmZ1Y3R1FKSHNKSDJiWkk0UU1fbE9XcTFoQk54SFA4WjZqLVB0c2VHWlhfQkF6cG5pWHI?oc=5",
+     "title": "안전보건공단 경남지역본부, 고객응대근로자 보호 캠페인…존중문화 확산",
+     "summary": "안전보건공단 경남지역본부가 고객응대근로자 보호를 위한 캠페인을 전개하며 존중 문화 확산에 나섰습니다.",
+     "point": "감정노동자 및 고객응대근로자 보호를 위한 사내 캠페인 및 대응 지침을 점검하세요.",
+     "tags": [
+      "경남",
+      "고객응대근로자",
+      "감정노동"
+     ],
+     "addedAt": "2026-11-29T03:25:16+00:00"
+    }
+   ],
+   "updatedAt": "2026-11-29T03:25:16+00:00"
+  },
   {
    "date": "2026-11-28",
    "items": [
