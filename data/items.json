@@ -1,6 +1,516 @@
 {
- "updatedAt": "2026-11-29T03:25:16+00:00",
+ "updatedAt": "2026-12-01T11:29:56+00:00",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "282b496bfbda2a6c",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-01",
+     "source": "정보통신신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVkVhY2pDX3JiQ2xKLWUzZlJELWwzNmNHUUJWZEstaWtweUx4akpiLVRIb1J4MWlyRndROHJxTi0wY0FjOEliYk5GZkJPQ2RRcUpsR0dPcHhVVEJKazRrQjdoVXVmUWE00gFsQVVfeXFMTWxZYTlOOVowd21PZ05XcjQzYzlJM1pkZVFQdXpkd2xMdVRTanNpNEh1S0JPaGxhbnU4Q3YzOWtSMDVCaVpHZmFBY0FUOFdSYWFQSlR0VEtTdmMyYTlRZnRQaklVQ2xOMkdiWWhq?oc=5",
+     "title": "내년 4월 안전보건 현황 첫 공시…사업주 관심집중",
+     "summary": "내년 4월 처음으로 안전보건 현황 공시가 시행됨에 따라 사업주들의 관심이 집중되고 있습니다.",
+     "point": "사내 안전보건 현황 공시 제도에 대비하여 관련 지표와 데이터를 사전 점검합니다.",
+     "tags": [
+      "안전보건공시",
+      "규제",
+      "사업주"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "19e9868f54d2a3ba",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-01",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16TjRob3pudzNLYThsVTBtRUxqUVdZNlFXQTRUN0ZKQkF0cXl4Rk9vQTJaYVFRUWhSbEU4dmJzU1ljbDB5eFhKcEs0SWpUaGdiQ0dGNWZuWGxTbkkwLTlwX2c2UkphSUFCeWtfNmZXVQ?oc=5",
+     "title": "연속 야간근로 3일 이하 권고안 발표 예정…초심야 보호조치도 포함",
+     "summary": "연속 야간근로를 3일 이하로 제한하고 초심야 보호조치를 담은 권고안이 발표될 예정입니다.",
+     "point": "야간작업이 포함된 교대근로자의 건강보호 및 야간근로 운영 방안을 사전에 점검하세요.",
+     "tags": [
+      "야간근로",
+      "근로자건강보호",
+      "정책동향"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "0b5b6edea7e4c9cf",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-01",
+     "source": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CdFBMdzNodlJtbk14WGkwaUVBSlhyZVB5QmY1Y3FPaTlpTGUtdGFUOTZ6X0lJa0pZMmNtRXhXQVVQQkhiMmVSVy04am5saF9CZklaVk0wdDB1T2F2dkU3YjI4NEFZWGhsMHRWRzhHaVhvdEHSAXNBVV95cUxOQnRQTHczaHZSbW5NeFhpMGlFQUpYcmVQeUJmNWNxT2k5aUxlLXRhVDk2el9JSWtKWTJjbUV4V0FVUEJIYjJlUlctOGpubGhfQmZJWlZNMHQwdU9hdnZFN2IyODRBWVhobDB0Vkc4R2lYb3RB?oc=5",
+     "title": "정부, 사망사고 없어도 '화재·폭발원인' 직권 조사 한다",
+     "summary": "정부가 사망 사고가 발생하지 않더라도 화재나 폭발 사고 발생 시 원인을 직접 조사하기로 했습니다.",
+     "point": "사업장 내 화재 및 폭발 위험 물질 취급 공정에 대한 사전 점검과 예방 조치를 더욱 강화해야 합니다.",
+     "tags": [
+      "화재폭발",
+      "정부조사",
+      "안전규제"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "c815a74ca3f9bb05",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfYU5hWU16N1JKZEExRW9lRTBNMHoyY3duT2ZDSlppd2RFZ2MyU2pSc3V1MWxhamVybTV2c0M3NDRseDNWYWlDa0NlWDJNcG82cThaeHFZMnk4YWxwMkp4bTdZV01BSWNjLU1OSUR2WXE?oc=5",
+     "title": "[첫 야간노동 건강보호 가이드라인] 정부, 연속 야간근무 ‘3일 이하’ 제한 권고",
+     "summary": "정부가 최초의 야간노동 건강보호 가이드라인을 통해 연속 야간근무를 3일 이하로 제한할 것을 권고했습니다.",
+     "point": "교대근무자 편성 시 연속 야간근무 제한 권고사항을 반영합니다.",
+     "tags": [
+      "야간노동",
+      "가이드라인",
+      "연속근무"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "bf9d5d26ecb46573",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "간호사신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05RjA5N2JhOE84S2VZQmFacHpuTWJ2WG1EODFaQzZVanJnXzhqWUJVbmdmLXJ3MXFNR2I5bzdmVzZRQXF2d21mVUNDaGprVk1KaHlSRGpFM0FmcnItTWU2SUFHbThvN2dwRlh4QjFR?oc=5",
+     "title": "간호사 연속 야간근무 3일 이하·휴식 48시간 이상…정부, 병원에 '권고'",
+     "summary": "정부가 연속 야간근무를 제한하고 충분한 휴식을 보장하도록 권고 지침을 발표했습니다.",
+     "point": "교대근무자의 야간근무 스케줄과 휴식 시간을 정부 권고 기준에 맞춰 재정비하세요.",
+     "tags": [
+      "야간노동",
+      "교대근무",
+      "휴식권"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "5246a25d11f8af86",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "한국방송뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yeW0yUGtZY0JEeFNDOGQwalUwVzhLOTc4U3kyR0xsN0tMQ2thTkFTSkVpTTJqelRHWk5YbWlyODlITV9VMFVUOUxpampRN2tYcnFJRGVjeUlueFFvZHc?oc=5",
+     "title": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호",
+     "summary": "야간노동자의 건강보호를 위한 첫 가이드라인이 마련되어 초심야 시간대 보호가 강화됩니다.",
+     "point": "야간작업 특화 건강검진 및 초심야 시간대 휴게실 운영 실태를 점검하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "가이드라인"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "474d8149d8e65980",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "한국공공정책신문",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sckR0bE5jV2xsMnJBWi1teERYeWpTdC1mUmc3WUVwZWphSTRkWHVTWDNFcjY4OGFqd2FUejhnSDRfWTA?oc=5",
+     "title": "새벽 4시까지 일한 사람에게…노사정이 만든 첫 야간노동 건강 기준",
+     "summary": "노사정이 협력하여 야간노동자의 건강을 보호하기 위한 최초의 기준을 마련했습니다.",
+     "point": "새로운 야간노동 건강 기준에 따라 사내 교대근무 및 휴게 관리 규정을 개정하세요.",
+     "tags": [
+      "야간노동",
+      "노사정",
+      "건강기준"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "8118a0f31a9e3ba0",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hbExwUDhFTWFyRm4ycW1xcnM5bXRqYnJSTF91WWRVZmtXMmQwRlRmMzdTNVA3VlZRUDdpTnpiamx3S1VTOG0zUGYtem9ET29tY25idnk5S3BmckxrbVB1VNIBYEFVX3lxTE9hbExwUDhFTWFyRm4ycW1xcnM5bXRqYnJSTF91WWRVZmtXMmQwRlRmMzdTNVA3VlZRUDdpTnpiamx3S1VTOG0zUGYtem9ET29tY25idnk5S3BmckxrbVB1VA?oc=5",
+     "title": "LGU+서 지난해 근로자 사망 사고…산재 인정돼 중대재해 공시",
+     "summary": "작년에 발생한 근로자 사망 사고가 산재로 인정되어 중대재해로 공시되었습니다.",
+     "point": "유사 공정에서 발생할 수 있는 위험 요인을 재점검하고 재발 방지 대책을 수립하세요.",
+     "tags": [
+      "중대재해",
+      "산재인정",
+      "사망사고"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "e1e31386ec1527b6",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "비즈중앙",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93X1IxVlZIdjB2V1Y1OGFQZGNENUoycnNmODZsSGJOdnlyaGxZZ1dxT3dreU14THdBVWhxWERNRUVNZkpYRndnYkZ5dlp6ck9WSEFLdENROVRqbUUzLXhLQXZxNXJfaExtT1FXOHNKOEw?oc=5",
+     "title": "LG유플러스 평촌2센터 직원 사망, ‘업무상 질병’ 산재 인정…중대재해 공시",
+     "summary": "사업장 센터 직원 사망 건이 업무상 질병으로 산재 승인되어 중대재해로 공시되었습니다.",
+     "point": "뇌심혈관계 질환 등 업무상 질병 예방을 위한 건강 상담 및 유해인자 관리를 철저히 하세요.",
+     "tags": [
+      "중대재해",
+      "업무상질병",
+      "산재승인"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "1e0438848debc18d",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83eVkyd3czZWVoY0VvTGItdVlzc2dtWTFmanlUYkZLV0NlZjlONUVrMjV3aFVVdFBsR0RBU0pXZ0duMFJ0anFENi04Q0JfZw?oc=5",
+     "title": "LG유플러스 평촌2센터 사망사고 산재 인정…1년만에 중대재해 공시",
+     "summary": "근로자 사망사고가 산재로 최종 인정됨에 따라 1년 만에 중대재해로 공시되었습니다.",
+     "point": "장기 미결 산재 신청 건에 대한 동향을 파악하고 사내 안전보건 관리체계를 보완하세요.",
+     "tags": [
+      "중대재해",
+      "산재인정",
+      "사망사고"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "c67106d12a2673f3",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZkJpeERVMUh5NTFvVWNraVRORFFFX2VEbnh2Z25vVTZJaU9WZTRlU19FcFlNRU4tSVBsUEROTjEtSExRLXdGRmdfckt3ODJWLUtkUHpNcUxuRlpqMTR2ZVRoQ2Y?oc=5",
+     "title": "LG유플러스, 평촌2센터 근로자 사망 산재 인정…중대재해 공시",
+     "summary": "근로자 사망에 대해 산재가 인정되면서 중대재해로 공시되었습니다.",
+     "point": "유해위험요인 파악 및 개선 절차가 현장에서 실효성 있게 작동하는지 확인하세요.",
+     "tags": [
+      "중대재해",
+      "산재인정",
+      "공시"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "c018a3ab84df4aee",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "지이코노미",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRy1wai1TNnF3ODZ0cmZBUkVxZjVsa183TlZzNi1qOHpqZkxwWU96dkFyZzZCc3Y2dGY2VXU4b1ItcVBQV0taQVU1NElNeUQ4Q2ZOWVJyWktQN3lVbnpENXh1ZVY?oc=5",
+     "title": "LG유플러스, 평촌2센터 직원 사망 산재 인정…1년 만에 중대재해 공시",
+     "summary": "직원 사망 사고가 산재로 인정되어 1년 만에 중대재해로 공시되었습니다.",
+     "point": "사업장 내 잠재 위험요소를 발굴하고 예방 대책을 다시 한번 점검하세요.",
+     "tags": [
+      "중대재해",
+      "산재인정",
+      "사망사고"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "84b43a384296436b",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "전기신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1ekFSQlVLNlhCRzlnWVJQMVowOTg5OFlxdlg3YUhCNDRkZGVVM2lKQkZvRXBlUXJPaWZ6WFhZMVRteXdVN0o5YzZDXzEtX2lSMFZsLW1SWGtBbXRIZzJEa3pSWURQX2ZwWXJQT0xWQXrSAXBBVV95cUxQNXpBUkJVSzZYQkc5Z1lSUDFaMDk4OThZcXZYN2FIQjQ0ZGRlVTNpSkJGb0VwZVFyT2lmelhYWTFUbXl3VTdKOWM2Q18xLV9pUjBWbC1tUlhrQW10SGcyRGt6UllEUF9mcFlyUE9MVkF6?oc=5",
+     "title": "야간노동 건강보호 첫 가이드라인 마련…사업장 자율관리체계 구축",
+     "summary": "정부가 야간노동자 건강보호를 위한 첫 가이드라인을 마련하여 사업장 자율관리체계 구축을 지원합니다.",
+     "point": "사업장 내 야간작업 자율 건강관리 체계를 구축하는 데 활용합니다.",
+     "tags": [
+      "야간노동",
+      "가이드라인",
+      "자율관리"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "b53c14b34e11137d",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkVzOTJ6cWdSdjZpZ3lGQkRDYVFJbFhvRkdyNkZVNEp3MExoOWxwYnB6al9NcFJNaVRKTURZSVR5dkxLLUhmOXhITm0xMzFZSVNsZE9ld2otSldMUmNRZzhSNlZQYnRJckxDWXVUNWpEaGFrVGk2aGs0azZPeEdPcnRB?oc=5",
+     "title": "노동부 \"연속 야간근무 관리하고, 초심야엔 더 쉬게 하라\" 권고",
+     "summary": "고용노동부가 연속 야간근무 관리와 초심야 시간대 휴식을 권고하는 가이드라인을 마련했습니다.",
+     "point": "교대제 근로자의 야간근무 연속 횟수를 점검하고 0~4시 초심야 휴게 여건을 보완하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "가이드라인"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "7d7d5522d793ae96",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4X2xOcVZIYXRwcDkxMW9ack1ISXFoaWNBQ0U5RTVSZ3dCN1NsS2hZczgwMjR0Rm5DLS10dWpFVWFQUmZHRVZMcmp0bXhKWEYwdU1rQdIBVEFVX3lxTFA4X2xOcVZIYXRwcDkxMW9ack1ISXFoaWNBQ0U5RTVSZ3dCN1NsS2hZczgwMjR0Rm5DLS10dWpFVWFQUmZHRVZMcmp0bXhKWEYwdU1rQQ?oc=5",
+     "title": "정부, ‘0~4시 초심야’ 근로자 사이잠 보장 첫 권고",
+     "summary": "정부가 0시부터 4시 사이의 초심야 시간대에 근로자의 수면 및 휴식을 보장하도록 첫 권고를 내렸습니다.",
+     "point": "심야 야간작업 사업장의 교대제 및 휴게 시간 운영 방안을 검토하세요.",
+     "tags": [
+      "야간노동",
+      "초심야",
+      "휴식보장"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "0550ea5b1c438ac7",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "스페셜경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1peU5qZVZfaFhSSnExWDdoZmxYTVpVdHFHYjl2Y25mOXpQUWRlcU5YclVQMmJ0WVpWTm5aUm1hM3hvRnlEeER1MmhQaWhMXzdYRy1RNzdhY2JoY0JxRmhNazl0UnJqdE95dFo4Wg?oc=5",
+     "title": "정부, 야간노동 건강보호 첫 지침…연속근무 관리",
+     "summary": "정부가 연속 야간근무 관리를 골자로 한 첫 야간노동 건강보호 지침을 발표했습니다.",
+     "point": "야간작업 특검 대상자 관리 및 연속 야간근무 제한 지침을 현장에 적용하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "지침"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "ab4848e31ae86f01",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "인천뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNlN2cDlIV1F3NXkwZVhNTl9xU0JnME5vNWZzSFVod3c2Y2c2bmhrMkExd0dFVlJNd21UbEZ2VVhxM2tpdl9DNW9mRWZKbWxiRUwyMlo0cFRZUldETmVLVGw4X0Fzekt6UUJKSWRR?oc=5",
+     "title": "인천공항 노동자, ‘야간노동자 건강 보호 방안 환영...박남춘 사장과의 직접 소통 기대",
+     "summary": "인천공항 노동자들이 정부의 야간노동 대책 발표에 환영의 뜻을 밝히며 사장과의 직접 소통을 기대하고 있습니다.",
+     "point": "야간작업 근로자의 건강 보호 및 소통 방안 마련 시 참고합니다.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "노동환경"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "d23f67698634040d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "경기일보",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hcWVuY0YwOHBsWmFaR29zX3FVSWhoanlBWjZnU3FIQVV3M2VEM3JxeDRTdFp1QzNLTFlCME9rMmxNOUhVRXBXdW5EcG9sLWRxVWt1MjJjOEdWZzA?oc=5",
+     "title": "“ 3조2교대 근무 방식 바뀔까?”...고용부 야간노동 대책 뒤 인천공항 노조 기대감 고조",
+     "summary": "고용노동부의 야간노동 대책 마련 이후 인천공항 노조를 중심으로 교대근무 방식 변경에 대한 기대감이 높아지고 있습니다.",
+     "point": "교대근무 및 야간작업 개편 동향을 모니터링합니다.",
+     "tags": [
+      "야간노동",
+      "교대근무",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "06e9ebd5df072ee2",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "물류신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PQUdNSzZqV3UwVFJXQi1WU0tqT0xma3ktRkE5WFRwYUY5YldhZk1ya0h0Z0czQWozdmVPSDJyUHhRNDh4eFp3X1VOb2Z3WW9odmxGWlhPNG5MY2J5S19XVUZSdThmUWRYd0dr?oc=5",
+     "title": "‘야간노동자 건강보호 가이드라인’, 물류기업이 알아야 할 주요 내용은?",
+     "summary": "정부가 마련한 최초의 야간노동자 건강보호 가이드라인의 주요 내용과 사업장 적용 방안을 다룹니다.",
+     "point": "신규 가이드라인에 따른 사내 야간작업 관리 지침 정비 여부를 검토합니다.",
+     "tags": [
+      "야간노동",
+      "가이드라인",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "077261701aeea682",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "인천투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzb3NMc1M2Nk1CeDUyMGE1SFRlRHlJWHV5R3FaZnpxdEdNRWlkazd2TE5hSVRhSFY3UmI2cWNjR2JPa0ttSG40M1RTMGdEdVVxV1NPMGNKOVo1SjF6SzBPdUtYNXFNMEJoNUhXdnRublk?oc=5",
+     "title": "정부 ‘야간노동 감축’ 권고, 인천공항 자회사 노조 “이틀 밤샘 멈춰야”",
+     "summary": "정부의 야간노동 감축 권고에 따라 노동계에서 이틀 연속 밤샘 근무의 중단을 요구하고 있습니다.",
+     "point": "연속 야간근무 편성을 줄이고 근로자 피로도를 관리합니다.",
+     "tags": [
+      "야간노동",
+      "근무체계",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "55ba4525aaaaa7a2",
+     "cat": "edu",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "타파인",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWTZ1aG1KVDVTcDVVRXVobW12TVhNOFRpVWVNMXI1Qzd6dDQtdzV3X1ZON3M3MGlYQzBCQ1BUQnUzS2dReTl0LWM5NmtzaC1TR2tkU1NCNGw?oc=5",
+     "title": "군산의료원, 건설안전협의체 회원사 안전·보건관리자 건강강좌…생활 속 건강관리 안내",
+     "summary": "의료원이 건설안전협의체 회원사 안전 및 보건관리자를 대상으로 생활 속 건강관리법 강좌를 진행합니다.",
+     "point": "보건관리자 직무 역량 강화를 위한 건강관리 강좌 및 프로그램에 참여합니다.",
+     "tags": [
+      "전북",
+      "보건관리자",
+      "건강강좌"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "152a48ce74abd4d5",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdkc0Vk0zU1BzVjlUWjhBeHBHa0g4bjhRU29qTWl6NHNwSEtBWi1uenB0Vm1MRnhBQlNhZHU3SFlFaV81YUNGZzVwT3ZnU1lHZEhPQXFB?oc=5",
+     "title": "삼성SDS, 근로자 건강증진 우수사업장 선정…AI 기반 건강관리 추진",
+     "summary": "삼성SDS가 인공지능 기술을 활용한 체계적인 건강관리 추진으로 고용노동부 근로자 건강증진 우수사업장에 선정되었습니다.",
+     "point": "사내 보건관리 시스템에 AI 기반의 건강증진 프로그램 도입 가능성을 검토해 보세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "근로자건강관리"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "85c690ec1eb437b4",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qWWZ3UHNzZ3EtaklaZjNFTE1GUFJsVEF6WFFESlR6UTdlN2xueE9tbFZtUEhfenQ1bVZzd3NWZTBReFBhZXNUUy1sZUZBMmpBR3dQandKdkYxbk9aTUl2SNIBeEFVX3lxTE5rTlhOY1R5aFpEQVUzejlCM1ZYYkdDTnk1RFh2Y3l4NHJzNl9WM1dSWGZFTmVHY3A5U0JZQ3Uzck9EMGJhLWphdUEtdEtoZlYxaVhXZ3Jrb2ZIUXNWVDdGNElmb0NOdzFycGhEM1l5ejhoMDVHN1k5Xw?oc=5",
+     "title": "삼성SDS, 직원 건강관리 잘했다…고용부 '우수사업장' 선정",
+     "summary": "직원 건강관리에 힘써온 삼성SDS가 고용노동부로부터 근로자 건강증진 우수사업장으로 지정되었습니다.",
+     "point": "고용노동부 건강증진 우수사업장 선정 기준과 우수 사례를 참고하여 사업장 보건관리에 활용하세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "e3879c048937a499",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vdUdteWV3OUVCanE3OWYzMktYZWJHX0pNRDZVWDV0dGRvQ3VnLUg4ZElpZ25Ic1UtdklYcXpUSmFoYWQ4SXotQktVMVdyT3lBUXdZekhJZEV0Z9IBWEFVX3lxTE5oUUFxSE85Y2t3djlXNjBsdHBpdExhaDlQRzlaX1JQYlpQajFHRjJWc3hYWk9aUl9lUjRpckFsYzNGVTRGZ3RPMGNVTlIzRG5fb1pfWEVpOEI?oc=5",
+     "title": "삼성SDS, 고용노동부 근로자 건강증진활동 우수사업장 선정",
+     "summary": "삼성SDS가 고용노동부로부터 근로자 건강증진활동 우수사업장으로 선정되는 성과를 거두었습니다.",
+     "point": "사내 건강증진 프로그램을 고도화하고 향후 우수사업장 인증 신청을 준비해 보세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "보건관리"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "44942c2bc0a9cb16",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "와이드경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MUktZTFJMZUc2MHRnMXljcFZhQmFFaDN6MW11dHB6T0FrSnM3bThkbE9CZEFwbmNKdWRnNGQ0NEx5Y25hc0RPUnB1TXhwQjZjRENWMnktOGZCMDQ2eC1GTFI3Z292ajlXVGltTw?oc=5",
+     "title": "삼성SDS, 고용부 ‘근로자 건강증진활동 우수사업장’ 선정…체계적 임직원 건강관리 인정",
+     "summary": "체계적인 임직원 건강관리 체계를 구축해 온 삼성SDS가 고용노동부 근로자 건강증진활동 우수사업장으로 선정되었습니다.",
+     "point": "사내 임직원 건강증진 활동 체계를 점검하고 우수사업장 제도를 벤치마킹하세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "임직원건강관리"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "3e124c76c4e1db68",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "뉴스인사이드",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mZXppTXBGZ01JWkJJdVI0dzJZM3JjMWl3REZMdmJMQlR5WmVQYnNSbnVGRV8ySlpHSUZ1Q2Y1Q3RCY21ta05xVWFGQ3VhQ25fLXRVdVJtak1MVmNLQThiOEZlVUk0c3hMTzFiUFVn?oc=5",
+     "title": "삼성SDS, 협력사 직원도 부속의원 이용…고용부 건강증진 우수사업장 선정",
+     "summary": "협력사 직원에게도 부속의원 이용을 개방하는 등 상생 건강관리를 실천한 삼성SDS가 고용노동부 건강증진 우수사업장에 선정되었습니다.",
+     "point": "사내 부속의원 및 보건시설을 협력업체 근로자까지 확대 운영하는 방안을 검토해 보세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "협력사상생"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "04596394c763d65c",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnlVY3doVVMtQzlJcE5MZnJncDdDNEFxRVlJZEN1QlZ0clN2d1pSNXFyWmd6WlA0c1NWVmhMS1ZuVVhWT2R2TE01SmJjNWcwb0FZWGpENHVsVDA3eFVTQVhHbkdzbEdxLWUtWk9ONkI4VVF3dlJpWVhFQTZ6OVJ4VQ?oc=5",
+     "title": "삼성SDS, 고용부 '근로자 건강증진활동 우수사업장' 선정",
+     "summary": "삼성SDS가 고용노동부 주관 근로자 건강증진활동 우수사업장에 이름을 올렸습니다.",
+     "point": "사업장 내 건강증진 프로그램 운영 실적을 확인하고 우수사업장 인증 제도를 살펴보세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "4f8f4ff0545b3dcf",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zSTRuSGpORl9OaWIteG5yVjRvXy1rbTEtMjBZamIyTlZTbnN5b0dlbXFRN3JZZ28wdEUyb2NISmtxalRXd3ZKS1d0V3NzZkJVQ0FPVA?oc=5",
+     "title": "삼성SDS, 고용노동부 ‘근로자 건강증진활동 우수사업장’ 선정⋯전사적 건강 경영 적극 실천",
+     "summary": "삼성SDS가 고용노동부로부터 근로자 건강증진활동 우수사업장으로 선정되어 건강 경영을 실천하고 있습니다.",
+     "point": "사내 건강증진 프로그램 운영 실적을 점검하고 우수사업장 인증 제도를 활용해 보세요.",
+     "tags": [
+      "건강증진",
+      "우수사업장",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "9e87f802c5dd83d8",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13WVdfQUw3bVdkSWhMR1NET0JqR0M0M2R4NUUyaERlWGR5WVF4WUlBMVRlS2JnOTdjZUdBaFhhY1RnOGZrbEducDl1TkZhd3NFRHpkS1o2OTFxVWRCa1kwRGJCLWM?oc=5",
+     "title": "삼성SDS, 임직원 건강관리 앞장…고용부 우수사업장 선정",
+     "summary": "삼성SDS가 임직원 건강관리 노력을 인정받아 고용노동부 우수사업장으로 선정되었습니다.",
+     "point": "사내 건강증진활동 체계를 정비하고 정부 우수사업장 인증 참여를 검토해 보세요.",
+     "tags": [
+      "건강증진",
+      "우수사업장",
+      "임직원건강"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    },
+    {
+     "id": "874fc1bf331a2594",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XeDVMZVExcXZCT0Jkdm5HNXhGYkZZQnNpVkdzVUdjV0tPdHBWSmtWMjJEMUxfcXdRSkdOd2l0bk9wZjBXRmViSy1NSXB1Y3JQRkxzZVl3d0wzSFJ5Mk83UkJVNk1Cemd2WUFuQi1aWks?oc=5",
+     "title": "‘업무상 질병 규범적 판단’ 산재보험법 첫 관문 넘어",
+     "summary": "업무상 질병의 규범적 판단을 다루는 산재보험법 개정안 또는 관련 논의가 첫 관문을 넘었습니다.",
+     "point": "업무상 질병 인정 기준 변화와 산재 판정 동향을 모니터링하세요.",
+     "tags": [
+      "산재보험",
+      "업무상질병",
+      "법령"
+     ],
+     "addedAt": "2026-12-01T11:29:56+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-01T11:29:56+00:00"
+  },
   {
    "date": "2026-11-29",
    "items": [
