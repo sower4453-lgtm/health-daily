@@ -1,6 +1,524 @@
 {
- "updatedAt": "2026-12-01T11:29:56+00:00",
+ "updatedAt": "2026-12-02T17:59:39+00:00",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "id": "e614e05a53097b5d",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-02",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FR1oyclRLZWNmZFRpZUhEUmNqTFAySWtDdHd5ZEJIZGdWZEVUZVdnNXZ0TWF2c2QzR2swTzhtNngtQlB6UlVTbDROLUNQbDBhWmxQLU1kOUcxYjIza3g5N9IBeEFVX3lxTFBYTWI3UkpWLVBoTTBSYzlneklBaExqZXNvSnR3VDNRZjkyRl82Zmp0TEQtUWR6SVVtZ3h6blZnSTRiNjBYZmpwdURpWUk5NTdkMU5WQVBraHB3QTluWGpJSDlqTDVVYncySUF4X0tVaTgyQ2JycFJ4Nw?oc=5",
+     "title": "아버지 유해물질 노출로 자녀 질병은 산재?…노동부 첫 연구 착수",
+     "summary": "노동부가 노동자의 유해물질 노출이 자녀의 질병에 미치는 영향과 산재 인정 여부를 확인하기 위한 첫 연구에 착수했습니다.",
+     "point": "생식독성 물질 취급 공정에서 부모가 된 근로자의 유해인자 노출 관리에 만전을 기하세요.",
+     "tags": [
+      "유해물질",
+      "직업병",
+      "산재"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "2688c8e6d5fa9ea5",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-02",
+     "source": "아웃소싱타임스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zcGJtdE1rZldXdkpscllUaVl2NFlrMEtvQVFJSW16alJ2cVVQWmduZVBoSzBLZ3I3XzRvY1pFN09VaVVUcUlaRWZTbjU0VlNVNnhDN2FpSmF2VGR1R1JkdTNQbmRRME84OC1LeEQxanAzUQ?oc=5",
+     "title": "[기획] 내년 4월 하청 근로자 '원청 작업중지 요구권' 시행…출입 제한·계약 해지 '우회 보복' 논란",
+     "summary": "내년 4월부터 하청 근로자의 원청 작업중지 요구권이 시행될 예정인 가운데, 우회적 불이익 조치 우려 등 현장의 논점이 제기되고 있다.",
+     "point": "하청 근로자의 작업중지권 보장 절차를 숙지하고 협력업체 안전 관리 프로세스를 정비해야 합니다.",
+     "tags": [
+      "작업중지권",
+      "하청근로자",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00",
+     "deadline": "2027-04-01"
+    },
+    {
+     "id": "d081e65c0fc68b2d",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-02",
+     "source": "대한행정사회신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VTjZIbzVKVGZsN0V4bjM2S1RqZG9NZE5HYy1kUGRNcnRPRy05Q25wNnc0V2FjOG9PUXdJMUhWWGd1ZEtrTC1Iajl4NFdmb1pvZFdBRUdmdXBTLU9GTWpoLU1mWTNCZXdSVVFCSw?oc=5",
+     "title": "11월 공포 법령, \"이것만은 챙겨봐야\"",
+     "summary": "최근 공포된 주요 법령 중 현업에서 반드시 확인해야 할 안전보건 관련 규정들이 소개되었다.",
+     "point": "신규 공포된 법령 내용을 파악하고 사내 보건·안전 규정에 즉시 반영해야 합니다.",
+     "tags": [
+      "공포법령",
+      "산업안전보건",
+      "법규준수"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "864ecb64fb109cba",
+     "cat": "fund",
+     "imp": 3,
+     "date": "2026-12-02",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXU0TVAzblVnOVU0OXkteFgtYmlWalB2TTFCS3BZdURzQWFXTzRPUG52aG9iZnJxUFkzQzFBQ2ZKckJ4d21wSTBVUlZhNVlHdnlwTjN4d1pGVkxVWjFDWWZHdFA0TlVTa2xTem9lSUtJY2hDeVVaSlVXeTB6WHh5THg1VQ?oc=5",
+     "title": "소규모 사업장의 안전지킴이, 2026년 클린사업장 조성지원 사업 개시",
+     "summary": "소규모 사업장의 안전보건 시설 개선을 지원하는 클린사업장 조성지원 사업이 본격적으로 시작되었다.",
+     "point": "지원 대상에 해당할 경우 적극적으로 신청하여 작업환경 개선 비용을 확보해야 합니다.",
+     "tags": [
+      "온라인",
+      "클린사업장",
+      "정부지원"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "3abdbe3c5e2d58ad",
+     "cat": "chem",
+     "imp": 3,
+     "date": "2026-12-01",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVIyMDFSbHJyWmlSeWFlNnV2RzdyR0U1b2ZKbEdVaHJOcEdKbHFLTk5lRWRxVVdxRGNsYzBYLUl5NFFjY21WenFkRVhTTVY5dk9ET3pFSnNYdTdMa1JaYzhiVHJiYS1QaWNKWlFSTjdXMmxKdVdjc0xjNXo5alBhSGdUVTQ?oc=5",
+     "title": "유해화학물질 취급시설기준 합리화를 통한 현장 이행력 개선",
+     "summary": "유해화학물질 취급시설 기준을 합리화하여 현장의 이행력을 높이는 방안이 다뤄졌다.",
+     "point": "사내 유해화학물질 취급시설 기준 변경 사항을 확인하고 현장 규정 준수 여부를 점검해야 합니다.",
+     "tags": [
+      "유해화학물질",
+      "취급시설",
+      "화학물질규제"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "382760ba9c432c40",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-11-29",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2RW9jWGxWMjZwRlplS1YydFhwRE5OX203eDNkV0puUW5QOGpTMjRpQ3ZOZUJNc2tNZnBYNi1mMXhaNzloNHg0a1NFVFljUE5zYnRna3ZMRXdoc0E4b2NmTXVkVFVLcTNwYlI1ZUEwMA?oc=5",
+     "title": "파주 물티슈 공장서 기계와 함께 3명 추락, 1명 숨져…놓치지 말아야 할 ‘2가지’",
+     "summary": "제조 공장에서 기계 작업 중 추락 사고가 발생하여 인명피해로 이어졌다.",
+     "point": "고소 작업 및 기계 설비 점검 시 추락 방지 조치와 안전수칙 준수 여부를 철저히 확인해야 합니다.",
+     "tags": [
+      "추락사고",
+      "기계안전",
+      "제조업"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "1e24777142a68a62",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "메디포뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Yc3BSZjBveUVCV0M0ZDNzbHZ1bFBoRmpMSWl6NDZWTENVR3RzNGpZcGUtWVlNRlExM3d2dVVpbVhhZDlFQjAwYVp5WVZaeTUzdzdmT0U3OWVMeGtnWTVZaHpqTXc?oc=5",
+     "title": "아주대병원 직업병안심센터, 직업성 질병 조기 대응 논의",
+     "summary": "직업병안심센터가 직업성 질병의 발생을 조기에 파악하고 신속하게 대응하기 위한 협력 방안을 다졌다.",
+     "point": "사업장 내 직업성 질병 의심 환자 발생 시 지역 센터와의 협력 체계를 활용해야 합니다.",
+     "tags": [
+      "직업병안심센터",
+      "직업성질병",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "7550af6f9a73d7ea",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "농민신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vMWFKT0paaEFPQXBSM1cxVXU5ZXdhRjRzVzN3MF9EZmwzWlVna3RZbERweWhMYngzVTFQYjg2Xy16Ni1lMTktNkpMRHJtOEM1cUZvaDBNNEdEdw?oc=5",
+     "title": "자율 이행인데 정착 가능할까…첫 ‘야간노동 건강보호 가이드’ 살펴보니",
+     "summary": "정부가 마련한 첫 번째 야간노동 건강보호 가이드의 실효성과 자율 이행 가능성에 대한 관심이 집중되고 있습니다.",
+     "point": "교대근무 및 야간작업 근로자의 건강보호 가이드라인 내용을 숙지하고 사업장 내 적용 방안을 검토하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "가이드라인"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "df4cac56b532231d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "뉴스세상",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnQzd6RkxsYUhZVXFCSlVHSWVyZjhXRHZ2QnJEQXB6cDY2WjJ3VFBvVVZtXzJzRUZZdldwS3otSkJ3ekhfcHJvZ3ZZTEFuYWNlMjV6TmpweXR0YlR0SHZHUFg1cWdtQmhqLUtmTEM4UdIBb0FVX3lxTFBnQzd6RkxsYUhZVXFCSlVHSWVyZjhXRHZ2QnJEQXB6cDY2WjJ3VFBvVVZtXzJzRUZZdldwS3otSkJ3ekhfcHJvZ3ZZTEFuYWNlMjV6TmpweXR0YlR0SHZHUFg1cWdtQmhqLUtmTEM4UQ?oc=5",
+     "title": "야간노동 건강보호 첫 가이드…초심야 추가 휴식 권고",
+     "summary": "야간노동 건강보호 첫 가이드라인을 통해 초심야 시간대 추가 휴식 등이 권고되었습니다.",
+     "point": "야간작업 수행 시 초심야 시간대 휴식 부여 등 근로자 건강보호 조치를 정비하세요.",
+     "tags": [
+      "야간노동",
+      "휴식권고",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "a4e17db2f87f2713",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "울산저널i",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tNWkzOGd2Y0cxa2pnUlJqVUdFVzFRUC05bVZVVUtZeDQ4Q1F6NTQ0NXRGbXZleHdxNFVjQ2d1by11Rjg3djl6c0I4ZjU5UW1vTDZGTjlHZHRFa2hsenNBU2lBamZyQ0M2SFl3eDdjZ3hYTDg?oc=5",
+     "title": "울산교육청, 한파경보 때 새벽 야외작업 중지·최소화…현장 노동자 보호 대책",
+     "summary": "한파경보 발령 시 새벽 야외작업을 중지하거나 최소화하는 등 현장 노동자 보호 대책이 시행됩니다.",
+     "point": "한파 특보 발령 시 옥외 작업자에 대한 작업 중지 및 한랭질환 예방 가이드를 준수하세요.",
+     "tags": [
+      "한파",
+      "한랭질환",
+      "야외작업"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "2807aa3eef092665",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "울산종합일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TMnpvRnZuQzhhbWRWWGNJMFBNODUtc1FGTmttSmJUSzF3NmM3VHI3V3NMRmhWcXB6ajJkTXdpdmo2eHFWTWZ1VWt3NWRFYi1sa1dNcjRRNDBVUFFuYTJBVUZ4UXJ4dlJUZjFjcVJB?oc=5",
+     "title": "울산시교육청, 한파 대비 ‘근무자 건강’ 보호대책 마련",
+     "summary": "동절기 한파에 대비하여 근무자의 건강을 보호하기 위한 구체적인 대책이 마련되었습니다.",
+     "point": "한파 대비 3대 기본 수칙(따뜻한 물, 쉼터, 추위 경감 조치)을 현장에 적용하세요.",
+     "tags": [
+      "한파대비",
+      "근무자건강",
+      "동절기안전"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "9cafff1e685ad047",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85UGRpYlJzSmpMZEI0c2p2UmFsMW9kbmp5T2FBY2ZyWWh1WWZkaThkRE1IVmVrU0FPVjcyUnBIYk95TWhxTDJQampETjRTTVlMUmVqT1J5UjFJcTc2UVk3eNIBYEFVX3lxTE85UGRpYlJzSmpMZEI0c2p2UmFsMW9kbmp5T2FBY2ZyWWh1WWZkaThkRE1IVmVrU0FPVjcyUnBIYk95TWhxTDJQampETjRTTVlMUmVqT1J5UjFJcTc2UVk3eA?oc=5",
+     "title": "72ｍ 높이 공사장서 근로자 추락사…건설사 대표 징역형 집유",
+     "summary": "고층 공사장에서 발생한 근로자 추락 사망사고와 관련해 건설사 대표에게 징역형의 집행유예가 선고되었습니다.",
+     "point": "고소 작업 시 추락 방호시설 및 안전대 착용 등 안전보건 조치 이행 여부를 철저히 점검하세요.",
+     "tags": [
+      "추락사고",
+      "중대재해",
+      "법원판결"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "2520c5d5d7f1acab",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9feFJBanotdjQ3WWxWYUdfQ296NzNVR1o0R19uYUxabkd4c3h1X3dhb19kd182RmJseXBEM0Y5Q1pJbUxvb1dzZ2hSdUlhekJ1UnZTUUxRSzgwclBiZ1otSVVJWjEwdw?oc=5",
+     "title": "위험을 함께 찾으니 죽음이 줄었다…안전 컨설팅 받은 작은 사업장, 사고 사망 60% 감소",
+     "summary": "정부의 안전 컨설팅을 받은 소규모 사업장에서 사고 사망재해가 크게 감소한 것으로 나타났습니다.",
+     "point": "소규모 사업장의 경우 정부 지원 안전보건 컨설팅 사업을 적극 활용하세요.",
+     "tags": [
+      "안전컨설팅",
+      "소규모사업장",
+      "재해예방"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "938ef6d16542b496",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBONEdEMU9QMHBfcmJOVWlYVzZJOEwwZk8xSHA4T0FmenFNWUdPTFBTQ2E4eHBGSGVYdnRVMEFGOGRSRTZ3U0lvd3dvTmJUNkJ2U3JibHR2Y3RIbWs3YWhLcUNXeGM1RG8wY29USURjZjNEVkdQR3VZZTE4bw?oc=5",
+     "title": "폭염으로부터 외국인 근로자가 안전하게 일할 수 있도록 현장 지도점검을 실시합니다",
+     "summary": "외국인 근로자가 폭염 등 온열질환으로부터 안전하게 일할 수 있도록 현장 지도점검이 실시됩니다.",
+     "point": "외국인 근로자 대상 온열질환 예방 수칙 교육 및 통번역 가이드 비치를 점검하세요.",
+     "tags": [
+      "외국인근로자",
+      "온열질환",
+      "지도점검"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "4f73ed2cf3b43ee4",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "행정신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MY3dTWDhTbV9ic3kxd1pybDB5NVo5ZktpTHE3LXh6amNmRFNIMVU4TVJmb3RiWkxzSEJRT0daUWF1Vm9lSlFkSk1RSDlWcnpIX1N0aU4tM2V5eG9xUU9wMkFOVm9kd0VSckF2TA?oc=5",
+     "title": "고용노동부, 안전의 눈으로, 감사의 기준을 세우다. 'Safe-9 감사혁신 얼라이언스' 공동협약 체결",
+     "summary": "고용노동부가 안전 및 감사 역량 강화를 위해 유관기관들과 공동 협약을 체결했다.",
+     "point": "정부의 안전·감사 기조에 맞춰 사업장 내 자율 점검 체계를 점검해야 합니다.",
+     "tags": [
+      "고용노동부",
+      "안전관리",
+      "감사혁신"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "a2a33e821ed287e9",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "한국신용신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zT0FBcjU0cWxIVDJveWhTRHQ1T0RxS1N5MklQaEZZLXh5ZGRYMFdYZmN5ZnpSamtoUjdvQ21Uemo4OXA2bU1OLV80RDdNbmU5RnQtLURsSE5BUzlrZDlUZmtSYUw0RXZuZVNr?oc=5",
+     "title": "명예감독관 무제한 위촉 제동, 與 김기현 인원 제한 법안 발의",
+     "summary": "명예산업안전감독관의 무제한 위촉에 제한을 두는 개정 법안이 발의되어 심의를 앞두고 있다.",
+     "point": "사업장 내 명예산업안전감독관 운영 현황과 관련 법령 개정 움직임을 주시해야 합니다.",
+     "tags": [
+      "명예산업안전감독관",
+      "산업안전보건법",
+      "법안발의"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "fe5c7ca2ec337b16",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "사이언스엠디뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iMmlyMTR2WUJKYURtZTNyd0dINGhOYWpqbWRQckhYc21Vc3A0WmducUhoWDNHejJKZ2RKVWR2TmZsb3lDZC1KYkpOa1hJOWtxTndsTW5oVWM4M1U?oc=5",
+     "title": "아주대병원 경기남부직업병안심센터, 협력기관 간담회 개최",
+     "summary": "경기남부직업병안심센터가 협력기관들과 간담회를 열고 직업병 예방 및 조기 발견 방안을 논의했다.",
+     "point": "지역 내 직업병안심센터의 지원 체계를 파악하고 유공자 건강관리 시 연계 방안을 모색해야 합니다.",
+     "tags": [
+      "경기도",
+      "직업병안심센터",
+      "직업병예방"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "1f5c467b98fd5d6b",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "커넥트이천",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50cGZSSUxkVGtvc0J2MWdMeENnSDRUZ2NLbkdvWEVrVnJMZklSRWtUblVYXzhkcjBDUmVhOVRJTEVncEFpSnNCUk9Jam9qWmdfaERYYVBKbEZZMlNDY2c?oc=5",
+     "title": "[이천시보건소] 건강증진통합서비스(건강이음) 기간제 근로자 1명 채용… 간호사 면허 소지자, 12월 9일까지 방문·이메일 접수",
+     "summary": "이천시보건소가 건강증진 업무를 담당할 간호사 면허 소지 기간제 근로자를 채용한다.",
+     "point": "",
+     "tags": [
+      "경기도 이천시",
+      "간호사채용",
+      "보건소"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00",
+     "deadline": "2026-12-09"
+    },
+    {
+     "id": "9155996463cc6fa6",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20345",
+     "title": "안전의 눈으로, 감사의 기준을 세우다. 「Safe-9 감사혁신 얼라이언스」 공동협약 체결",
+     "summary": "고용노동부가 안전과 감사 기준 확립을 위한 Safe-9 감사혁신 얼라이언스 공동협약을 체결했다.",
+     "point": "정부의 최신 안전보건 감사 및 정책 방향을 파악하고 사내 안전보건 관리체계에 참고해야 합니다.",
+     "tags": [
+      "고용노동부",
+      "안전보건",
+      "감사혁신"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "9aee1ead6ae69cd1",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42d1E4OGgxLThndE5GUXZoOTNzQ3YxQkRWckdQOF9CM3daNWRqelVpWXhXSjhMV21tZmVkcUVoRmVsa1FLa01CRXY3bWFWSlYyT182MFhQemfSAVRBVV95cUxQZldabkpBa0xDVzdnXzkyZEZUbEtwR3F1ZlUzc2dkc3NfZDZkamJjdEVBZFNHTER2YnFLbmxhQW1qODV0TlpDcFpya1pkMHZYTzBIQVo?oc=5",
+     "title": "삼성SDS, 근로자 건강증진 우수사업장 선정",
+     "summary": "삼성SDS가 근로자 건강증진 우수사업장으로 선정되었습니다.",
+     "point": "근로자 건강증진 우수사업장 인증 제도를 참고하여 사내 건강증진 프로그램을 고도화하세요.",
+     "tags": [
+      "건강증진",
+      "우수사업장",
+      "보건관리"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "f640710eb5fe85e7",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "하이뉴스",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zT09FVllYcHB3b05fOGkweGhNY1hYdGhmUFBCcnk3Zk9kdGJwQVpRNmQ0dVhPZzFFNVFKOWo2UnU2bURlYjVWMlRPczlwcVlxMUMxSEZnZmJtRTYtc1RKdWdyV3drOVpXUHIxN1NQbmJlQWRUdU1z?oc=5",
+     "title": "회사는 침묵, 유족은 증명…LG유플러스 노동자 죽음, 1년 만에 '중대재해'",
+     "summary": "데이터센터 사업장 내 근로자 사망 사고와 관련하여 약 1년 만에 중대재해 관련 공시와 수사가 이루어졌다.",
+     "point": "사내 위험작업 시 안전 관리 체계를 재점검하고 유사 사고 예방 대책을 마련해야 합니다.",
+     "tags": [
+      "중대재해",
+      "산재",
+      "사망사고"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "f908584dc5bf2740",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4dFdzb3V1NVk4U0xIXzZNOVNab0ZwRzdEeGxOR0dxQ0s5aUlQaWVqbXVJeDlldzFVQkdvQ0d1aTlwVEhVVjkwR0gxYVF6RU9ReW1nal9UZERiUjNIY04zRzlSWTRVaEhSY2FJaVNVM284d9IBckFVX3lxTFB4dFdzb3V1NVk4U0xIXzZNOVNab0ZwRzdEeGxOR0dxQ0s5aUlQaWVqbXVJeDlldzFVQkdvQ0d1aTlwVEhVVjkwR0gxYVF6RU9ReW1nal9UZERiUjNIY04zRzlSWTRVaEhSY2FJaVNVM284dw?oc=5",
+     "title": "한화에어로, 대전사업장 6개월 만에 생산 재개 수순",
+     "summary": "안전 문제로 중단되었던 주요 제조 사업장이 수개월 만에 생산 재개 절차를 밟고 있다.",
+     "point": "조업 재개 전 안전검사와 보건관리 상의 미비점이 없었는지 최종 확인해야 합니다.",
+     "tags": [
+      "생산재개",
+      "안전검사",
+      "제조업"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "b1b8dea934593f96",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "팔당유역신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10bHF3dFRMOWxVWFlJN2ZvNDNmM19fUmNwTUdkWjY3WlNYRmFueWhGOURyaTMzRmNUYWdfMGgtSzFlVDk5VWU1VW5kQ2lKeHZIUVo0STRqTW10TnNYSzMzb21weG05QXdGRk5R?oc=5",
+     "title": "남양주시 동부보건소, 외국인 근로자·가족 80명 건강지원",
+     "summary": "지역 보건소가 관내 외국인 노동자와 그 가족들을 위한 보건 의료 지원 활동을 펼쳤다.",
+     "point": "취약계층 노동자에 대한 보건소 연계 프로그램 활용 가능성을 확인해야 합니다.",
+     "tags": [
+      "경기도 남양주시",
+      "외국인근로자",
+      "보건지원"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "82d12e3efaa56c98",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OZUU1VUptd0pLY0dvdTJHSE8tMVJJZWtobG44bVZCN0lRNkREV1JIdTlITnFCQnNHakR1eFY0dl9RTG9IQXdUM1h5YlZGakJWYnVmUjlSbjdFOUNpVVhJUG5qMFlTQ1Ny?oc=5",
+     "title": "삼성SDS, 고용노동부 우수사업장 선정…\"근로자 건강 경영\"",
+     "summary": "근로자 건강증진 및 보건 경영 체계를 모범적으로 운영해온 기업이 고용노동부 우수사업장으로 선정되었다.",
+     "point": "우수 사업장의 건강 경영 우수 사례를 벤치마킹하여 사내 보건관리 프로그램을 개선해야 합니다.",
+     "tags": [
+      "건강경영",
+      "우수사업장",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "cce84403418ed604",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDQ2hrMzU2NkhfUXJ5NlZscXdhSGUwWXJkX2RjTUdHUUQ2aUtwUlNMWmEzRTM3TlhWaVQxa0FVQjhnRHdpNmNLVm1kTlRoc2lhRGozRTVwTFpzdGUzb1AtS0FYeF8?oc=5",
+     "title": "강서구 보건소, '마음건강 친화기업' 3곳 인증",
+     "summary": "지역 보건소가 근로자 심리 건강 증진에 기여한 사업장들을 대상으로 마음건강 친화기업 인증을 부여했다.",
+     "point": "직무 스트레스 예방 및 근로자 정신건강 지원 프로그램 도입을 추진해야 합니다.",
+     "tags": [
+      "서울특별시 강서구",
+      "마음건강",
+      "근로자지원"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "906493baf9cd12cd",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5NmMxNUtuMF9tQ2RoYmpXcmpQU3JnNktZckF6azZMUnFJM0RrV1l0ZjBGVE80a0pnWTFJRmk0ejUydm52aXNNV1BGM21aM2pWR293?oc=5",
+     "title": "야간노동 권고안 핵심 정리: 연속 야간노동 3일 이하·초심야시간대 신설, 새벽 배송 영향은?",
+     "summary": "연속 야간노동 3일 이하 제한 및 초심야시간대 신설 등을 담은 야간노동 권고안의 핵심 내용이 정리되었습니다.",
+     "point": "교대제 개편 및 야간 근로자 건강증진 계획 수립 시 권고안 내용을 참고하세요.",
+     "tags": [
+      "야간노동",
+      "교대근무",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "7660530166e068c3",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KZ3hJb3NBb3ZYZF9lLVdTUmFUZDh1eUlJX3BMTURlMTQ2U3E3OUVUa2pWSVBEYWNnc2h4djYwUHg4djlPUDVhUk1fSk5paTlXSEVTRGZBYXJJNVpsV1c3Q1c1VXZMd1REdXc?oc=5",
+     "title": "삼성SDS, 근로자 건강증진 우수사업장 선정…AI 건강관리 강화",
+     "summary": "인공지능을 활용한 건강관리 체계를 강화한 기업이 근로자 건강증진 우수사업장에 선정되었습니다.",
+     "point": "AI 기술을 접목한 임직원 건강관리 우수 사례를 벤치마킹하세요.",
+     "tags": [
+      "건강증진우수사업장",
+      "AI건강관리",
+      "산업보건"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "721151ecd70880c4",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4SkFXSUdlQ3pmVGpucmlWXzBJMHVWSFNsUnNTUmR5ZEJyWFRrcWtaVDY4UElYM2ltaWJtaGZVWHpMMUJka3hIb0E3QW9kSG5fTzVz?oc=5",
+     "title": "지난해 평촌2센터서 숨진 근로자…업무상 질병 산재 인정",
+     "summary": "센터 내에서 발생한 근로자 사망 건에 대해 업무상 질병으로 인한 산재가 최종 인정되었다.",
+     "point": "유해인자에 노출되는 작업 환경을 모니터링하고 직업병 예방 대책을 강화해야 합니다.",
+     "tags": [
+      "업무상질병",
+      "산재",
+      "직업병"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "ae8c2d9dbd6be4ab",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "센트럴경제",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rRFdXaFM5eWRkblFJSUVSR0JybU8tUXpQWE5RbW9zZVpnVFlhazVCcU9oeF83c3BkajZ6ZjRzOGppbUlvTWlNTHhvTEMzUEM1bWdYOHlMV1NFUmNfa0x3MGJrbG92OHNwS3fSAWpBVV95cUxNa0RXV2hTOXlkZG5RSUlFUkdCcm1PLVF6UFhOUW1vc2VaZ1RZYWs1QnFPaHhfN3NwZGo2emY0czhqaW1Jb01pTUx4b0xDM1BDNW1nWDh5TFdTRVJjX2tMdzBia2xvdjhzcEt3?oc=5",
+     "title": "LG유플러스 데이터센터서 근로자 사망…384일 만에 ‘중대재해’ 공시",
+     "summary": "데이터센터 사망 사고 발생 후 300여 일이 지나 중대재해로 공식 공시되었다.",
+     "point": "현장 안전보건 관리 실태를 상시 점검하고 중대재해 처벌법 관련 법적 리스크에 대비해야 합니다.",
+     "tags": [
+      "중대재해",
+      "데이터센터",
+      "사망사고"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    },
+    {
+     "id": "6e9531479a95daef",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YWE3QnZnMjdRSWdwWXFWMXBYQ0FhNFZIMDZyZVluRllVTW5KUGRKNnNPYktwSjdXODg4SVNjWXBfMlc5NFh2VXJINENCVURFeHkwblBabmh6Sm1yN0dnbWRYLVU4Zw?oc=5",
+     "title": "남양주시, 외국인 근로자 80명에 무료 건강검진…민관 협력 의료지원",
+     "summary": "지자체와 민간 기관이 협력하여 관내 외국인 근로자들을 대상으로 무료 건강검진을 실시했다.",
+     "point": "사내 외국인 노동자들의 건강검진 및 공공 의료지원 사업 연계 방안을 검토해야 합니다.",
+     "tags": [
+      "경기도 남양주시",
+      "외국인근로자",
+      "건강검진"
+     ],
+     "addedAt": "2026-12-02T17:59:39+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-02T17:59:39+00:00"
+  },
   {
    "date": "2026-12-01",
    "items": [
