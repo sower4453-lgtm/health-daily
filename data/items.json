@@ -1,6 +1,470 @@
 {
- "updatedAt": "2026-12-02T17:59:39+00:00",
+ "updatedAt": "2026-12-03T21:58:35+00:00",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "id": "dbd47979fa00781b",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-03",
+     "source": "법률신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9weHVmNFBqd0htWkdVY2hST2tHT05MbnQwazFfbGhialhtWXQwMXAyQl9kMHVWbmotRDRBY0RPTnYwWEJPMkhCYVJxOWxlaFZkRGE0QjgtTU1LMnFocTFDMkYtbm5LcklqY3B0VHJ30gFyQVVfeXFMTW9IUklfNDhGMnNOVEd5OGdsU2NxX0JLbUU1UUJDRmoxYy1Uem42ZUNJNm9PYzdVYU5heFpPUGpBQ3REd21NVDlLRHJWUmVyc1RfRlhJUUhUUzM3VU5VRVFqMUxuRnJDZjJJQXRmaXdURFRn?oc=5",
+     "title": "위험성평가 고시 전부개정",
+     "summary": "산업안전보건법상 위험성평가 고시 내용이 전부 개정되었습니다.",
+     "point": "개정된 위험성평가 고시 내용을 숙지하고 사업장 내 위험성평가 절차를 전면 개편하세요.",
+     "tags": [
+      "위험성평가",
+      "고시개정",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "5fd0b14ce7600aae",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-03",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wdWVlV0JnUjVidVZnQUpWSjZoRDJTbGROS0s1VG81S2ZWQWl6TkY4Y20zUlhpa2ZrbHNEaXlMNWhoeEQzWFhtTnZwV0wwWnpUTDY0S25zbXozbmFRQmRIUy1uMk81M0E?oc=5",
+     "title": "내년도 노동부 예산 39조1401억원 확정…산재예방 현장 지원 강화",
+     "summary": "내년도 고용노동부 예산이 39조 1,401억 원으로 확정되며 산재예방 현장 지원이 강화된다.",
+     "point": "확대되는 정부의 산재예방 지원사업과 보건관리 관련 예산 지원 공고를 주기적으로 확인하여 사업장에 적용해야 합니다.",
+     "tags": [
+      "고용노동부",
+      "산재예방",
+      "정부예산"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "1ed5e0b0a69a5904",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-30",
+     "source": "뉴스N연합",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxQ2ViZ0lTTTg2NmtlZXRkbkNnYTlvc0ZkcDJfS2lGS3lRZ09KZWRHY3NFdEVFVHFwZGRCWUtmM05ZNGRhUWU0djYyb21rWG8?oc=5",
+     "title": "0시부터 4시까지 일했다면 더 두텁게 쉬게…야간노동 건강보호 첫 기준 나왔다",
+     "summary": "자정부터 오전 4시 사이를 포함한 야간노동에 대해 더욱 두터운 휴식을 보장하는 첫 건강보호 기준이 마련되었습니다.",
+     "point": "야간작업 및 교대근무 근로자의 건강보호 가이드라인을 확인하고 휴게 여건을 재정비하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호기준",
+      "교대근무"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "89d90e104be07cac",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "센트럴경제",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTdzF1UjNwd25Bd0hlakxmQUQ5VlM0djlyOUNhZGZCUUY0ZTc0MmpBTUtFM2ZLOUdLbHI5ZDd3R09IeHE4cVg2VnU4WDZRaFR1bDhVOXRrUmpzT1Fxc2FNOFFWbW5JV2xpcFHSAWpBVV95cUxQU3cxdVIzcHduQXdIZWpMZkFEOVZTNHY5cjlDYWRmQlFGNGU3NDJqQU1LRTNmSzlHS2xyOWQ3d0dPSHhxOHFYNlZ1OFg2UWhUdWw4VTl0a1Jqc09RcXNhTThRVm1uSVdsaXBR?oc=5",
+     "title": "안전위반 117건 적발 5년 만에…금호석화 자회사 또 참변",
+     "summary": "안전 위반이 적발된 이후 금호석화 자회사에서 다시 중대사고가 발생했다.",
+     "point": "사업장 내 안전 위반 요소를 철저히 점검하고 유사 사고 방지 대책을 재정비하세요.",
+     "tags": [
+      "중대재해",
+      "안전점검",
+      "사고사례"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "e403d79debfe3658",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PZmdQRG1IWmYxTmoyakZIUGRuTmhlRmk2cXU0ZmtEYWlRek44Z0RGWXh0b2dUckxOa2RjRTk0YmZhR3NpMUQtZWU3aFV1SjQ1?oc=5",
+     "title": "동부지방산림청, 양양 임도 현장 겨울철 안전·한랭질환 예방 당부",
+     "summary": "동부지방산림청이 겨울철 현장 근로자를 대상으로 한랭질환 예방 수칙 준수를 당부했습니다.",
+     "point": "겨울철 야외 작업장의 한랭질환 예방 대책을 점검하고 보온 조치를 강화하세요.",
+     "tags": [
+      "강원",
+      "한랭질환",
+      "겨울철안전"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "76cb4c1172503325",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "자치의정브리핑",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWGdKbmpSakFyVFY1blZKYk1jeS1BZVFpVklPRXFKZVFEUVhVSVJjWmtGbHBxNm13VTlkdUM0dmcyaTE4Q0RUM1ZWdUNCMU5GRkhfT0pKQTVxT2lPUFZZ?oc=5",
+     "title": "남동구도시관리공단, 직무스트레스 평가 결과 반영한 임직원 건강관리 프로그램 운영",
+     "summary": "남동구도시관리공단이 직무스트레스 평가 결과를 활용하여 임직원 맞춤형 건강관리 프로그램을 운영합니다.",
+     "point": "직무스트레스 평가를 실시하고 그 결과를 사내 근로자 건강증진 프로그램에 반영하세요.",
+     "tags": [
+      "인천",
+      "직무스트레스",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "94de9c5e0c8866ca",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01UzduMUNEbENQU0ZvcDY0ZGItZmZuZGRmcDlZd2JFTnFieVRCMzN1YzZFakZQR29zTHpJQVo1RzJEZU1PeXV1bEtFUE1COU90d2FVemN6TGMyczRWNlFzenh6NW1ISFhLNEViNzFiWTlOanBOMXM00gF3QVVfeXFMTTVTN24xQ0RsQ1BTRm9wNjRkYi1mZm5kZGZwOVl3YkVOcWJ5VEIzM3VjNkVqRlBHb3NMeklBWjVHMkRlTU95dXVsS0VQTUI5T3R3YVV6Y3pMYzJzNFY2UXN6eHo1bUhIWEs0RWI3MWJZOU5qcE4xczQ?oc=5",
+     "title": "롯데건설, 겨울철 근로자 안전관리 강화…57개 취약 현장 특별점검",
+     "summary": "롯데건설이 겨울철을 맞아 취약 현장 57곳을 대상으로 한랭질환 예방 특별점검을 실시합니다.",
+     "point": "동절기 취약 현장의 한랭질환 예방 수칙 이행 여부를 자체 점검하세요.",
+     "tags": [
+      "한랭질환",
+      "특별점검",
+      "동절기안전"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "669281859baeaf26",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "일간투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fVU5DenZXLW1rVHhBWE5vb3hCUGQ2RU5NSU8wSk5TaGhQbllYOWlYVmNGUndaa0FyMDZUUkNkdi1peXRzcTNJY2p1M0txZENRTVd2S0d4NVE4VnpnbG1OMUhXX0N1UDFCOFhN?oc=5",
+     "title": "롯데건설, 혹한 대비 한랭질환 예방 활동 실시",
+     "summary": "롯데건설이 혹한기 현장 근로자를 보호하기 위한 한랭질환 예방 활동을 추진합니다.",
+     "point": "혹한기 대비 발열 장비 및 따뜻한 식음료 제공 등 현장 예방 활동을 강화하세요.",
+     "tags": [
+      "한랭질환",
+      "혹한기",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "215e2155d19d93a2",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "나눔경제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nb09CSE5YVlVVMzA1WUlUekJQZlJMV1g4VjJFRFZZN0p1QkpBdER5ZGNmZU9QYkl3MmVjQm5xSWFyV1czSEZMYUNXLU5iLUl4TWljU2tTdkxTMVhETEcwOFcxZHkweWtkRE9JZQ?oc=5",
+     "title": "롯데건설, 겨울철 한랭질환 예방 총력…전국 57개 취약 현장 특별점검",
+     "summary": "롯데건설이 전국 57개 현장을 대상으로 겨울철 한랭질환 예방을 위한 총력 대응에 나섭니다.",
+     "point": "전국 현장의 겨울철 한랭질환 대응 태세를 점검하고 보건수칙을 교육하세요.",
+     "tags": [
+      "한랭질환",
+      "안전점검",
+      "동절기대책"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "2b55207e101ecf69",
+     "cat": "edu",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "미디어생활",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81YVprUDZiZmc2T3hRbUtSS25udmhCdkVJMUtkdkJsbGpSeXg2ejJwalVQcGo2V011NjNLT0FoRFlUc2RIa05XTGNvYjFRQ29TRkJmSGcwOW5yUmpNbmZYbTYyNFpIdVJnbEE?oc=5",
+     "title": "서도면, 현업 및 기간제 근로자 산업안전보건교육 실시",
+     "summary": "서도면이 현업 및 기간제 근로자를 대상으로 산업안전보건 정기 교육을 진행했습니다.",
+     "point": "현업주업무 종사자 및 기간제 근로자 대상 법정 의무 안전보건교육을 철저히 이행하세요.",
+     "tags": [
+      "인천",
+      "안전보건교육",
+      "기간제근로자"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "1756fd1e2026ab44",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94c0EzR080N3M1SUxGdGJJTnJKMkU5MGFkclZkSUFRWGg5WjhEM1YzUU42VnpGNTZzOEJsdVFsVk5HZWZEUG5JeUJPUmhWZC1vM2xoT0NvMmduQ2c1aEhLY3BIOWQ0VmhwdGN4OG5JNU9pc1UwQkw3d0dZS1k?oc=5",
+     "title": "롯데건설, 한랭질환 예방 6대 원칙 마련하고 근로자 보호 강화",
+     "summary": "롯데건설이 한랭질환 예방을 위한 6대 기본 원칙을 수립하고 현장 근로자 보호를 강화합니다.",
+     "point": "사업장 내 한랭질환 예방 6대 수칙(따뜻한 옷, 물, 장소 등)을 현장에 적용하세요.",
+     "tags": [
+      "한랭질환",
+      "예방원칙",
+      "근로자보호"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "495ebdb014f22444",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "메가경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJejJHZUMtbElIMGQ5OXZPZE00SDJCVWVhWnh0QzNxeE1uWjAtQm5fQVA2SXc1cjFoV3Yzd0o0bmpmc2w3NmdqUkxLdWpyQXk3ZkVMYUtrUW9NNjZtbm8wUjRMMmFyeTNVYnBpUkVLbFpHUdIBckFVX3lxTFBJejJHZUMtbElIMGQ5OXZPZE00SDJCVWVhWnh0QzNxeE1uWjAtQm5fQVA2SXc1cjFoV3Yzd0o0bmpmc2w3NmdqUkxLdWpyQXk3ZkVMYUtrUW9NNjZtbm8wUjRMMmFyeTNVYnBpUkVLbFpHUQ?oc=5",
+     "title": "롯데건설, 겨울철 근로자 한랭질환 예방 나서…취약 현장 57곳 특별점검",
+     "summary": "롯데건설이 취약 현장 57곳을 대상으로 겨울철 한랭질환 예방 특별점검을 시행합니다.",
+     "point": "겨울철 야외 작업 현장의 한랭질환 취약 요소를 사전에 발굴하고 개선하세요.",
+     "tags": [
+      "한랭질환",
+      "취약현장",
+      "특별점검"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "6ef5f8cb53e1a7ad",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NSmk1bGdvMms5RlQ4UFZHWEJIOU1JeDhoYUtMVWhfZUJsdk0tSHo4T3RKOU1Cb05EZVk2elFrS2FfYTBvZ2RsVkx1YTd2Z08tLTlzWmw1Z0VsRUlWZmlzcVF1X0RfQVE3RURkOThFZ24?oc=5",
+     "title": "야간노동 자율적 관리체계 구축 권고를 넘어",
+     "summary": "야간노동 자율적 관리체계 구축의 권고를 넘어 실효성 있는 건강보호 대책 마련의 필요성이 제기되었습니다.",
+     "point": "야간작업 종사자의 건강보호를 위해 자율 관리체계가 현장에서 제대로 작동하는지 점검하세요.",
+     "tags": [
+      "야간노동",
+      "건강보호",
+      "교대근무"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "4aa2d79fc83825b4",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "한국장애인신문",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HVG9UellvOHhQaUZOV2ZJczJJTW16MGttNmJKNm94dXFxSXJsN2FCREZEcm9EVHAtVm5XUW5LQTFoX0tIcE9YRHA1V2Z0QmFKY0pYaGk4dXE0MTRlMkcwX3lZbmFoM1BaQXhzUGNDMC1RZHc5NjRfSdIBeEFVX3lxTE1HVG9UellvOHhQaUZOV2ZJczJJTW16MGttNmJKNm94dXFxSXJsN2FCREZEcm9EVHAtVm5XUW5LQTFoX0tIcE9YRHA1V2Z0QmFKY0pYaGk4dXE0MTRlMkcwX3lZbmFoM1BaQXhzUGNDMC1RZHc5NjRfSQ?oc=5",
+     "title": "고용부, 2027년 예산 39조 1,401억 원 확정, 장애인 고용지원 확대",
+     "summary": "고용노동부의 2027년 예산이 확정되면서 장애인 고용지원 등이 확대된다.",
+     "point": "장애인 근로자 채용 및 작업환경 개선 관련 정부 지원 제도를 파악하고 사업장 내 적용 가능 여부를 검토하세요.",
+     "tags": [
+      "고용노동부",
+      "장애인고용",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "53d066ba5ff7b285",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uZ0dRZlB1c0VpM0hkRUd2TE81MzVlaGstSjdYUjFzTTNMc1FfakJnR3lVa3hPQXBDejZHQkNFVTJQVVhuN2p5bHdkNXFkT291XzFqb0p5VUUtcnk0ZWYweGxoaDc?oc=5",
+     "title": "한화에어로, 대전사업장 생산 정상화 준비…폭발 사고 6개월 만",
+     "summary": "폭발 사고가 발생했던 대전사업장이 약 6개월 만에 생산 정상화를 준비하고 있습니다.",
+     "point": "사고 발생 사업장의 재가동 전 안전진단 및 유해위험요인 개선 조치를 참고하세요.",
+     "tags": [
+      "폭발사고",
+      "생산정상화",
+      "안전진단"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "d2b9867afcc1e55b",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "서울일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kU2FqLTh0RTNFeXV5ZUFmZmlaUC13M0NITmVIZzFsRFM1X0xKbnFiOER1V0JYRlV3Wi0wdzZ4aUlsQzZNcTlzZDhFOFV3WlRTam9VVGs0ZVZzeUJHVTJJcGN2TTBxMmFPYzdLTHFOb9IBb0FVX3lxTE1kU2FqLTh0RTNFeXV5ZUFmZmlaUC13M0NITmVIZzFsRFM1X0xKbnFiOER1V0JYRlV3Wi0wdzZ4aUlsQzZNcTlzZDhFOFV3WlRTam9VVGs0ZVZzeUJHVTJJcGN2TTBxMmFPYzdLTHFObw?oc=5",
+     "title": "바쁜 직장인 찾아간 마음돌봄...강서구, '마음건강 친화기업' 3곳 인증",
+     "summary": "서울시 강서구가 직장인 마음돌봄을 위해 '마음건강 친화기업' 3곳을 인증했다.",
+     "point": "사업장 내 근로자 정신건강 증진과 직무스트레스 예방 프로그램을 운영해 우수기업 인증 제도를 활용해 볼 수 있습니다.",
+     "tags": [
+      "서울",
+      "정신건강",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "79c72b4517527918",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "증권경제신문",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qYkstSWMybTFBc3BzUHE0VXBidjRORDNtVDVJVmFPSVFiTlB4RmhhUTZYTl9ScFZBTG5QVTJXSklKUG53LVZjWmNZOHJVb1BxZnppcV9JVnlUbkcwNk1OUnQwYU5lM1dnamgxQjgyM2kzRXY1RmfSAXZBVV95cUxOamJLLUljMm0xQXNwc1BxNFVwYnY0TkQzbVQ1SVZhT0lRYk5QeEZoYVE2WE5fUnBWQUxuUFUyV0pJSlBudy1WY1pjWThyVW9QcWZ6aXFfSVZ5VG5HMDZNTlJ0MGFOZTNXZ2poMUI4MjNpM0V2NUZn?oc=5",
+     "title": "LG유플러스, 평촌2센터 직원 사망 사고 산재 인정",
+     "summary": "통신사 데이터센터 센터 직원 사망 사고가 산재로 공식 인정되었습니다.",
+     "point": "유사 사고 방지를 위해 현장 위험성평가 및 비상대응 절차를 재확인하세요.",
+     "tags": [
+      "산재인정",
+      "데이터센터",
+      "안전사고"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "9f63ede5c85cced3",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TMDB2alJNYWd0VFdmQmQyTk5iRnBkY05rSjdzcDRGcW5PamZLeE90NlUzRVlZdDJpZkJJcThtdEpwcUNoZkE?oc=5",
+     "title": "질환 예방부터 심리상담까지…삼성SDS, 건강관리 우수사업장 선정",
+     "summary": "삼성SDS가 질환 예방부터 심리상담까지 제공하는 건강관리 우수사업장으로 선정되었다.",
+     "point": "사내 건강증진 프로그램 및 심리상담 체계를 벤치마킹하여 사업장 보건관리 수준을 향상할 수 있습니다.",
+     "tags": [
+      "건강증진",
+      "우수사례"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "0bda8dd1d6cf8416",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "물류신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BSFJaVVRUV2N6bDdrdm5uVFZWbzRIZ093TldzS2p2NHg0WU1DY2xjaUprRGE1VXdKcHFVMjFtX1NrZXZRc3dWYTA5MEpxNzI5U0dud2NSckstTm9Uenpkc0M3UjJmT0FZMWxn?oc=5",
+     "title": "초심야노동 보호 강화 나선 정부…물류업계 관리체계 마련해야",
+     "summary": "정부가 초심야노동 보호를 강화함에 따라 물류업계 등 관련 업종에서 관리 체계를 마련해야 한다는 지적이 나왔다.",
+     "point": "야간작업 및 교대근무가 많은 제조업 사업장에서는 근로자의 수면 장애와 심혈관질환 예방을 위한 건강보호 대책을 점검해야 합니다.",
+     "tags": [
+      "야간작업",
+      "건강보호",
+      "노동정책"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "4313e8ef8113a8fc",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "서남투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6V1ZpdkpBS24tbGhUTmhpRTlsRDh3R1JMWllSSGlQMUl5czVFZ2FQNFYtcjd5bWd5bWdRX2RXQlRoUmExUVhvc2xKeWotY1J1OVJGMDVrQlk3V2lzdnlmMEVYd29jU0Y0SjNiXzVfZms?oc=5",
+     "title": "노사정 합의 이행… 야간노동자 건강 보호 위한 자율 관리 체계 마련",
+     "summary": "노사정 합의에 따라 야간노동자의 건강을 보호하기 위한 자율 관리 체계가 수립되었습니다.",
+     "point": "야간작업 근로자의 건강진단 및 사후관리 체계를 새 기준에 맞춰 보완하세요.",
+     "tags": [
+      "노사정합의",
+      "야간노동자",
+      "건강관리"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "3bac8ba481b8adb3",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "IT조선",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DSkJUel9pSXc1LWN0c2UtSE5TeERKSzlWZXdhUENBV1NsR2FRYWZhMkprTjlYX2xXcWsxY2cyMmN6YVZFT3h4UjV1T2x2c3hwb0xPbUpleXlCczlwMjA0TkRFYlVTN19BTXR2SkEtZ27SAXRBVV95cUxQYy1sZU9Jd040QTVjRDh5ck1NWTE4a3NpWU54YWZsY19kZmw5Z0JiY0J3cE9sYm5tSTgzM05HcVJPRXVIbUljYTlHNl9jMHJzamZVVGExV2VmUmhPOGhBSE9XMUpxQlZKd1gtQ0p4SXA5cU1zVg?oc=5",
+     "title": "LG유플러스 평촌2센터 사망사고 산재 인정",
+     "summary": "데이터센터 공사 현장에서 발생한 사망사고에 대해 산업재해로 최종 인정되었습니다.",
+     "point": "유사한 하도급 및 밀폐·위험 작업 구역에서 안전보건 조치와 작업허가 제도를 점검하세요.",
+     "tags": [
+      "산재인정",
+      "사망사고",
+      "재해사례"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "06e4a619f47f549f",
+     "cat": "chem",
+     "imp": 2,
+     "date": "2026-11-30",
+     "source": "다원뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kVm8yS25aaGdyaDZWZ0dic3RKMG13QzctY0x2bnBBMDYwbUtOWXZqdXNwNXE0OFI2V2dFOG1sb3NNUzk0WFZ1QnVtSnN5dHc1NUFaTkRMMFY1cTIzU2Y3TmVObUs1T2I0Sk1PNHFIMA?oc=5",
+     "title": "대전 서구, 학교 등 화학 사고 대피장소 10곳에 안내 표지판 설치",
+     "summary": "대전 서구가 화학물질 누출 등 화학 사고 발생 시 신속한 대피를 위해 학교 등 대피장소에 안내 표지판을 설치했습니다.",
+     "point": "사업장 주변의 화학물질 대피소 위치를 파악하고 비상대응 훈련에 반영하세요.",
+     "tags": [
+      "대전",
+      "화학사고",
+      "대피장소"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "a061c022f4c9a76f",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-03",
+     "source": "국제i저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nNW40bE9PVHh3Y1lSdmhDdDFFZnhDZ0dSbDg0dkNMc1lOU1FJeXo1WVoyRDJHSG52NU5vZGNRZDA4cUJuUGtWbkpaNjJUMnFPam9hNHp0MHBEeERvVGNvRlBUdVJoVUU?oc=5",
+     "title": "대구·경북 직업병 안심센터, 하반기 기관협의체 회의 개최",
+     "summary": "대구·경북 직업병 안심센터가 하반기 기관협의체 회의를 개최했다.",
+     "point": "지역 내 직업병 예방 및 유관기관 협조 체계를 파악해 두세요.",
+     "tags": [
+      "직업병안심센터",
+      "기관협의체",
+      "대구경북"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "1ea108e03208c74a",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-03",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uU0hKQ1oxVFU2ZjZvVDdmUXRZUi1GUkM4elF4ekNJQ3F1VEpERWR0WjUwQnRoWi01U3BUQXo0V3R2VjBZSHAyVEpZclZWbTVBZ3JQRUd1c0ZoZTBIQzJRN3RfQXI2RUVXTmM4QjNyVQ?oc=5",
+     "title": "지게차 길과 사람 길, 색으로 나눈다…산업안전디자인 경진대회 첫 개최",
+     "summary": "지게차 동선과 보행자 동선을 색상으로 구분하는 등 산업안전디자인 경진대회가 개최됐다.",
+     "point": "사내 물류 이동 구역과 보행자 통로를 시각적으로 분리하는 안전 디자인 도입을 검토해 보세요.",
+     "tags": [
+      "지게차",
+      "동선분리",
+      "안전디자인"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "ad16880b4805b56f",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-03",
+     "source": "쿠팡 뉴스룸",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUzFrVllhN3p1MEF5NTlycms3bDBZb2RLZkNIUDQtZ2xibVAxaHdRUVhSRkpHVW45NFVuNFktV3dLaWJrMXhYeW9GTkxYTnkyTVE?oc=5",
+     "title": "‘헤어질 결심’…금연, 쿠팡케어센터가 응원합니다",
+     "summary": "사업장 내 건강증진 프로그램의 일환으로 임직원 대상 금연 지원 활동이 진행된다.",
+     "point": "사내 보건관리자는 임직원 건강증진을 위해 금연 클리닉 등 생활습관 개선 프로그램을 운영해 보세요.",
+     "tags": [
+      "건강증진",
+      "금연",
+      "보건관리"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "71f964db83485af2",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-03",
+     "source": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MNjdmbHdZZW8zTjczZUF3LU9kZTc2TEMtQThzcHRfRFJTSGY3cnIxbGdrcTMwaDhtOWEzRUFtNlpac0RpeTNkUmhmMVZKOFNQQUJjbUJEcGRWanBpbXRJY3VDYkVMT2l1ZWZkbw?oc=5",
+     "title": "LG화학, 협력사 환경안전 역량 강화…AI 기반 안전관리 확대",
+     "summary": "LG화학이 협력회사의 환경안전 역량을 높이기 위해 인공지능 기반의 안전관리 시스템을 확대합니다.",
+     "point": "협력사 안전관리 지원 및 스마트 안전보건 시스템 도입 방안을 참고하세요.",
+     "tags": [
+      "환경안전",
+      "AI안전관리",
+      "협력사지원"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "45fba0f809e4351b",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-11-30",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DVUlXYjlRRWEtTUxaVk9GOGJybHdSSEdFdWpobzI5V2pqZnhkYmlBS0Vmdk10VEVrUm5Jb2Rid0J0d2FNa0lDNFlQNUM5S05rUHJ6blpYZlRkcXVmWTJJMU1LQWN2OXhmd2J0eG56YThYc1RsN2xSb9IBeEFVX3lxTE5DVUlXYjlRRWEtTUxaVk9GOGJybHdSSEdFdWpobzI5V2pqZnhkYmlBS0Vmdk10VEVrUm5Jb2Rid0J0d2FNa0lDNFlQNUM5S05rUHJ6blpYZlRkcXVmWTJJMU1LQWN2OXhmd2J0eG56YThYc1RsN2xSbw?oc=5",
+     "title": "[창녕소식]겨울철 어르신 쉼터·작업장 이중 안전망 가동 등",
+     "summary": "창녕군이 겨울철을 맞아 야외 작업장과 쉼터를 중심으로 안전망을 가동합니다.",
+     "point": "지자체 동절기 안전대책을 참고하여 사업장 내 취약 시설을 점검하세요.",
+     "tags": [
+      "경남",
+      "겨울철안전",
+      "작업장안전"
+     ],
+     "addedAt": "2026-12-03T21:58:35+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-03T21:58:35+00:00"
+  },
   {
    "date": "2026-12-03",
    "items": [
