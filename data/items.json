@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:58:35+00:00",
+ "updatedAt": "2026-12-04T11:26:31+00:00",
  "days": [
   {
    "date": "2026-12-04",
@@ -461,9 +461,520 @@
       "작업장안전"
      ],
      "addedAt": "2026-12-03T21:58:35+00:00"
+    },
+    {
+     "id": "e22e9eb68716cdfc",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-11-23",
+     "source": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZYTVrSkN2NTdqT0daNGJ1aXl4T2JERlhhUkh6dkRNRXp4ZS15X3dVVDRLdlMyNkxfLXBzSTFBa0p1aVZtMzcycWV1RGtGaGREMnV3ZFNNUWVNd1JhSDFUZzBlUzcybzVYLW4w0gFwQVVfeXFMTjdlRXFoZlI1eWFQWWwyNDBmeEVsejU0Z3Jwc29Tb1hENkJITE1ZTndfaXdFc3V5aDNydGEwdlhYRzhYN05Cb3FsSnIzSm5iU0ZocWg5WUd0Z0VtYUNpZEtFUXUxcGVTMzJJNWNPQmRXYw?oc=5",
+     "title": "산재 발생부터 안전투자까지 공개…정부, 안전보건 공시 세부기준 마련",
+     "summary": "정부가 산업재해 발생 현황부터 안전보건 투자 내역까지 공개하도록 하는 안전보건 공시의 세부 기준을 마련했습니다.",
+     "point": "사업장의 안전보건 투자 및 산재 관련 공시 기준 변경 사항을 미리 확인하고 대응해야 합니다.",
+     "tags": [
+      "안전보건공시",
+      "산재",
+      "정부정책"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "1c1c4688b035c80a",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "라포르시안",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWm1scEZsQU1XUlM3U1lJZTlfZTZVOXVWREpjcnZBeU16QnBYZUdsbHphYzdQb2VtRDNkMlJ4eC14NTJGUE1pQU9PTnBxWm9qc29iTVJpWTA3alBkcUYxMUJsSl9WMktkNE5OQw?oc=5",
+     "title": "다보스병원, 용인 반도체클러스터 현장 내 특수건강검진 시설 운영",
+     "summary": "다보스병원이 용인 반도체클러스터 현장 내에 특수건강검진 시설을 마련하여 운영합니다.",
+     "point": "현장 방문형 특수건강검진 운영 사례를 참고하여 사업장 건강검진 계획에 반영하세요.",
+     "tags": [
+      "경기",
+      "특수건강검진",
+      "건강관리"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "6da0ef7494ecaad3",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "딜라이브뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FeEozbFpPcm9PaV9Ocm9XNWI5VDNRQUxDMDZ6Vlk1Sl9BNldCY3l6dU1EVENONUpLbE1HTlE0LVBZeXlUYVVHZThFUDdLWW1rVFJHQTZqSkQ3X0xMREdaVTVHUWd6Zw?oc=5",
+     "title": "서울시, 아파트 경비노동자 휴게시설 개선 지원 확대",
+     "summary": "서울시가 아파트 경비노동자를 위한 휴게시설 개선 지원 사업을 확대합니다.",
+     "point": "사업장 내 근로자 휴게시설 설치 및 개선 지원 정책을 확인하세요.",
+     "tags": [
+      "서울",
+      "휴게시설",
+      "근로자복지"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "ca85c83a4a531b8a",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "메드월드뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vVm83YnZEZzduVlVQdHMzal9CUnZxaG9QZzRBcWg5cVZmVXBvT1FLQ2tDZmI5RDBHQUhPMlBsMEFGNms4akxFcENxQWRmSVFNVVlKNFJQTWFhSDNNSEh2TjBJeUNXR3c?oc=5",
+     "title": "부산백병원, 직업성 간질성폐질환 진단·예방 협력 강화",
+     "summary": "부산백병원이 직업성 간질성폐질환의 진단과 예방을 위한 협력 체계를 강화합니다.",
+     "point": "분진 작업 사업장에서는 직업성 호흡기질환 예방 및 유소견자 관리 체계를 점검하세요.",
+     "tags": [
+      "부산",
+      "직업병",
+      "폐질환"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "e4384d9c00abcb96",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "간호사신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oRTZpc3RjQmRDeFRZZzBmUzFtRGVrdTJsRjltdVcyZFZPNkZENl9wdmM5M01ZRmVqdEwxTldrdHQ2RTdBUnpsN0wwNXFVWkwxRkJlTXRjcWcyd2sxNmtfTzZKSHhrckJRZlVwRUt3?oc=5",
+     "title": "폐질환과 일터의 연관성 어떻게 가려낼까…부산·울산 직업병 사례 공유",
+     "summary": "부산과 울산 지역에서 폐질환과 업무 관련성의 연관성을 규명하기 위한 직업병 사례가 공유되었습니다.",
+     "point": "유해인자 노출에 따른 직업성 호흡기 질환 사례를 확인하고 작업환경 개선에 활용하세요.",
+     "tags": [
+      "부산",
+      "울산",
+      "직업병",
+      "폐질환"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "d1d2908583383515",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "뉴스N제주",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03YzhsaFVjdGkxU0U3TjZGTWR6UGU2YVJtekJTMjV5R2E1SFNIOEttdkJIQ3FJNEV0S3BmTl9jWGRvZGM1ZTRpRjZyY0tmeHVCdE43NzNFeXJneHgxQUcwMGFWdW5Ka1EtaXNIVA?oc=5",
+     "title": "“현장 보건관리자와 함께 지역 산업보건 현안 머리 맞대”",
+     "summary": "현장 보건관리자들이 모여 지역의 주요 산업보건 현안에 대해 논의를 진행했습니다.",
+     "point": "지역 산업보건 협의체 활동을 참고하여 현장 보건관리 역량 강화에 활용하세요.",
+     "tags": [
+      "제주",
+      "산업보건",
+      "보건관리자"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "cf4e748190c0d5e6",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iaVAwUnlUWWdhbHJHM0I5bG1LTEx6RDFZTjhfZi1vejJhRWRER3JGdUkyWFF2UkpRMWx3MWd1RWF0X2VndTlwUGNoUmo4NTBBNlRGaVluT2tGSG8yZzRhbGtHZmM?oc=5",
+     "title": "화성특례시, 'ISO 45001' 1차 사후심사 통과로 안전보건 인증 유지",
+     "summary": "화성시가 ISO 45001 1차 사후심사를 통과하여 안전보건경영시스템 인증을 유지했습니다.",
+     "point": "안전보건경영시스템 사후관리 및 인증 유지 현황을 참고하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건경영"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "4fde49a7e6d83c32",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zQTBUYTcxNTUxbEh6MVRDSmgxeTJZUlRjQmpCeDBQb3Zsc0NNOG5vVkktTW5vel9HQzJ1RjVVeE5lNVZ5eWhKYUx0N3UzSm1JekRrUldmUEZIdWk2SlBrctIBeEFVX3lxTE1Zc3c4QlRjeGRpeDcyMG1KZzg4NGtGRDBDZF9vbkZMUmJTTWlDMGtUdUlDNWNSbjVyaW1hLU5uSm4waW85XzVFVVNiVXhRYUwzMXAwT01UUE9UeG9tUzNvN1ozaFdNbDBmNDlvT1FLTlFxbG10SFFnUw?oc=5",
+     "title": "화성시, 국제 안전보건경영시스템 인증 유지…사후심사 통과",
+     "summary": "화성시가 국제 안전보건경영시스템 사후심사를 통과해 인증을 유지했습니다.",
+     "point": "체계적인 안전보건경영시스템 운영 및 사후 심사 준비 사항을 확인하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "f2a0cfc00631c027",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "프레시안",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RkVkYkJSY3psbV9FZER0ZEJpWkwwbnNwc1ZYTmpnV2hOdVkxLW9wVzhKRExYeHVOSkIyUmhMazZoY3JYSFNqbUc2ZXdydF9Rc2Naa1NlNmpMazU4ZERiMkNKb2gwUG5odUNj?oc=5",
+     "title": "화성특례시, 안전보건경영시스템 사후심사 통과…‘ISO 45001’ 인증 유지",
+     "summary": "화성시가 안전보건경영시스템 사후심사를 통과하며 ISO 45001 인증을 계속 유지하게 되었습니다.",
+     "point": "ISO 45001 인증 사업장의 사후관리 체계를 참고하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건경영"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "c5731e589cebb800",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "KPI뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UWHk0elZHMllXTHU5NVpCMXEtS0FfVmh2MEVFZ3dsVXk4UkRLV0lZWVJreUJlOU5TYmV4em9CTFFvRTdWSm9USF9pb1Fjay1tZC1zOC1mWQ?oc=5",
+     "title": "화성시, 특례시 최초 획득 국제표준 안전경영시스템 현장 실효성 입증",
+     "summary": "화성시가 특례시 최초로 획득한 국제표준 안전경영시스템의 현장 실효성을 입증받았습니다.",
+     "point": "현장 중심의 안전보건경영시스템 운영 실효성을 점검하는 데 참고하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전경영"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "bccba47f9d57fe23",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "엔디엔뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HQUN3LXAzbTFRSTAwU3VGd1lIRW5oeERRcEtZNWVpSnlkTWNSU1dYWmhmcXIwaERTZjFRLXlTWURGVzEwUnEtdUNRZXBaNF9jaDBmM0xMS0tsTFNsdm1XeFRka1lfYTRXMHFVYklxTjVxQdIBckFVX3lxTE1HQUN3LXAzbTFRSTAwU3VGd1lIRW5oeERRcEtZNWVpSnlkTWNSU1dYWmhmcXIwaERTZjFRLXlTWURGVzEwUnEtdUNRZXBaNF9jaDBmM0xMS0tsTFNsdm1XeFRka1lfYTRXMHFVYklxTjVxQQ?oc=5",
+     "title": "화성특례시, 국제표준 'ISO 45001' 사후심사 통과... 현장 중심 안전보건체계 입증",
+     "summary": "화성시가 국제표준 ISO 45001 사후심사를 통과해 현장 중심의 안전보건체계를 입증했습니다.",
+     "point": "현장 중심의 안전보건 관리체계 구축 및 유지 방안을 확인하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건체계"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "bf7b554ed800aafa",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sMExBVkpaR1pmVVM4ZnBXQl84YTRfcDVkRVdadnBhaEszTlF2UGFIYkhjMXRNamQ2Q3J6cU1tbTB1OWx3Wi1FenNWcDBaZkd2bUZTQUF2R2V0TjV6T0dDUVo1bzlEUQ?oc=5",
+     "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
+     "summary": "화성시가 국제 안전보건경영시스템 ISO 45001 1차 사후심사를 무사히 통과했습니다.",
+     "point": "안전보건경영시스템 인증 유지 및 사후심사 절차를 참고하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "162dad7a23f1de34",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeEcxOW5lN0xvUWY1QUJXTHl3N1BkXzZhSmVPV1hrcDF2cGtmajFYNkNISUJuNWpTODJlTlp2QjRhbXJqSDUybzdocWxoMEdLY0duT2pTWllsa0pYVjRGOXZWWUFjNUZmMG5Vb1hSNkp0U0FlVzJ1bWFPUGhfSC1ZelJDMWpLeXlFSmdXS0xvN3Y0cGxVMWJxZlZRYkdPaW5sVG45U2VrOWV1c1NJQ1FqQWJMWnMxRXkxdWhTaEs1UzctZw?oc=5",
+     "title": "[화성소식]'ISO 45001' 1차 사후 심사 통과로 인증 유지...안전보건경영 체계 입증",
+     "summary": "화성시가 ISO 45001 1차 사후 심사를 통과하며 안전보건경영 체계를 다시 한번 입증했습니다.",
+     "point": "안전보건경영체계 유지 및 사후관리 방안을 확인하세요.",
+     "tags": [
+      "경기",
+      "ISO45001",
+      "안전보건경영"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "df6d653ef917a213",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFX1phemdTTXZYQy1TX0hYbUc2c1Z4OWxPck9vVFpnMUJXWFNlel9HSlgxQWR4ZWF6NVdVSDJMUnpOMkdHcm1JeEtESWFETXRaQ2liZi03cHJxTnFDRzNLZnFDaWQxZkRV?oc=5",
+     "title": "마인드뮤, 연세이음심리상담센터와 EAP 상담 업무협약 체결",
+     "summary": "마인드뮤가 연세이음심리상담센터와 근로자 지원 프로그램(EAP) 상담을 위한 업무협약을 체결했습니다.",
+     "point": "근로자 직무스트레스 관리 및 정신건강 증진을 위한 EAP 도입을 검토하세요.",
+     "tags": [
+      "EAP",
+      "심리상담",
+      "직무스트레스"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "675d46c2d6ee8854",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wWm82Z05hZFhxUlNkRVdQZ3J4ZVNFZFlFTm0wQ2ZJSjhXdTFvam1QbkJsbzQtTzVxQWJOd0N6a1RKWXBnMDBfcUk1TmFoV3ZPQzQtc0NqWXUxSlhrb0Fsd3ZiOTc0dW1FTGFoVnNFZWs?oc=5",
+     "title": "올 3분기 뇌심질환 산재로 272명 숨져… “전조 증상 살펴야”",
+     "summary": "올해 3분기 동안 뇌심혈관질환으로 인한 산재 사망자가 다수 발생하여 평소 전조 증상 관찰의 중요성이 강조되었습니다.",
+     "point": "고위험군 근로자를 대상으로 뇌심혈관질환 위험요인을 파악하고 건강상담을 실시해야 합니다.",
+     "tags": [
+      "뇌심혈관질환",
+      "산업재해",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "9692342de0b9b56d",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jcG1Nd2pGNlJrOXFDQ1htQTBxYWtHd3k4V1dhTjlzQ0tzLTk5a1V4UGROeFpkSGVWRDdGQ09sMURrZm1jaEZPVGx2SmtRT0xfeGlBanJkZ0xxZ3k1UkNoREhR?oc=5",
+     "title": "서울특별시 강남구보건소 건강돌봄센터 기간제근로자(간호사) 채용 공고",
+     "summary": "서울특별시 강남구보건소 건강돌봄센터에서 기간제 근로자(간호사)를 채용합니다.",
+     "point": "",
+     "tags": [
+      "서울",
+      "간호사채용",
+      "보건소"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "67a938d9eba7132c",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-04",
+     "source": "데일리방산",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtN2xrb1hyVVVOVl9SV3hiS2drd0haeEdkUTUzaE96S3BHNExaY01mVEFEMTBFb2xPWm96YVdXcFVwanpvQ1FSaFRFUGIzU2hQZXh3RUpKVXlUcW9KLVk0TzhMY1FNQ29fVVJiWWRuRVY?oc=5",
+     "title": "한화에어로 대전, 182일 만에 부분 작업중지 해제···세 차례 폭발로 13명 숨져",
+     "summary": "폭발 사고로 작업중지가 내려졌던 사업장이 사고 발생 182일 만에 부분 작업중지가 해제되었습니다.",
+     "point": "유사 공정에서의 안전 관리 실태를 점검하고 비상대응 체계를 재정비해야 합니다.",
+     "tags": [
+      "작업중지",
+      "중대재해",
+      "제조업"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "ac4e8d60d92bdad5",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "스마트비즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JdkZUYnMwNC1CTTZTNGtKLXhGN0xIdzg3S1loWDBFZnhtYmhMc3VoVUdIa010cm9qeG9kYUctaXIwWmdfSW01UnFKSzZjZlBWRTIzNV83WGtDSk9lSTZnWi1WVXNGazNYOW1udw?oc=5",
+     "title": "한파에 멈추는 건설현장···롯데건설, 취약 현장 57곳 특별점검",
+     "summary": "롯데건설이 동절기 한파에 대비해 취약 현장 57곳을 대상으로 특별 안전점검을 실시했습니다.",
+     "point": "사업장 내 한파 취약 구역을 점검하고 동파 및 한랭질환 예방 조치를 강화해야 합니다.",
+     "tags": [
+      "건설안전",
+      "한랭질환",
+      "특별점검"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "d420315fa24e8b1d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-03",
+     "source": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NZmtnUWVkVVFlc1ZzSGlfanNGREE0ZmpwY2VLcHdlUFAxeHAwbmY0Z29EN2NHRUhBQUpWbnBwMTIyLWtOeVA0VWI4N1B4NXc1eTNTVXJTZ0FreVU0bHdSOWlTem1jTTh5?oc=5",
+     "title": "겨울철 건설현장 한랭질환 비상, 저체온증 초기신호 주의보",
+     "summary": "겨울철 건설현장에서 한랭질환 발생 위험이 커짐에 따라 저체온증 등 초기 증상에 대한 주의가 요구됩니다.",
+     "point": "야외 작업 근로자를 대상으로 한랭질환 초기 증상을 교육하고 따뜻한 장소와 음료를 제공해야 합니다.",
+     "tags": [
+      "한랭질환",
+      "저체온증",
+      "동절기안전"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "2272ca8d2f2574dc",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xZm85bURXaXI4b2hzSVdYQnNNQ0RITWtZSEVRSk4zSzluaHZRemlJNFNPbEREQ1VTc2JzYVdnZ0RGMUZuc25KNEcxam1KTnJTbE0zeldoaUNFQ3ZaZmVTZnh5dDczU2c?oc=5",
+     "title": "LG유플러스, 지난해 노동자 사망사고…중대재해 공시",
+     "summary": "과거 발생한 노동자 사망사고와 관련해 중대재해 발생 사실이 공식 공시되었습니다.",
+     "point": "유사한 사고가 재발하지 않도록 사내 안전보건 관리체계와 현장 위험성평가를 점검해야 합니다.",
+     "tags": [
+      "중대재해",
+      "사망사고",
+      "안전보건관리"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "7bbc610a3e5535a2",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "비즈중앙",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5NzhfU2JvUWpobTFsWjl6a2NaQXVaTWR4UDdHVEZQaHJPLXFfR2xsdE5UcUMyeDQ4RVpXbmRUVmxCcnd5Z1ZSMUNIUWVYNWhjdjRMeXZ4eDF2eTM2aGlQMU1JR2hLWFVmbllPOHUzU0o?oc=5",
+     "title": "부산 주상복합 옥상서 하청 노동자 추락사…시공사 대표 집행유예",
+     "summary": "건설현장 옥상에서 발생한 하청 노동자 추락 사망사고에 대해 시공사 대표에게 집행유예가 선고되었습니다.",
+     "point": "고위험 작업 시 추락 방지 시설 설치 및 안전대 착용 여부를 철저히 관리해야 합니다.",
+     "tags": [
+      "추락사고",
+      "하청노동자",
+      "중대재해처벌법"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "fa385e380b5c3edf",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-02",
+     "source": "비즈중앙",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeFlKTUhQQWczcjBfSWtwd253STktSlBRRzRKcVE1SlVhU0lZRUNyQ2R4NG50cWFVS1J2YjNXcnNlSnB2ZnVCclBXNENtMG1jNkxhUm5uQ2FSNkdqd0FuUFJwcmsxcGIwN0F4LW55NHc?oc=5",
+     "title": "여수 금호티앤엘서 석탄 저장고 청소 중 매몰…1명 사망·1명 중상",
+     "summary": "석탄 저장고 청소 작업 중 발생한 매몰 사고로 인해 사상자가 발생했습니다.",
+     "point": "밀폐공간 작업 시 질식 및 매몰 위험에 대비한 안전수칙 준수 여부를 감독해야 합니다.",
+     "tags": [
+      "밀폐공간",
+      "매몰사고",
+      "안전수칙"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "4df177614344e605",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-01",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1acXR2MGdfMFFoTVo5YkJWSzRraVVtMnpQcWFPLW9ZT3hKMDVKYjZGMWVScjhRc2F0WWNROWJ4TzhkZ3VHUVJNMDFaSFF1WDhFOUxkUlNjYTNWbldvWVFHMHlQaHhkT1otb01UZU5GVkk?oc=5",
+     "title": "LG유플러스 평촌2센터 사망사고 중대재해 인정·공시",
+     "summary": "센터 내 발생한 사망사고가 중대재해로 공식 인정되어 공시되었습니다.",
+     "point": "작업장 내 잠재 위험요인을 재확인하고 현장 안전점검을 강화해야 합니다.",
+     "tags": [
+      "중대재해",
+      "사망사고",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "90407046e963c540",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-04",
+     "source": "후생신보",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UeHRTTlRCNnNmWWVFX3FqRWhmMF9CY1VPZWNnYWp2eEVWR0dUNHN4cFlEMnBMYWJheU90cnd0aVpqMm5D?oc=5",
+     "title": "다보스병원, 용인 반도체클러스터 근로자 건강관리 나선다",
+     "summary": "다보스병원이 용인 반도체클러스터 근로자들의 건강관리를 지원하기 위한 활동에 나섰습니다.",
+     "point": "인근 지역 근로자 건강관리 연계 방안 및 특수건강검진 협력 체계를 참고하세요.",
+     "tags": [
+      "경기",
+      "건강관리",
+      "특수건강검진"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "ed904b211746b47d",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-04",
+     "source": "경인신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jUkhZeEVId1dxeGg4LTBhQzkxTVFTSmd1SkJpTWZvLXQ5bVlxQUhFMFpzRFo1ZTJTZVFwVFRmcW5nSmRBUTIzbDNPWWtoeDlFM0g4a0F1OGhvdzJFYmU3WHdlVjBtNzg?oc=5",
+     "title": "다보스병원, 용인 반도체클러스터 근로자 건강관리 앞장",
+     "summary": "다보스병원이 용인 반도체클러스터 근로자의 건강관리를 앞장서 지원하고 있습니다.",
+     "point": "지역 내 의료기관과 연계한 근로자 건강증진 방안을 살펴보세요.",
+     "tags": [
+      "경기",
+      "근로자건강",
+      "보건관리"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "06fc4b9111cb35ee",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-04",
+     "source": "마음건강 길",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtT0hsbTRKaDdncVBYaGJrQVQzWFBkTW1WWmFvZ0psUWc1WUVBLWNJeTNzRHc2TXgwUWpub0JzVV9INkVpaXljdkloOVFyVDNiQ3BkdzQtT0FZbmVKOGYyZ0dMMlMzWF85ZGc?oc=5",
+     "title": "\"죽도록 일하면 정말로 죽는다\"",
+     "summary": "과도한 업무와 스트레스가 노동자의 건강과 생명에 심각한 위협이 된다는 경고의 메시지입니다.",
+     "point": "장시간 노동과 직무 스트레스에 시달리는 근로자의 건강 이상 신호를 주의 깊게 살펴야 합니다.",
+     "tags": [
+      "직무스트레스",
+      "뇌심혈관질환",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "823ac24c3affdf2c",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-04",
+     "source": "은평시민신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Uc05rZUlEQ25OQkdXd01QTjg2YzRwYWFObzc3TjR3UzhKUUtpM1ZUUy16UHdKOF9Ta0VGbmhJcFYxdUxkU1ROSzZzR0ZTUHdyZ3hOdFZVOVJ1djNTYU5zbXJmZnJSQVE?oc=5",
+     "title": "귀 어두운 게 정말 나이 탓일까요",
+     "summary": "청력 저하가 단순 노화 현상뿐만 아니라 소음성 난청 등 직업적 원인에 기인할 수 있음을 다뤘습니다.",
+     "point": "소음 작업장 근로자의 청력보호구 착용 상태를 점검하고 특수건강진단 결과를 확인해야 합니다.",
+     "tags": [
+      "소음성난청",
+      "특수건강진단",
+      "청력보호"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "8b78f67ab66caf03",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-03",
+     "source": "연합투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SRFBpTDdYcWFCOURvX1JsdnFhLWo3T25uYnA3TWFHV2FUaEZPd0pfdTFaTmdkZXFwcVhuSjZIc3N5cDRZZEhablFJcG5OV3p6a2FFZW1oenhfR3RUNU9WNTNSakxpaHZvT0Rj0gFvQVVfeXFMT2NzbC1CY2JRZ2wwcEFaMzZMS2NjX2U4Zi03eV9zc2EzR2RpLVByVWRfN3pSY1Z5bjE5QjNiXzluMGR0dWZ2WnU5TWlDZjJLS2FtY1Z3eUt3QWdQZ29oX3VUa0NNb2RQTjFSUGdWcXhJ?oc=5",
+     "title": "대전교통공사, 책과 문화로 직원 마음건강 챙긴다..원도심 ‘인사이트 투어’ 운영",
+     "summary": "대전교통공사가 임직원의 마음건강 증진을 위해 책과 문화가 있는 인사이트 투어를 운영합니다.",
+     "point": "근로자 정서 함양 및 직무 스트레스 해소를 위한 사내 문화 프로그램 기획에 참고하세요.",
+     "tags": [
+      "대전",
+      "마음건강",
+      "근로자복지"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "d3b213c88f7b96ac",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-02",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FbHJ1Z1BJSHZUaENrREFyMUdIQmdYOGd0bjVqTU1qREF2VzhZSWNyc0VyLTBUYnM1RU9YQWtBeExVVWFyQl9JWG5BYWlOOHVyVUFFMnVhOFlDZU5YTzF3dNIBYEFVX3lxTE5FbHJ1Z1BJSHZUaENrREFyMUdIQmdYOGd0bjVqTU1qREF2VzhZSWNyc0VyLTBUYnM1RU9YQWtBeExVVWFyQl9JWG5BYWlOOHVyVUFFMnVhOFlDZU5YTzF3dA?oc=5",
+     "title": "[삶] \"남편은 울먹였다…숨진 아내가 퇴근후 쉬는걸 한번도 못봤다며\"",
+     "summary": "휴식 없이 장시간 일하다 사망한 노동자의 안타까운 사연을 통해 과로의 위험성을 조명했습니다.",
+     "point": "현장 내 장시간 근로 실태를 점검하고 충분한 휴게 시간이 보장되도록 관리해야 합니다.",
+     "tags": [
+      "과로사",
+      "장시간근로",
+      "직무스트레스"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
+    },
+    {
+     "id": "510d8e0533563cbf",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-02",
+     "source": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yVFNyRTVuWG5NdkJfcUtzMDFtd05Md01XS3VWeHFXdDF1aUFlNzV3T3k1d0RvX2QwemNPR1B6ZGJwcXpJRmhlYXNWcEdGQXdHSi1J?oc=5",
+     "title": "“죽도록 일하면 정말 죽는다”…김현주 교수의 경고",
+     "summary": "전문가의 목소리를 빌어 과중한 업무가 생명을 위협할 수 있음을 경고했습니다.",
+     "point": "근로자의 업무 부담을 줄이고 적정한 휴식을 보장하는 보건관리 대책을 수립해야 합니다.",
+     "tags": [
+      "과로",
+      "직무스트레스",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-04T11:26:31+00:00"
     }
    ],
-   "updatedAt": "2026-12-03T21:58:35+00:00"
+   "updatedAt": "2026-12-04T11:26:31+00:00"
   },
   {
    "date": "2026-12-03",
