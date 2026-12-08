@@ -1,6 +1,503 @@
 {
- "updatedAt": "2026-12-07T03:59:43+00:00",
+ "updatedAt": "2026-12-08T08:00:28+00:00",
  "days": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "dedab654c6f55e73",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRzVRZTE2WHpUWUpmY1FYRkVVZjNTWlNDeU9icVA2MkxILXpPU2o1STZWVm9jX0IyTGVBa1NXdnFieEtiWkdBM3NadmdGdmlWOWVSUUY1bGQzTUk?oc=5",
+     "title": "6명 숨진 부산 리조트 화재 시공사 삼정 대표들 1심 징역 7년(종합)",
+     "summary": "부산 리조트 화재 사고와 관련해 시공사 대표들이 1심에서 징역 7년을 선고받았다.",
+     "point": "중대재해처벌법 및 안전관리 소홀에 대한 엄중한 법적 책임을 인지하고 현장 화재 예방 및 안전관리를 강화한다.",
+     "tags": [
+      "중대재해처벌법",
+      "화재사고",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "21476c4bad02e60f",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "부산일보",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZVF2UHp6akFhT0YyNGVKMkVSUGk1b2hjSjZUUWtYUndGcnJfNGMxNkN3YmJKa2taSTlVX1VnMExjak5WczNEYU9xd3h0N0UyM2xnMEo2NHRvcHk0MVJmMEhac1hDdFBYMFBGNUxibGNFVXJH?oc=5",
+     "title": "기장 반얀트리 화재 1심, 삼정 경영진 징역 7년…법정구속은 안 해",
+     "summary": "기장 반얀트리 화재 사고 1심 재판에서 경영진에게 징역 7년이 선고되었다.",
+     "point": "건설현장 및 사업장 내 화재 안전 수칙 준수와 경영 책임자의 안전보건 확보 의무를 재확인한다.",
+     "tags": [
+      "중대재해처벌법",
+      "법원판결",
+      "화재예방"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "fbbc2bc69c7e25a6",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "국제신문",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaGtRWHFzR2lVTVY2NWhaLXNQT2tLS2U1V2F4aFBCX0VWOF8zX0pzczlpQ0lMcngyeEtfQ2FnZ1hLaUVVeEswb2Z4WS1Na3V0OEJvaHl0R2lHUmlFVVhfSU9LbDZlSFdSbWZWZFJiV3BVWkY1NlVYRHFuSDRvLW5zOGxnTVpOWU1vMHQw?oc=5",
+     "title": "‘6명 사망’ 부산 기장군 리조트 공사 화재 참사, 경영책임자 징역 7년",
+     "summary": "다수의 사망자가 발생한 부산 기장군 리조트 공사 화재 참사와 관련해 경영책임자에게 징역 7년이 선고되었다.",
+     "point": "중대재해 발생 시 경영책임자에 대한 실형 선고 사례를 통해 현장 안전보건 관리체계의 실효성을 높인다.",
+     "tags": [
+      "중대재해처벌법",
+      "경영책임자",
+      "사고사례"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "212bb3464ecb4b88",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "아웃소싱타임스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aX25wSmhmZWtUR2VUZVBwQlVSOWVDb2ViMzRUTW1FWDljRWtKRHpWNU1kYWV3emMyUFJLLVowVnNlRm51a19EV2tFcTNUNy1jNG5tTGZRS2hRaXo2dVpyNC13NWFvSHRfeVBqbXV0dWdJdw?oc=5",
+     "title": "[체크] 12월 시행 노동관계 법령…8일 사업장 불시 감독 원칙, 10일 거짓 구인광고 시정명령",
+     "summary": "12월부터 사업장 불시 감독 원칙 적용 및 거짓 구인광고 시정명령 등 노동관계 법령이 시행됩니다.",
+     "point": "노동부 불시 감독에 대비해 사업장 내 법 위반 요소가 없는지 사전 점검하세요.",
+     "tags": [
+      "노동법",
+      "근로감독",
+      "법령시행"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00",
+     "eventDate": "2026-12-08"
+    },
+    {
+     "id": "1137455550c45b7a",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNdTVYaXlyNlJvMXJrcFRESWJoWHh2UjZiMG1oMG1TYklQUWp0UzYtcmN1RHd5WmZBamNQYkpnLU1ZUG16cTRRZWozUUJDc1Z4V3BXa1BicXp1dGFBRlE4ZjhzRmlweUcyMVdsUHBDNGRIY0kx0gF0QVVfeXFMUE11NVhpeXI2Um8xcmtwVERJYmhYeHZSNmIwbWgwbVNiSVBRanRTNi1yY3VEd3laZkFqY1BiSmctTVlQbXpxNFFlajNRQkNzVnhXcFdrUGJxenV0YUFGUThmOHNGaXB5RzIxV2xQcEM0ZEhjSTE?oc=5",
+     "title": "아이에스동서 계열 영흥산업환경서 용역 근로자 사망…아스콘 제조·건설폐기물 처리 중단",
+     "summary": "아스콘 제조 및 폐기물 처리 사업장에서 용역 근로자가 사망하는 중대재해가 발생해 관련 작업이 중단되었습니다.",
+     "point": "제조 및 폐기물 처리 공정 내 끼임 및 협착 위험 요인을 긴급 점검하세요.",
+     "tags": [
+      "중대재해",
+      "사망사고",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00",
+     "eventDate": "2026-12-08"
+    },
+    {
+     "id": "9c486fccccc34c71",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-08",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200383",
+     "title": "[훈령] 근로감독관 집무규정(산업안전보건) 전부개정",
+     "summary": "근로감독관 집무규정 중 산업안전보건 분야가 전부 개정되었습니다.",
+     "point": "변경된 산업안전보건 근로감독 기준과 지침을 파악하여 사내 안전보건 규정과 대비 태세를 점검하세요.",
+     "tags": [
+      "산업안전보건",
+      "근로감독관",
+      "집무규정"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "b32695fa5e857415",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-07",
+     "source": "행정신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wUUVCMlplRVh1UGQycHVsR0J2M0NCR29RbHQzeE9IOFlXcVVZMllUcDFRZ1ZzM0dlNk5aa1VHUGtKX2JFMEVHWkN6VnJaUHVNV0hjQ2w3TElUT1VfLWxJV0ZNdlFHaThTYXR5ZA?oc=5",
+     "title": "고용노동부'노동감독관 직무집행법' 시행으로,중앙과 지방이 함께 노동이 존중받고 안전한 일터를 만들어 나가겠습니다.",
+     "summary": "노동감독관 직무집행법 시행에 따라 중앙과 지방이 협력하여 안전한 일터 조성을 위한 감독을 강화합니다.",
+     "point": "강화된 근로감독 체계에 발맞추어 산업안전보건 관련 법적 기준을 엄격히 준수하세요.",
+     "tags": [
+      "노동감독관",
+      "근로감독",
+      "법령시행"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00",
+     "eventDate": "2026-12-07"
+    },
+    {
+     "id": "5aab67c2269d3663",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-06",
+     "source": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XLXgzNmpoeDhmbE45SzNhZW85WTBpeXpxa25HNWNoUHl5SGlIOXBGMENTc2hvX083TlluSm1pU0F5dmhCWkxSX2hyMDdkY1ctVlFRRWJTUnhSTnhfSm91OENCbkJ1T1BQSmZlcU5kVjUydw?oc=5",
+     "title": "30대 청소노동자, 은평구 수거 작업 중 청소차량 끼임 사고로 숨져",
+     "summary": "청소 작업 중 청소차량에 끼이는 사고로 노동자가 사망하는 중대재해가 발생했습니다.",
+     "point": "차량계 하역운반기계 및 청소차량 관련 작업 시 방호장치와 작업 지침을 철저히 준수하세요.",
+     "tags": [
+      "중대재해",
+      "끼임사고",
+      "차량안전"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00",
+     "eventDate": "2026-12-06"
+    },
+    {
+     "id": "afcd4bc4800f8bc5",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "농수축산신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qVkFaYkNqeGx2M0c2bXZFeHB0eWJ0T1NnT2FadENrdnZGTTdLU0FMQVFIVE4ybXk2cDBXVTB0T0VZeDBELTh5c2ZmQkNael9rUnJFaGJmRTNoNjJIeHhlUy0ySzNBQzlhNnVUag?oc=5",
+     "title": "전남광주농기원, 2027년 농작업안전관리자 21명 모집",
+     "summary": "전남광주농기원에서 2027년 활동할 농작업안전관리자 21명을 모집한다.",
+     "point": "",
+     "tags": [
+      "전남",
+      "광주",
+      "채용",
+      "안전관리자"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "1a332d948d6ad118",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZOHdWMW5pbVJ4ak5YZ2UwTmEyNGgzRWJ1VFVwRnE3UVd0T3hGeDFRNUNVWWM1SXhqQmJ0VTdkdnZhU1JuaUJOQ0JvS3NrRTNvckJ5OWkyYmpXM01FUmcw?oc=5",
+     "title": "연구실 사고 3년째 ‘0’···호서대 안전관리 비결 전국 대학에 공유한다",
+     "summary": "연구실 안전사고를 예방한 우수 대학의 안전관리 비결과 노하우가 공유되었습니다.",
+     "point": "사업장 내 연구실 및 실험실 안전관리 체계를 개선하는 데 참고하세요.",
+     "tags": [
+      "연구실안전",
+      "안전관리",
+      "우수사례"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "3f093e74d415f5b2",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "메디포뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IV0JTaDNTeUZLeGZoel9sdW41YXVUeWxwNTBhcGNha2xwa2kyTjczeng3Tks3RFd1UnZxaDB3VUZVTGFfQ2JaSVRpSjJ0Mkx2Qm1SSE9rUGswSnl6QW1nZXVHOFY?oc=5",
+     "title": "복지부, 1인가구 영양 돌봄·산단 근로자 건강관리 사례 공유",
+     "summary": "보건복지부가 1인 가구 영양 돌봄과 산업단지 근로자 건강관리 우수 사례를 공유했습니다.",
+     "point": "산업단지 근로자의 건강증진 및 영양 관리 프로그램 기획 시 우수 사례를 벤치마킹하세요.",
+     "tags": [
+      "건강증진",
+      "산업단지",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "7620d18fb1761c6a",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "한국재난뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nS09tQUEzQkgwVDJLaEZHN2VLZUgtR3pjWFlmaWRja3VwYnNmZXhTeGRUZDV2QUtrb255WjFIdkgwN3ByNm1wbHJTVU52czJjWmUzQ0NueDR5WHROUXY3M2dNRVhxbFFFV1E?oc=5",
+     "title": "1인 가구 식생활부터 산업단지 근로자 건강관리까지... 지역 우수사례 공유",
+     "summary": "지역사회 내 1인 가구 식생활 지원과 산업단지 근로자 건강관리를 아우르는 우수 사례가 공유되었습니다.",
+     "point": "사내 근로자 건강증진 프로그램 운영 시 지역사회 우수 사례를 참고해 도입 방안을 검토하세요.",
+     "tags": [
+      "건강증진",
+      "산업단지",
+      "우수사례"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "3cb7654365938737",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSRDRVR1BVdUN0YWxOWDlRVkpCUG1VTjlqdVlhdV9ETUdVU0ZLZ2FqVUNxa1VVUWZLTWVER0RvYVJRNWszSTZNZUpuWGEwSXNhWm81Q3lKZE5NSE5kRThESUhn?oc=5",
+     "title": "1인가구 식생활 ~ 근로자 건강관리까지, 지역사회 건강증진 우수사례 성과 공유",
+     "summary": "근로자 건강관리 및 1인 가구 식생활 지원을 포함한 지역사회 건강증진 성과가 공유되었습니다.",
+     "point": "사내 보건관리 프로그램의 질을 높이기 위해 타 기관의 건강증진 우수 사례를 활용하세요.",
+     "tags": [
+      "건강증진",
+      "근로자건강",
+      "우수사례"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "728c604906407f0e",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200398",
+     "title": "[고시] 정의로운전환 특별지구의 지정기준 등에 관한 고시",
+     "summary": "정의로운전환 특별지구의 지정 기준 등에 관한 고시가 제정·시행됩니다.",
+     "point": "산업 전환 과정에 있는 지역의 사업장은 관련 고시 내용을 숙지하세요.",
+     "tags": [
+      "정의로운전환",
+      "특별지구",
+      "고시제정"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "a0713305426fa90b",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200392",
+     "title": "[훈령] 노동감독관집무규정 일부개정",
+     "summary": "노동감독관집무규정이 일부 개정되었습니다.",
+     "point": "노동부 감독 방향 변화에 맞춰 사업장 내 산업안전보건 점검 사항을 재정비하세요.",
+     "tags": [
+      "노동감독관",
+      "집무규정",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "784db80db6f714e4",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-07",
+     "source": "농민신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bal9ucFRobTBkclpLakxXbFNEMDZlTS1rczNRWlg3MVdJTjlRSkoxYnl5cXdFc0tKSTFhY2pEZHoyMUlJUGFLbU11eE93ek4yVHY2OGJBZXF3dw?oc=5",
+     "title": "강원도농기원, 농작업안전관리자 18명 모집",
+     "summary": "강원도농기원에서 농작업안전관리자 18명을 모집한다.",
+     "point": "",
+     "tags": [
+      "강원",
+      "채용",
+      "안전관리자"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "45bfee9d8230eadd",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-07",
+     "source": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rMFk3TjlkeEFnUnoyQVhsdE83dGdlSk1tSHRpQzJpYmdaTGNfV1ZpSWpMUmZ2MXlrWkFrcHd3RGl4UEZrd1loNEFqVHhxUE9TcFozWFJMTzZoQ3N6SXNqaWozdGg?oc=5",
+     "title": "삼성전자 노동자 자녀 희귀질환 산재 인정하고도 보상 거부…헌재로",
+     "summary": "삼성전자 노동자 자녀의 희귀질환 산재 인정 이후에도 보상이 거부되면서 헌법재판소 판단을 받게 되었습니다.",
+     "point": "직업병 산재 판정과 후속 보상 관련 법적 쟁점을 주의 깊게 살펴보세요.",
+     "tags": [
+      "산재",
+      "희귀질환",
+      "법적쟁점"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "054c1ecab0ad6cfb",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-07",
+     "source": "경북일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYkRjRlV2cldPNGw5Zk5yVlZMd1cyVEg2M2ZaeWlVR3VvYThtNFJfUVdEQ3VhbzdpWVJvS1gzc0cwRmw0aXgzenhEY0E0VGlMcTJNMDVzTFhqVnhSTkYzYnM0aEdCcmVzUGl1Z0w1MA?oc=5",
+     "title": "안전한 일터 만들면 금융 혜택…신보, 기업 지원 나선다",
+     "summary": "신용보증기금이 안전한 일터를 조성하는 기업에 금융 혜택을 제공하는 지원 사업에 나섭니다.",
+     "point": "사업장 안전보건 투자 확대 및 정부·기관 지원 혜택 연계 가능 여부를 확인해 보세요.",
+     "tags": [
+      "안전투자",
+      "금융혜택",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "5e4431fc1bac8af4",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-07",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20368",
+     "title": "「노동감독관 직무집행법」 시행으로,중앙과 지방이 함께 노동이 존중받고 안전한 일터를 만들어 나가겠습니다.",
+     "summary": "노동감독관 직무집행법 시행에 따라 중앙과 지방이 협력하여 안전한 일터 조성을 추진합니다.",
+     "point": "노동감독 관련 법령 시행에 따른 사업장 내 안전보건 관리 체계를 점검하세요.",
+     "tags": [
+      "노동감독관",
+      "직무집행법",
+      "법령시행"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "b309dc6069cd917a",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOXVkTFEtN24tZnFTS2F4bnRIYWNONjZ3eXh6bGcxZTFWd3gyckpjSjUtNWJ6SXpScmRGdXJDMnFGRXJUQzlkWXAzWjdNSUU3NGJRS0x1LXhEdi0wV19rT3h1aVZqQjRyVlZQN0VGUQ?oc=5",
+     "title": "무안군, 유해인자 근로자 대상 특수건강진단 실시",
+     "summary": "무안군이 유해인자에 노출되는 근로자를 대상으로 특수건강진단을 실시했다.",
+     "point": "사업장 내 유해인자 노출 근로자의 특수건강진단 실시 현황과 결과를 점검하고 관리해야 한다.",
+     "tags": [
+      "특수건강진단",
+      "유해인자",
+      "직업병예방"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "c7d77d3897a53273",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "더파워",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sZkdpZ0ZQNGRGUnhFNXE4dzliX3pEcFBVazJaSEJUU2VhOUtLN1liQ1hNb3J4aDk0MDZSS2ZBbXZKaGMtUG9NS2ZjZ21yV3lVN3Y1b1h5anpQa3ctTXVnQ084ZXJONndIaE1wRmdfYWdlbmJlN1cwamZqUGJkQQ?oc=5",
+     "title": "김제시, 현업근로자 파상풍 예방접종 지원 논의…노사 안전대책 점검",
+     "summary": "김제시가 현업근로자를 위한 파상풍 예방접종 지원을 논의하고 노사 안전대책을 점검했다.",
+     "point": "야외 작업이나 오염물질 취급 근로자를 위한 감염병 예방접종 지원 방안을 검토한다.",
+     "tags": [
+      "예방접종",
+      "안전대책",
+      "감염병예방"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "ad07d9e55d0a6998",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "의학신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZRXZ5ZDZ1dS13aHhxcnVXQTZDYlR3WGpMZVJfa3pKLWJwT0o5Nzh3M2VINjQzbmx2VVo4XzZQUWpsQUxvU3lYc0dReWRZbjVHdGtBQlJrSTZjUmJuTHhtQXFsRG50dDY3dUE?oc=5",
+     "title": "강원직업병안심센터, 유관기관 협력 강화 간담회 개최",
+     "summary": "강원직업병안심센터가 유관기관과의 협력을 강화하기 위한 간담회를 개최했다.",
+     "point": "직업병 예방 및 조기 발견을 위해 지역별 직업병안심센터와의 연계 체계를 숙지한다.",
+     "tags": [
+      "직업병안심센터",
+      "유관기관",
+      "직업병"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "5cc87148374b2fdb",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "성동저널",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuYUE0M0xKQ1hESWNEckJfN29YMDZvaDdKQUFHbnJCQWVsQUFTODJSNjl0V1FZUERtSFJuQTVLQ29NOUtJSENUZDF1bGVkU3hscFdiR1hSNFBjWmtJRDhwZWxCWHE0aXhXd282bVg3c2U?oc=5",
+     "title": "성동공단, ISO 45001 12년 연속 인증...안전경영 우수·지속성 입증",
+     "summary": "성동공단이 ISO 45001 인증을 12년 연속 획득하며 안전경영의 우수성을 입증했다.",
+     "point": "안전보건경영시스템(ISO 45001) 인증 유지 및 지속적인 개선 활동을 관리한다.",
+     "tags": [
+      "ISO45001",
+      "안전경영",
+      "안전보건경영시스템"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "16242d9a5b038087",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkWERaal9GbnBDX0lFY1Y5bGUtUGR6YWcyMXdxSHk3U0tiZ0FIOFBnd09vTUtPa2lpQ2NwLWVNQzVZUQ?oc=5",
+     "title": "제천시, 체계적 수처리·안전보건 관리로 공공하수도 운영 역량 입증",
+     "summary": "제천시가 체계적인 수처리 및 안전보건 관리를 통해 공공하수도 운영 역량을 인정받았다.",
+     "point": "수질 정화 및 하수도 운영시설에서의 유해가스 질식 및 안전사고 예방 체계를 점검한다.",
+     "tags": [
+      "안전보건",
+      "시설관리",
+      "질식재해예방"
+     ],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "49a115c625243d64",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "한국영농신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iUFFYTGhuMldSUnVGV19EZTFEcjRYQjZJVVk0U2VoYzhaVjVKUElLcjVvUzI0aGx2TFI3ZFVla21rQlRFdjlBR1d2TXIwbFhCaG05VngzbzVIR1RVbVd6Qjg1SWpJekNlRHNLa3hB?oc=5",
+     "title": "농가 안전 파수꾼 나선다…전남광주농기원, 농작업안전관리자 21명 모집",
+     "summary": "농가 안전 파수꾼 나선다…전남광주농기원, 농작업안전관리자 21명 모집 한국영농신문",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "455eb034b019f7ab",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoXy1rS2F2OTNEN0lMWVc0WHc0Sk5PN2ZxTUFWcHBkbFVNaHVyLXhyeUtkOU5VTW1jWmhOUGdOaDlWbEVZSk9TcnNIdXlFMHVrYzV6SkJVMFdJVHIwRmlGQmRfcVJXcEt0UTh4SE1uWQ?oc=5",
+     "title": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예",
+     "summary": "추락 위험 지적받고도 난간 미설치…72m 추락사 건설사 대표 1심 집행유예 세이프티퍼스트닷뉴스",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "40c012fdeab631d6",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mRVVHVktlRFpSQ3JiMG1KZjkwblM2SDJ0enBGR3FVR0s5aWhPVnZKdWNkbXlJa28waEZiSVFkVXJ2TEptY2VaUXRvdjR1QktfUnhHdmFScGtTbVpEOUhRbkUxaTlVNURjNHBwem5LSHc?oc=5",
+     "title": "서울관광재단, 지방출자·출연기관 첫 건강친화기업 연장 인증",
+     "summary": "서울관광재단, 지방출자·출연기관 첫 건강친화기업 연장 인증 숙박매거진",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "5020954e3b5c7e42",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvV09oOXpXWl9EeC1HVmlIT29tREZVU3hkenFtX0xTcXcwV1A3VDJjRm5DaHdjNmJtZGxhZ0pweW5ic2w5a1FOenBlWERfUDdJWjFnd1Ffby1OSkJrZkZJQXJKemNBNWdOaFE?oc=5",
+     "title": "충남 서산시, 충남도 정신건강사업 평가 ‘최우수기관’ 선정",
+     "summary": "충남 서산시, 충남도 정신건강사업 평가 ‘최우수기관’ 선정 충청매일",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "d7d74604358e1d33",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "타임뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MM2pERzdjRUlPUy1BSHEwZ2NKWms0NlFNcXNWV210dTVkZEFORTd6eWZTWklEZi1wc2VzMkpEWjFEcEtmaUVscFB0MXBKWlpFbFpmcA?oc=5",
+     "title": "서산시, 충남도 정신건강사업 평가 '최우수기관' 선정",
+     "summary": "서산시, 충남도 정신건강사업 평가 '최우수기관' 선정 타임뉴스",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    },
+    {
+     "id": "cd0221180a3021cf",
+     "cat": "notice",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYS1dIMEF1eU9ueFVIM3lVOXZiSWV3WFBYcUJsLTh5QnppbzEwSEVXUlZ6cFRYTHFUc3ZWcUIwcFZER3ZacklqakxkNjdZM2U2blJLcGdJSFlUVENxTjJNLUF5SkgwZEhfZW1pWmVWaw?oc=5",
+     "title": "택배노동자 겨울철 건강 지킨다…노사발전재단, 한랭질환 예방 캠페인",
+     "summary": "택배노동자 겨울철 건강 지킨다…노사발전재단, 한랭질환 예방 캠페인 세이프티퍼스트닷뉴스",
+     "point": "",
+     "tags": [],
+     "addedAt": "2026-12-08T08:00:28+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-08T08:00:28+00:00"
+  },
   {
    "date": "2026-12-07",
    "items": [
