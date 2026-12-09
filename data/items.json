@@ -1,6 +1,436 @@
 {
- "updatedAt": "2026-12-08T08:00:28+00:00",
+ "updatedAt": "2026-12-09T07:28:38+00:00",
  "days": [
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "9dab43dbe25125f6",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEdlFSLWJzb09TRnYtOFpuZjZ3MXBWVjRFOERvS1FVdGN0TTU1VWxNakFyLXhydktEV3dzSlVTZ1pnVU1FUlh6a3BFNVprcm9kUnhMUTM3LVM3V0R4TlllWC0tS1JWZk9zbWdRWmFIMVU?oc=5",
+     "title": "‘업무상 질병 추정제’ 노동법안소위 문턱 넘었다",
+     "summary": "업무상 질병 추정제 도입을 위한 노동법안소위가 통과되며 관련 입법 절차가 진행되고 있습니다.",
+     "point": "업무상 질병 추정제 관련 법안 통과에 따른 사업장 대응 방안과 작업환경측정의 중요성을 검토하세요.",
+     "tags": [
+      "업무상질병",
+      "산재보험",
+      "입법예고"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "d77d64469ddbab5d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "충청탑뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wc3YyZXpiOS1selFfUDJCT1dWaXltYS12NVJzUElIZEV2dE9wZWlIY1ZSRm9PR3VheXdPUFoyaGlUQTFhYy1Wc19uV21MTm5BRzVnOUxxZ3lFS2VnTVJzdzZtRlI?oc=5",
+     "title": "\"근로자 눈높이 맞춘 리프트 설치하니 만족도 88% '껑충'\"… 천안도시공사, 재활용선별장 작업환경 개선 호평",
+     "summary": "재활용선별장에 근로자 눈높이에 맞춘 리프트를 설치한 작업환경 개선 사례가 작업자들로부터 높은 만족도를 얻었습니다.",
+     "point": "근골격계질환 예방을 위해 작업 현장의 하중 부담 요인을 파악하고 보조설비 도입을 검토하세요.",
+     "tags": [
+      "작업환경개선",
+      "근골격계부담작업",
+      "인체공학"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "511b0ec3812b2b3e",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "미디어이슈",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1anJOWUN2NkdJUDJDSkFEeGROdUJPLTVpZEppMzNiY1RrT1JyUzZVZHVYcU1WOHM3Nll6ODk2TWJWYnB0MmdaWA?oc=5",
+     "title": "성동구 산업안전기동대, 1년간 소규모 사업장 846곳 점검",
+     "summary": "지자체 소속 산업안전기동대가 지난 1년간 소규모 사업장을 대상으로 안전점검 활동을 전개했습니다.",
+     "point": "지자체 및 유관기관의 소규모 사업장 안전보건 기술지원 제도를 활용하세요.",
+     "tags": [
+      "안전점검",
+      "소규모사업장",
+      "지자체"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "9d86b5648810e651",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "한국미디어뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yNndBaVl0OWdsVGhFMDNtazNScVlEdWZlRzFzUWNfUTRUOTBhRnFaYmZnYTdJOWFWanF3RGFzLUllM05Vakh5M212MlJJVUg2VVhTR1VfYU42QmctaUNiTWc4NjN1Zw?oc=5",
+     "title": "성동구, '산업안전기동대' 운영 1주년... 소규모 사업장 산업재해 예방 선도",
+     "summary": "지자체의 산업안전기동대 운영 1주년을 맞아 소규모 사업장의 산업재해 예방 활동 성과가 조명되었습니다.",
+     "point": "관할 지자체에서 제공하는 소규모 사업장 산재 예방 점검 및 컨설팅 일정을 확인하세요.",
+     "tags": [
+      "산업재해예방",
+      "소규모사업장",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "66da25e20ab6bf39",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEN3N6ZDhBVUpzUXNST1hWMVNneUx5UHA0VGVjcGNoQTQ5bFhmNWY0amRDYTV2UHRmOWFIeFk5ZnM3VFY3azN2aXdJR0pFWFJ4Z0pwd0IxMDg1Y0XSAWBBVV95cUxOWHR6M3JBLWFkeDlBVzM1X19pNkNJNkxQOF80Sk13Mi1WZDVVX2JKN0RtR0FNQ2taS2tTSURab2FKRzVTWElfYkhHUklRVWh5S2diTzZMcTRsWDU2azFXcEU?oc=5",
+     "title": "경총 \"수십년 전 퇴직자 업무상 질병까지 산재 공시…왜곡 우려\"",
+     "summary": "수십 년 전 퇴직자의 업무상 질병까지 산재 공시에 포함되는 제도와 관련해 왜곡을 우려하는 목소리가 제기되었습니다.",
+     "point": "퇴직자 관련 업무상 질병 발생 이력 및 산재 공시 제도의 동향을 파악해 두세요.",
+     "tags": [
+      "산재공시",
+      "업무상질병",
+      "퇴직자"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "0e616755b7913bd6",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "시사저널",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RYmxSX2NxeGhQSnE3allSX093NDkzNE5DX3hJaDdBZGZlenBZWHVTbG1hZXJXNzNHNlFlWjNZT0R4UTRJU1h4VlIwZEJFZGNveUgyaU5NV04wbERqOEw2MC1uTmJpNjhHRURSTTBjcw?oc=5",
+     "title": "30년 전 퇴직자까지 산재 공시…경총, 안전관리 왜곡 우려",
+     "summary": "장기 근속 후 퇴직한 근로자의 질병까지 기업의 산재 공시에 반영되는 현행 제도의 개선 필요성이 지적되었습니다.",
+     "point": "과거 이력에 따른 산재 발생 기록이 사업장 안전보건 지표에 미치는 영향을 모니터링하세요.",
+     "tags": [
+      "산재공시",
+      "업무상질병",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "08d67e24dcf7a882",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WT1IzT2NEcldFZlhfUzZ1aEJQc3daVENKR2Z2bkthdDM1R19CWkpMV0x6T2ZJNG9laF9YaVBiQ1NxWXdUX2ptR1JLZFZnak1RdUZBT1ZQUExoWjM2RHEtTmZTN1Y?oc=5",
+     "title": "\"30년 일해 생긴 병, 3일 근무 기업 책임?…산재 공시 개선 필요\"",
+     "summary": "장기간 노출된 질병에 대해 최근 재직한 기업에 책임을 묻는 산재 공시 구조의 개선 요구가 제기되었습니다.",
+     "point": "퇴직 예정자 및 신규 입사자의 과거 유해인자 노출 이력 관리에 유의하세요.",
+     "tags": [
+      "산재공시",
+      "직업병",
+      "작업환경"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "a3b96892a19e4b42",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HMkNjQjZNVEh2UThaZnJhUnhkSjJmZlF6Rld6NWxRWjJKdVhNWGhUVy10elpuNWxhcWpCWjRicFN2RWk1TU83V1ZlNHFwaEktb2h2cUR3NTRKMmplaENTdVNSbFRXSnJzOWt5REJmblNEbEEw?oc=5",
+     "title": "\"30년 전 퇴직자 난청까지 공시?\"… 경총 \"업무상 질병 제외해야\"",
+     "summary": "수십 년 전 퇴직자의 난청 등 업무상 질병이 산재 공시에 포함되는 것과 관련해 제도 개선 주장이 제기되었습니다.",
+     "point": "소음성 난청 등 직업성 질병 예방을 위한 청력보존 프로그램 운영을 철저히 하세요.",
+     "tags": [
+      "소음성난청",
+      "직업병",
+      "산재공시"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "0ff7abb40ada71c3",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "프레시안",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QbjMtQ1JKUV90VXBZbUx1UkpyZVFhbFQ5aG9uNFRvYTc5SENOeEUwSmp1NmJtdmZvVl9kRzVMVUVVcnRVdW5DNzR1emg5Ui1QTFJVSlYwYjJJM2tyZTMwX1l0ekg0cE9MVG5z?oc=5",
+     "title": "대구 달성군, 기업 현장 애로 해결하고 근로자 건강까지 챙긴다",
+     "summary": "대구 달성군이 기업 현장의 애로사항을 해결하고 근로자 건강 증진을 지원합니다.",
+     "point": "지자체의 근로자 건강 지원 사업과 연계 방안을 검토하세요.",
+     "tags": [
+      "대구시",
+      "근로자건강",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "2df4a0b58473ff0b",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "경기신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4NVFwX2s0SHJmaXc0ZFNpNEVjTVR4UkpmSUJkTmJIQ1VnS2V3YUZzNUVkakNwSmtFYTdKdlhJaTVNU1g2amFPcWszaWIxX0pHWmpMUXg0a29aVHdCcWQtQ1V3?oc=5",
+     "title": "롯데의료재단, 외국인 근로자 건강검진 지원 사업 성과 톡톡!",
+     "summary": "롯데의료재단이 진행한 외국인 근로자 건강검진 지원 사업이 긍정적인 성과를 거두었습니다.",
+     "point": "사내 외국인 근로자 대상 건강검진 지원 프로그램 기획 시 참고하십시오.",
+     "tags": [
+      "외국인근로자",
+      "건강검진",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "44d04e4afcd038fe",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfNFlTQ0c5bVl5ZEF5aWNLOXEwcHpXdWZ0MHIwX1g4NVdUNnRzRk1VRDBPUGVuZ1IxVHphUjF5UTVqaVluRUJXNk5tWWc2c3h1SlgwekxBcld6ejdOTlFZRE01WGo?oc=5",
+     "title": "롯데복지재단, 외국인 근로자 건강검진 지원…3년간 3억원 후원",
+     "summary": "롯데복지재단이 외국인 근로자 건강검진 지원을 위해 3년간 3억원을 후원합니다.",
+     "point": "사내 외국인 근로자 중 지원 대상이 있는지 확인하고 건강검진 프로그램 연계를 검토합니다.",
+     "tags": [
+      "외국인근로자",
+      "건강검진",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "22e3d614037c013f",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20378",
+     "title": "4시간 근무 시, 노동자가 요청하면 휴게시간 없이 바로 퇴근할 수 있습니다",
+     "summary": "4시간 근무 시 노동자가 요청하면 휴게시간 없이 곧바로 퇴근하는 것이 가능합니다.",
+     "point": "단시간 근로자나 4시간 근무제 운영 사업장의 근로시간 및 휴게시간 부여 방식을 재확인합니다.",
+     "tags": [
+      "근로기준",
+      "휴게시간",
+      "노동법"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "029e5cedf9f61c6d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "간호사신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zMnJMdnJVRGZZQTdnc19MYjJROHZ1al9VdlQyREF3aU1taG1JdW1EWDhWbWthcmZNWlp4WXZKV1BtMnFEZG9SSTBWd09pZk10WnJUV19aYzk2cVJCZldRRnBTbjlxY3k5Q1hNakx3?oc=5",
+     "title": "작업장 유해인자 노출 막는다…강원 직업병 예방 손잡아",
+     "summary": "강원 지역에서 작업장 유해인자 노출을 막고 직업병을 예방하기 위한 유관기관 간 협력 체계가 추진됩니다.",
+     "point": "사업장 내 유해인자 노출 실태를 점검하고 지역 보건기관의 예방 지원 사업을 연계하세요.",
+     "tags": [
+      "직업병예방",
+      "유해인자",
+      "강원"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "aa16f7d8280b9cf8",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qbmgyUWFpbGNZcTdXd3JmTjRMb1VUUG16c1k4WjZDSndub1o0Zjg3LXFNMDJzYk5uNXhkX0xCci1ybjNJenM5OUdqeFBtQ19ndUtyeEdha29qNkg2TEhfMGtPSXNqWTFoNlkxV3AzTXg?oc=5",
+     "title": "에스제이지세종, 근로자 건강증진활동 우수사업장 선정",
+     "summary": "에스제이지세종이 근로자 건강증진활동 우수사업장으로 선정되었습니다.",
+     "point": "사내 건강증진 프로그램을 활성화하고 정부 인증 사업에 참여해 보세요.",
+     "tags": [
+      "건강증진",
+      "우수사업장",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "32b9202fe541ae94",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200412",
+     "title": "[행정] 고용보험료의 지원 대상 및 지원 수준 등에 관한 고시 일부개정안 행정예고",
+     "summary": "고용보험료의 지원 대상 및 지원 수준 등에 관한 고시 일부개정안이 행정예고되었습니다.",
+     "point": "고용보험 지원 대상 확대에 따른 사내 해당 근로자 혜택 여부를 파악합니다.",
+     "tags": [
+      "고용보험",
+      "입법예고",
+      "지원제도"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "1f5e473c0eda9201",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200421",
+     "title": "[훈령] 지방노동감독관 수사규칙 제정",
+     "summary": "지방노동감독관 수사규칙이 새로 제정되었습니다.",
+     "point": "노동관서의 수사 및 감독 기준 변화 내용을 숙지하여 산업안전보건법 준수 실태를 점검합니다.",
+     "tags": [
+      "노동감독",
+      "산업안전",
+      "법령"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "dbdbb0a72d71cb0e",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200420",
+     "title": "[훈령] 지방노동감독관 집무규정 제정",
+     "summary": "지방노동감독관 집무규정이 새로 제정되었습니다.",
+     "point": "지방노동관서의 근로감독 및 집무 집행 기준을 참고하여 현장 대응 체계를 정비합니다.",
+     "tags": [
+      "근로감독",
+      "산업안전",
+      "지침"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "b4533fc9634b1e7c",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-09",
+     "source": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Q3FBd3Btb1MyYUhJczB6X3dTMTlZeXg0Y0V4dE9HeWRLdHJZc2lLV25UQ3A2VTFodlBSdUEwMkdpUm9VX09SWEdvaUNHdnJwMUxvbW5pZjBUd9IBVEFVX3lxTFBwdW52V2JHZUR2YnlqcDNYRnJZQXdxbURvX2k3MW9TVXJfSU5EODdKQWhXbTJlLVlpRkQ2NXRDSlFmaVhueXJBOGNSbmgyYlRocU91bA?oc=5",
+     "title": "경영계 \"30년 전 산재까지 공시? 기업 안전관리 왜곡 우려\"",
+     "summary": "경영계가 산재 공시 제도와 관련해 기업 안전관리 왜곡에 대한 우려를 제기했습니다.",
+     "point": "산재 공시 관련 제도의 동향을 참고하십시오.",
+     "tags": [
+      "산재공시",
+      "안전관리",
+      "경영계"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "ff9c7dbfe0c0911c",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-09",
+     "source": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fdVNUTUJzb3dwWTNYUVVSRzg1SnA1QWZ5MFl6RUF0aWk0Yk1oYWVWRE5YdUxXM3Rud1dLUURxR2tkeVRVZFZFeTFZSmwwRjNwTmfSAVNBVV95cUxOeVlaaWxFWFdmdHZzUXRnZUkyOHNYU3lhR1ROY1paWFBhdm91eHNoSDJibG9fNnF3S0FuTWF3S2ljTHpBdDhVTmtFRk5lUmpobC1PZw?oc=5",
+     "title": "“대기업일수록 불리” 경총, 산재 공시 가이드안에 반발",
+     "summary": "경영자총협회가 산재 공시 가이드라인 안에 대해 대기업에 불리하다며 반발했습니다.",
+     "point": "산재 공시 관련 정책 변화 추이를 모니터링하세요.",
+     "tags": [
+      "산재공시",
+      "경총",
+      "안전보건"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "0dec01a8c612d591",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-09",
+     "source": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LWnJTb1M0d0Jfc0dxUHlKOHZUNGR6ZmFjcGNwSk9DRlFfUkhyUlFDUFljS3haM3l5NHJMV2RLbGJ6cExMWTczSnJ1SE5qV0NucXFINUxB?oc=5",
+     "title": "경총 “산재 공시, 기업 규모 고려 없으면 안전보건 수준 왜곡”",
+     "summary": "경총은 기업 규모 고려가 없는 산재 공시가 실제 안전보건 수준을 왜곡할 수 있다고 지적했습니다.",
+     "point": "기업 규모별 산재 지표 해석 시 유의사항을 파악해 두세요.",
+     "tags": [
+      "산재공시",
+      "기업규모",
+      "안전보건수준"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "88a3267ee4034945",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-09",
+     "source": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91Qk1mMWJqZGh1LTItSUM3WC16ckxwbFhhUXZHQnhsbGFsdktkcGF4aktJNFdVUEMzcVNwbTR0NEpGd0VndmllMmZxZGJlbEhaWE1wZw?oc=5",
+     "title": "경총 “산재 공시서 업무상 질병 빼고 재해자 수 대신 재해율 공개해야”",
+     "summary": "경총은 산재 공시 항목에서 업무상 질병을 제외하고 재해자 수 대신 재해율을 공개해야 한다고 건의했습니다.",
+     "point": "향후 산재 지표 공개 방식의 개편 가능성을 참고하십시오.",
+     "tags": [
+      "산재공시",
+      "업무상질병",
+      "재해율"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "e4689e4e9bb5ac9c",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-09",
+     "source": "우리경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WTmdVM1d2ZkRUekdXMjF5cUtWbHU2czg4NERpeHhMWEZyTzR3NVNjTVFIejgxZjlaMkVBNGYtOG5RUVB5dFBmMjhCZE15RkE3NjVkMXFPenI?oc=5",
+     "title": "경총, 산재 공시 기준 개선 건의…업무상 질병 제외·재해율 공개 요구",
+     "summary": "경영계가 산재 공시 기준에서 업무상 질병을 제외하고 재해율을 공개하도록 제도 개선을 요구했습니다.",
+     "point": "산재 지표 및 공시 기준 관련 제도 개선 건의 내용을 살펴보세요.",
+     "tags": [
+      "산재공시",
+      "제도개선",
+      "경총"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "f3cb7946a1240ba2",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "https://www.medicalworldnews.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90MFYyWElxR3FMajV2MXdjcndmM1NtNTRMNUwzTktMR3VvMEd5d0kzdmJuOWN0YTllYzFBU1M0d1M3cFBIbVh5MzVTOE1nWC13SVpKVjJ0WTJpSUJlQldwQUZqMkRKZWlnbm1wRE53WWs?oc=5",
+     "title": "[내과 제대로 알기]연령·성별, 맞춤형 ‘건강검진’ 시대…여성 특화 검진까지 꼼꼼한 확인 필요",
+     "summary": "연령 및 성별 특성에 따른 맞춤형 건강검진의 중요성과 여성 특화 검진 항목 확인의 필요성이 강조되었습니다.",
+     "point": "근로자 건강검진 실시 시 성별·연령별 특화 항목을 안내하고 점검하세요.",
+     "tags": [
+      "건강검진",
+      "일반건강진단"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "3e44eb05debb90ce",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VR0FEVnoyaW54WGNrbGdPR1VmMV9oWkVhUHE2TkNpNjUySHVVMVpaekN1am1PQW9QTTJLUkJrbWF2WXlrSU9xVWM2UWdfTU9wbnhVNzFRbWR0WGQyUnRNV013?oc=5",
+     "title": "근로복지공단, 업무상 질병 처리기간 단축으로 조직혁신대상 '대상' 수상",
+     "summary": "근로복지공단이 업무상 질병 처리기간을 단축하여 조직혁신 대상에서 대상을 수상했습니다.",
+     "point": "산재 및 업무상 질병 처리 절차의 변화를 참고하세요.",
+     "tags": [
+      "근로복지공단",
+      "업무상질병",
+      "산재처리"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    },
+    {
+     "id": "c4a2eccb4973b1c8",
+     "cat": "info",
+     "imp": 1,
+     "date": "2026-12-08",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PS2t6ck1Hb05iRzdwbVpmWmdpbWpNT3I4RHNOczlEV0tjdk1pRU5CZ2FHbmNxQkM2bnY3Mk55WTdyWkVfOXVSbzFxbGNPQXlnN29xOXNTRE9VT1Z6amt5ZUxpQVk?oc=5",
+     "title": "제이에이치솔루션, 산업·노동안전 플랫폼으로 현장 수요 공략",
+     "summary": "제이에이치솔루션이 산업 및 노동안전 플랫폼을 통해 현장 수요 공략에 나섰습니다.",
+     "point": "현장 안전관리 플랫폼 도입 시 참고 자료로 활용하세요.",
+     "tags": [
+      "안전플랫폼",
+      "산업안전",
+      "스마트안전"
+     ],
+     "addedAt": "2026-12-09T07:28:38+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-09T07:28:38+00:00"
+  },
   {
    "date": "2026-12-08",
    "items": [
