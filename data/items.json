@@ -1,6 +1,523 @@
 {
- "updatedAt": "2026-12-09T07:28:38+00:00",
+ "updatedAt": "2026-12-10T11:04:45+00:00",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "id": "d4fcc1662d5476a2",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-10",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KV1ltU3RianFueUVrT25VQzkxRS1zcUhmQ2oyQVVKQVBkWklINXpTSFFmRjFMRndPRHc1YkItTVZEV1ZRUS0yaXFKMEYwTFZudUJpaUhZczFDY2xYckV2UGdpejh3SXlYMF93ZGNhUQ?oc=5",
+     "title": "경총, 안전보건 공시서 업무상 질병 제외 건의",
+     "summary": "경영자총협회가 안전보건 공시 항목에서 업무상 질병을 제외해 줄 것을 공식 건의했습니다.",
+     "point": "향후 안전보건 정보 공시 제도 개편 동향을 주시하고 사업장 데이터 관리에 대비합니다.",
+     "tags": [
+      "안전보건공시",
+      "업무상질병",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "91a8a1cef8ed0189",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-10",
+     "source": "뉴스클레임",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRHlCa0JleDd6T3FEekpBRkZUb2xOeHFMNnNZQU9UdXFZc19iLW1aT2M2THZBZi1qQUtDQktXeFNlZzIxUGtLRThIM1dPNnVvUHpOZElSTjNYMzNYamptNnhXOWt0LXdfWDhUMmNyRmM?oc=5",
+     "title": "\"계약에 이름만 올린 공동수급 건설업체에 사고사망율 적용 부당\"",
+     "summary": "공동수급 계약에서 이름을 올린 건설업체에 일괄적으로 사고사망률을 적용하는 것은 부당하다는 지적이 제기되었습니다.",
+     "point": "도급 및 공동수급 작업 시 실질적인 안전보건 관리 책임 범위와 산재 지표 산정 방식을 확인합니다.",
+     "tags": [
+      "중대재해처벌법",
+      "사고사망률",
+      "도급안전"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "0fbd7f6cf38e00dd",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-10",
+     "source": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUFZaaUN2eklsN1FvQlRYemo3SGxseUhyWWgyN2NfU2NPaGUyRWdoZS1DQWJmM0tRc3dFOXFfOXNBdm1Xb0FoRnNFTF9yLWJYa0NuSWZ0TW5DLThj?oc=5",
+     "title": "사업장 50곳서 장시간 노동 관련 법 위반 적발…수당 1억 미지급",
+     "summary": "정부 근로감독 결과 다수의 사업장에서 장시간 노동 관련 법 위반 사항과 미지급 수당이 적발되었습니다.",
+     "point": "교대근무 및 연장근로 사업장에서는 근로기준법상 근로시간 준수 여부와 수당 지급 상태를 점검하세요.",
+     "tags": [
+      "근로시간",
+      "근로감독",
+      "법위반"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "515fdac1e4a4d2e1",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhQ1NSQjd1X0ZuWVJ3OWxnUkJNSEM3djRvTlNGUEJjaFFsd0NvdXVvc0NjNHVST0VqdVRyRV84MEZCVEZVOXljbFN5Tm5OZ0xXaDRLUkxORG5VdERreGo5c21WV0ZZeFk?oc=5",
+     "title": "산재보험법 '업무상 질병 추정제' 국회 소위 통과",
+     "summary": "업무상 질병 판정을 용이하게 하는 산재보험법 개정안(업무상 질병 추정제)이 국회 상임위 소위를 통과했습니다.",
+     "point": "직업병 인정 기준 변화가 사업장 보건관리 및 산재 예방 활동에 미치는 영향을 파악합니다.",
+     "tags": [
+      "산재보험법",
+      "업무상질병",
+      "직업병"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "f4efda08ad7257f7",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GRkhNRG9OMkkwN3YwZW9IWHRqUVhnaUlHU1hQSWs1UDJVUFBrcjJaaDZVbUZmRjhjUWVEN2d4ZlEyWm4yb1B6aHptLVB6VVJaOTlqMHd0NE5Hb2tPT1gtZ2ZzWTFQaHJwcksyZS1NNFc?oc=5",
+     "title": "경총 “안전보건 공시 대상서 업무상 질병 제외해야”",
+     "summary": "경총이 안전보건 공시 대상에 업무상 질병을 포함하는 것에 대해 제외를 촉구했습니다.",
+     "point": "안전보건 공시 제도 변화에 따른 기업별 대응 방안을 준비합니다.",
+     "tags": [
+      "안전보건공시",
+      "경총",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "5a805478b6ec9e34",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "www.dt.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FVlBEUWYxeUNMQW5vSnNzcHZqNGtRclc3aGk4R25kSm91NGg4ckhUMWdYMU9TNjM3b1ZwOFl1SXJId1lZWUx5R3FwaHZxZw?oc=5",
+     "title": "30년 전 퇴직자 난청도 내년 산재 공시?…경총 “업무상 질병 빼야”",
+     "summary": "오래전 퇴직자의 직업성 난청까지 내년 산재 공시에 포함될 경우 통계가 왜곡될 수 있다는 지적이 나왔습니다.",
+     "point": "퇴직자 소음성 난청 등 직업병 관리 이력을 철저히 관리하고 공시 지표를 점검합니다.",
+     "tags": [
+      "직업성난청",
+      "산재공시",
+      "특수건강진단"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "8bd4c2e558b2d449",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPajlCaEdQdDFPdkRSVTdUWThEMllQRjEzVENQNS01VXdOYnI4QnRrTmtaSXIyX3Y4Y2VqT2s3UTltZXlmZ3RvUjlpZVgtaUhHRUE0al9OWjdMeUdpX0RMOXBzRk9VRXBIM3FDOFh4VDh3VWM1a0UxY1JQRUhGV0FBMA?oc=5",
+     "title": "30년전 퇴직자 난청도 산재 공시대상?…경총 \"숫자 왜곡 우려\"",
+     "summary": "과거 퇴직자 질병까지 산재 공시에 반영되는 것에 대해 업계의 통계 왜곡 우려 목소리가 커지고 있습니다.",
+     "point": "사내 작업환경측정 및 특수건강진단 유소견자 이력 관리를 강화합니다.",
+     "tags": [
+      "산재공시",
+      "직업병",
+      "통계관리"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "c54d256ac3bf1ff4",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-09",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9STjJTNVBtMlQ1UFFGc1lRc3Q4N2FYQmZlTHpjOVNyZXhiQkZBN2dkcG5jSVlxbFlBbkZDMDZKUmxKTHRPMGx3cHZSRQ?oc=5",
+     "title": "경총 “산재 추정제, 반증 절차 없어 판정 혼란 우려”",
+     "summary": "경총은 산재 추정제 도입과 관련해 반증 절차가 부족해 현장 판정에 혼란이 우려된다는 입장을 밝혔습니다.",
+     "point": "작업환경 개선 기록과 노출 평가 자료를 객관적으로 보존하여 산재 조사에 대비합니다.",
+     "tags": [
+      "산재추정제",
+      "업무상질병",
+      "작업환경측정"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "ae9241a48580dea4",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0RlUxTDFRejYwaU9weVhxQ1B3dndnV2xocVkzMGFpdDdwSlZlR3oyRFZsVldUZEJ4cTJRWi1RX3AtdmhMMTJ6cUZDXzRjRTgzUzU2R0Y5U3l6Y2RlUDZJS2tHak0tZXdYSUpvdXVTcFI?oc=5",
+     "title": "[기획]호주, 유해물질 노출기준 개편… 한국 직업병 예방체계에 던진 과제",
+     "summary": "호주의 유해물질 노출기준 개편 동향을 통해 국내 직업병 예방 체계의 보완 과제를 점검합니다.",
+     "point": "국내 사업장 내 화학물질 노출기준 및 관리 실태를 최신 국제 동향과 비교하여 점검해 보세요.",
+     "tags": [
+      "직업병예방",
+      "유해물질",
+      "노출기준"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "aa0f2d3c7479a2d9",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "원주신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxVThkQjlsVGc5TTJVbDdxSHhuZXIxaW83TC1FaTlDZ2RkZW1VVlZBNVdpdGVJZnlLSHpyS2R0d0NyeDIwRUdkZVl6V0JHMUNKbHhBa3FTWnpBS0NfS0Z4eFRHZzg5aDNx?oc=5",
+     "title": "강원직업병안심센터, 직업성 질병 예방 협력체계 강화",
+     "summary": "강원직업병안심센터가 지역 내 직업성 질병 예방을 위한 협력 체계를 한층 강화합니다.",
+     "point": "원인 불명의 직업병 의심 환자 발생 시 지역 직업병안심센터와의 연계 방안을 확인해 두세요.",
+     "tags": [
+      "강원도",
+      "직업병안심센터",
+      "직업성질병"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "708299d57cfc185e",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "전북도민일보",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM21MMlllX3Rvclh6T293MkZCQmhvNGkyQ1VUVm8wY1JJYzFWbjZjT3lkMTRRS1R3STJXelJhcUpiSUtpT1hDRVg1VzlfaXloWmNyNFNYYmtYcDcyMjFjS2R5LUlqazdlM1BYVDhLSm1qbXVqR2JOeWc5amF6NDNobVFpR1ZoWVk?oc=5",
+     "title": "익산상공회의소, 공동안전관리자 지원사업 우수사례 ‘최우수상’ 수상",
+     "summary": "익산상공회의소가 공동안전관리자 지원사업 우수사례로 선정되어 최우수상을 수상했습니다.",
+     "point": "소규모 사업장의 안전보건 지원 체계 우수사례를 참고하여 사내 보건관리 운영에 적용해 보세요.",
+     "tags": [
+      "전라북도",
+      "공동안전관리자",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "112ac94e7a049fdd",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kN09nYUhzeFBMODRWaExCWVA1VnctYXZ2Q3JIREtJN2JCMDBTTFVQUkxTQURyWGFqbG9iOVhWSlNMU0U3aGtDMEk5eWpFNk9JYjlPUlRrMk9TVmFNUDRJWFlneGN4RnRkMFY5MzJtTdIBb0FVX3lxTE1kN09nYUhzeFBMODRWaExCWVA1VnctYXZ2Q3JIREtJN2JCMDBTTFVQUkxTQURyWGFqbG9iOVhWSlNMU0U3aGtDMEk5eWpFNk9JYjlPUlRrMk9TVmFNUDRJWFlneGN4RnRkMFY5MzJtTQ?oc=5",
+     "title": "[건설사 ESG 민낯]재해·과태료·경고 줄줄이…김우석 한화건설 '빨간불’",
+     "summary": "건설사의 ESG 평가 지표 중 재해 발생 및 과태료 부과 내역 등이 안전보건 리스크로 지적되었습니다.",
+     "point": "사업장 내 안전보건 관련 법 위반 사항이나 과태료 부과 이력이 없는지 철저히 관리하세요.",
+     "tags": [
+      "ESG경영",
+      "산재예방",
+      "안전보건규제"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "801364ded2ac9bca",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HRTZ3Y0hrQnRJZ2ltVHNiTkhld1htWTgyMDJlaUJFOXBEelRwUEtVQ1hOSGprWHVyNkh2dUhrUGdZUXlOQ1IwUjRsbjdCOGN2RjBSNnNfYnltR0dTZTFhSWNtcUlOcW4xNEJMb2thUQ?oc=5",
+     "title": "영국 근로손실일 88%는 업무 관련 질병…HSE, 스트레스 예방 강화 촉구",
+     "summary": "영국 보건안전청(HSE)이 근로손실일의 대부분을 차지하는 업무 관련 질병 중 직무스트레스 예방 강화를 촉구했습니다.",
+     "point": "근로자 직무스트레스 유발 요인을 주기적으로 평가하고 정신건강 증진 프로그램을 운영하세요.",
+     "tags": [
+      "직무스트레스",
+      "정신건강",
+      "해외동향"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "e1129950d530c709",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "경남신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54emszWTlaeEoyLVRrNDJQUWduZDlGSzdFZWxhcmt3RW50ODM2NkJibUg3aUlnSXZxLXlmbEJCd012eUN4OVBkb1pndWhNZko3cThTc2p6LVhQZw?oc=5",
+     "title": "이동식 에어컨 지원사업 제재 논란… 국내외 업체 형평성 도마",
+     "summary": "정부의 이동식 에어컨 지원사업과 관련해 국내외 업체 간 형평성 논란이 제기되었습니다.",
+     "point": "현장 온열질환 예방 설비 지원사업의 동향과 관련 지침 변경 사항을 모니터링합니다.",
+     "tags": [
+      "온열질환",
+      "지원사업",
+      "작업환경"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "9807be0487ab5e44",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "뉴뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5eWd5TlpsbXZoSkM0Y1NoWmo1OFV5YVJHLUNrT1JDb25SNV96Ty1NRXFDLVB0cFVPMGFUQk42QktPa01CZWxVVjlUUk14MVBOaDNTV3ctVloxdlBPWGRUdUNvTWR0QQ?oc=5",
+     "title": "기업규모 등 고려 없는 산재 공시, 안전보건 관리 수준 왜곡 우려",
+     "summary": "기업 규모를 고려하지 않은 산재 공시 제도가 기업의 실제 안전보건 관리 수준을 왜곡할 수 있다는 우려가 제기되었습니다.",
+     "point": "사업장 산재 현황 및 공시 지표 산정 기준을 면밀히 검토합니다.",
+     "tags": [
+      "산재공시",
+      "안전관리",
+      "산업안전보건"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "acddf66a1e28e1ea",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "정책브리핑",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2U2NYVGQ1QW1nT3RTRzNhb3k5WVVXZEZvaV9hSGVuZ2JKZmplMWFrdDFSVGFmdERYVnNjcFFoYkE3OEdxbVlLdVFHNUs3WkJJVTN2a041dmVwWVlMR0ZRQ254aWVvdldudUlNZU1Nbw?oc=5",
+     "title": "(설명) 연합뉴스, \"경총, '업무상 질병 추정제' 국회 상임위 소위 통과 우려\" 기사 등 관련",
+     "summary": "정부가 '업무상 질병 추정제' 소위 통과와 관련한 경영계 우려 목소리에 대해 설명 자료를 배포했습니다.",
+     "point": "정부의 산재보험 제도 개편 방향 및 관련 가이드라인을 확인합니다.",
+     "tags": [
+      "산재보험",
+      "업무상질병",
+      "정부정책"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "5d9926e9420d1825",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "참여연대",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uZGZXd2NrZTZsWHpETmhkb0t5Y0dEN0NlX1FlWU1pbzNfYXZaNkh3b01IWWpqQlhGaFcyUUdzRk50YXluUHZxc2VORjgxOFdLd2tJdVFTVQ?oc=5",
+     "title": "[동향2] HIV 감염인도 일하며 살아갑니다. 그런데…",
+     "summary": "일하는 HIV 감염인의 노동권 보장과 직장 내 차별 해소를 위한 제도적 보완 필요성이 제기되었습니다.",
+     "point": "사업장 내 감염병 관련 개인정보 보호 및 차별 예방 지침을 점검합니다.",
+     "tags": [
+      "감염병예방",
+      "노동권",
+      "보건관리"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "0ef335c017e36b87",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "일요신문",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3RDB0UU80cDdyczhUUVluM0J5VEd5elZjckxpVmVoUzgwTDVZeGFHTl9lS1FSc2ZGMTd5NVlCcnM1YjYzOWVUa1lPVjNLQmhldlE3ZXVJRkY0T1V3R093V1Y3UW1Tdw?oc=5",
+     "title": "‘주간 수거’가 원칙인데 또 심야 참변…환경미화원 안전기준의 허점",
+     "summary": "원칙인 주간 수거 대신 심야 작업 중에 발생한 환경미화원 사고를 통해 현장 안전기준의 제도적 허점이 지적되었습니다.",
+     "point": "야간 및 위험 작업 수행 시 작업자 안전기준과 현장 관리 지침을 다시 점검해야 합니다.",
+     "tags": [
+      "환경미화",
+      "안전기준",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "d5f38f55f3a2245c",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "한국공공정책신문",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9MLVFzVjlxZXg4ck1KUTRmQk1vekNJNWFZdllYd2owMjI5VkR6c3RxOTREYUJldVN1ZV9CM1BJa3BnUXM?oc=5",
+     "title": "희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
+     "summary": "정부가 희귀질환자들의 의료비 부담을 줄이기 위해 의료비 지원사업의 신청 진입 장벽을 낮추기로 했습니다.",
+     "point": "만성질환이나 희귀질환을 앓고 있는 사내 근로자가 관련 정부 지원 혜택을 받을 수 있도록 안내해 주세요.",
+     "tags": [
+      "희귀질환",
+      "의료비지원",
+      "복지정책"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "1791875b88d92a4f",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FVnJhVlZXUjh6dmtNeVp6a2t5UDdXMnFuSXZUdWtfaWRILS0zek9ndFpzX0JoM1Nua0JDNlpqalh4VTN6dFFTZjU2QVVTV1lMWHZTcUp6RWQyLUdJWkhidGNn?oc=5",
+     "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
+     "summary": "희귀질환자들의 경제적 부담을 완화하기 위해 의료비 지원사업 신청 문턱이 낮아집니다.",
+     "point": "건강고위험군 근로자 중 희귀질환 대상자가 제도를 활용할 수 있도록 홍보해 주세요.",
+     "tags": [
+      "희귀질환",
+      "의료비지원",
+      "정부지원"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "639cac2f84a92773",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OSDd5ekRXYWYtSF9SMUZJRXRYRGZpdFE2eksyXzQ0MXRGMExkSkhGUU1CWWx5UXA2bFlTVDlNTm8ySTNtZjBhT3lPN0JFOGR4aGpVWUN5NEFDUkVxNlBTRzZMU3o?oc=5",
+     "title": "인천 영종구, 스태츠칩팩코리아와 근로자 건강관리 협력",
+     "summary": "인천 영종구가 지역 내 반도체 사업장과 손잡고 근로자 건강관리 협력을 추진합니다.",
+     "point": "지역 보건소나 지자체와의 건강증진 협력 프로그램을 사업장 보건관리와 연계해 활용하세요.",
+     "tags": [
+      "인천",
+      "근로자건강",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "581ed26bf6742752",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "메디포뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aWHVEdS1VVmcyY1NaQl9CLXhtdVl4OXp4YVFhUEs0a2Q2WE5zemE4VkNxZFpLcTNZa3c3dG1XMzBjc01qYmR1ZURycUk4QzdwcTZ5Y0I2YTFaZWJCbDZMaEV3Uzc?oc=5",
+     "title": "인천 영종구, 반도체 사업장 찾아 근로자 건강관리",
+     "summary": "인천 영종구가 관내 반도체 사업장을 방문하여 근로자들의 건강관리 지원에 나섰습니다.",
+     "point": "지자체 보건 사업과 연계하여 사내 근로자 대상 건강증진 프로그램을 확대해 보세요.",
+     "tags": [
+      "인천",
+      "반도체",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "5a360fc0a6aedc3e",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "더파워",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xdDBEZ3dzWnhEXy0wMnZ3SlZISGpqak1FX3oyWlRsOE40VzBPX1hrQ093bm54Rkk2ZlNmVkJ5djZXN0JnWW83QUZFNmNtSWxxLU9PZ3UyZF81QTExZEdBUW1oTm9RYndXSmN6QzE2UjVxMk5TMEZ0WTBzR2d4dw?oc=5",
+     "title": "영종구, 스태츠칩팩코리아와 근로자 건강증진 협약…2027년 사업 추진",
+     "summary": "영종구가 스태츠칩팩코리아와 근로자 건강증진을 위한 협약을 맺고 2027년부터 관련 사업을 추진합니다.",
+     "point": "지자체와 기업 간 보건 협력 우수 사례를 참고하여 사내 건강증진 계획에 반영하세요.",
+     "tags": [
+      "인천",
+      "건강증진",
+      "업무협약"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00",
+     "eventDate": "2027-01-01"
+    },
+    {
+     "id": "93c7b0a6b1320ecf",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0wcGtIbk5NcnpXN0VjSkxIbUhaeF9rbC1mWmc5ZkhwMVJmdGU0SnVRS3d3T0F5QVRvN0JMQkhEYnhQWXhueEtSVFFHSUF4TFltRW9veVhzdm1lcHg5M1V6SUMycENxU291YlF1QnFucnNsWkFBdVZR0gF3QVVfeXFMTTBwa0huTk1yelc3RWNKTEhtSFp4X2tsLWZaZzlmSHAxUmZ0ZTRKdVFLd3dPQXlBVG83QkxCSERieFBZeG54S1JUUUdJQXhMWW1Fb295WHN2bWVweDkzVXpJQzJwQ3FTb3ViUXVCcW5yc2xaQUF1VlE?oc=5",
+     "title": "부영그룹, 동절기 대비 건설현장 특별 안전점검 실시",
+     "summary": "부영그룹이 동절기에 대비하여 건설현장을 대상으로 특별 안전점검을 실시했습니다.",
+     "point": "동절기 한랭질환 및 화재·동파 사고 예방을 위한 현장 특별 점검을 자체적으로 실시하세요.",
+     "tags": [
+      "동절기",
+      "건설안전",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "b7eca2a93d7badf3",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "데이터뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rWkN4VXc2YW5MclkxaGZMSV9fNDM0ZDdEbTYzMHU2TXlwRWFxOHlqVzRQUHF1U0NaSFpNekZYMUxJdHV5MTBfeXFJdlhwaGJ5cTZ6cExhV2VEWTZSWmlJ?oc=5",
+     "title": "부영그룹, 건설현장 5곳 동절기 특별점검…안전보건 114개 항목 확인",
+     "summary": "건설현장을 대상으로 동절기 대비 114개 안전보건 항목에 대한 특별 점검이 진행되었습니다.",
+     "point": "겨울철 취약 요인인 한랭질환 및 시설물 안전 점검표를 활용해 사업장 내 위험 요소를 확인하세요.",
+     "tags": [
+      "동절기",
+      "안전보건",
+      "현장점검"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "e98aefa9b7265ceb",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20383",
+     "title": "‘26년 상반기 장시간 노동 기획감독 결과 발표",
+     "summary": "고용노동부가 2026년 상반기 장시간 노동 기획감독 결과를 발표했다.",
+     "point": "교대제 및 연장근무 사업장의 근로시간 관리 실태를 점검하고 보건관리 측면의 과로사 예방 대책을 강화합니다.",
+     "tags": [
+      "장시간노동",
+      "근로감독",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "19ae169ee439bd75",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KN05qVXh5WFZMN2w2SG1jUVdZWGIzcW9UTy1ucGE1b3gydS1pbks2X1R2QTRvd1R4MTF3X2NtVlZTUzVBUGFBTUgtUQ?oc=5",
+     "title": "무안군, 유해인자 노출 근로자 특수건강진단 실시 > 뉴스",
+     "summary": "무안군에서 유해인자에 노출되는 근로자들을 대상으로 특수건강진단을 실시합니다.",
+     "point": "사내 유해인자 취급 공정 근로자들이 대상자별 주기에 맞춰 특수건강진단에 빠짐없이 참석하도록 안내하고 관리하세요.",
+     "tags": [
+      "전라남도",
+      "특수건강진단",
+      "유해인자"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "245407ab4b19b6ad",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iaWVuWU5VdTBsQ0dWaGl4V1JFbWh2Nk45SU5CWnlLWGFuWkpJWFhQc0Z0YWxkbHU0WTNVT3BXZVlPVGpiR2FYZEJ5RUl5ZzhTSlYwaU9RUWZKempkTGNBVHFwOA?oc=5",
+     "title": "롯데의료재단, 롯데복지재단과 외국인 근로자 건강검진 사업 결과 보고회",
+     "summary": "롯데의료재단과 롯데복지재단이 외국인 근로자 건강검진 사업의 성과를 공유하는 보고회를 개최했습니다.",
+     "point": "사내 외국인 근로자 대상 건강검진 및 의료 지원 현황을 점검하고 보완점을 파악하세요.",
+     "tags": [
+      "외국인근로자",
+      "건강검진",
+      "의료지원"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "8ddfb30b62038312",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200480",
+     "title": "[행정] (고용노동부)4대 사회보험 민원서류 접수 등에 관한 고시 일부개정안 행정예고",
+     "summary": "고용노동부가 4대 사회보험 민원서류 접수 등에 관한 고시 일부개정안을 행정예고했다.",
+     "point": "고시 개정에 따른 사회보험 민원 서류 제출 및 접수 절차 변경 사항을 숙지합니다.",
+     "tags": [
+      "4대사회보험",
+      "행정예고",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    },
+    {
+     "id": "13105e72385d4bb1",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "월요신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNFcxdjhfYm5pd3BRajhWNGNoNlRZNm9UNUhsdEZ5U1pjQjNObmd1QVQ0Nkhfb3ZaQnpFVnltRExrTXUxdWxjWjZTTXlncmcydVhpWWUtZVphRG9fYVVxMjIzYkN3RzIweVE?oc=5",
+     "title": "'따뜻한 겨울의 역설'...대한중대재해예방협회, 혹한기 산업재해 예방 7대 수칙 제시",
+     "summary": "대한중대재해예방협회에서 겨울철 혹한기 발생할 수 있는 산업재해를 예방하기 위한 7대 수칙을 발표했습니다.",
+     "point": "혹한기 현장 근로자의 한랭질환 예방 수칙을 점검하고 방한용품 및 난방시설을 정비합니다.",
+     "tags": [
+      "한랭질환",
+      "동절기안전",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-10T11:04:45+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-10T11:04:45+00:00"
+  },
   {
    "date": "2026-12-09",
    "items": [
