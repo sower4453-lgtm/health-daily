@@ -1,6 +1,388 @@
 {
- "updatedAt": "2026-12-10T11:04:45+00:00",
+ "updatedAt": "2026-12-11T11:54:41+00:00",
  "days": [
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "36e2e9bf94b49217",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-11",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PRXE4Yk1xMlVFNkpyaDNCR0dOclBrUFRMeGkzbEpzZHExaDhxQmdfei16dnB4WExCMkQ5ZG51THpjVkFFV0VMeU45S0tmN1d4clY2Wmxn?oc=5",
+     "title": "여주 자원순환시설서 추락한 60대 근로자, 하루 만에 숨져",
+     "summary": "자원순환시설에서 추락 사고를 당한 근로자가 사망하는 재해가 발생했습니다.",
+     "point": "고소 작업 시 안전 난간 설치 및 개인 보호구 착용 여부를 철저히 점검하세요.",
+     "tags": [
+      "추락재해",
+      "사망사고",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00",
+     "eventDate": "2026-12-11"
+    },
+    {
+     "id": "0e55b8c6cf0ceef9",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-11",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200581",
+     "title": "[행정] 현장실무인재 양성을 위한 직업능력개발훈련 운영규정 일부개정안 행정예고",
+     "summary": "현장 실무 인재 양성을 위한 직업능력개발훈련 운영규정 일부개정안이 행정예고되었습니다.",
+     "point": "개정되는 직업능력개발훈련 관련 규정을 확인하고 사업장 내 법정 의무 교육 및 사내 훈련 운영에 반영합니다.",
+     "tags": [
+      "직업능력개발",
+      "행정예고",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "ea4bafdb44d5a440",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-10",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KV1ltU3RianFueUVrT25VQzkxRS1zcUhmQ2oyQVVKQVBkWklINXpTSFFmRjFMRndPRHc1YkItTVZEV1ZRUS0yaXFKMEYwTFZudUJpaUhZczFDY2xYckV2UGdpejh3SXlYMF93ZGNhUQ?oc=5",
+     "title": "경총, 안전보건 공시 대상서 업무상 질병 제외 건의",
+     "summary": "경영자총협회가 안전보건 공시 대상에서 업무상 질병을 제외해 줄 것을 건의했습니다.",
+     "point": "향후 안전보건 공시 제도 변화 추이를 주시하고 사업장 내 질병 관리 현황을 대비하세요.",
+     "tags": [
+      "경총",
+      "안전보건공시",
+      "업무상질병"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "69cc8b92aa670ba9",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnQ2pEV3l4VS01WW5nd3JxSkdWTEdrcWJRRHpCZDduWFlFb0ZoQ3hSTU1GQlpZY0V2ZW1ZT3lLWjlXeFJ5Sl9DbHVMaGJUZnVfMWg2MTBxMlcweW5WMlNV?oc=5",
+     "title": "경상국립대 경남금연지원센터, 지역사회 금연사업 성과 공유",
+     "summary": "경상국립대 경남금연지원센터가 지역사회 금연사업 성과를 공유했습니다.",
+     "point": "사내 금연 프로그램 운영 시 지역 금연지원센터의 전문 프로그램을 활용해 보세요.",
+     "tags": [
+      "경남",
+      "금연지원센터",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "1594bd410bfeeaea",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "대한경제",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEakZHODVoVlVXaWRLTVMxaGFBRHJvclFMWHgzWW9sVlpfRmNrNjhublZqQ1Y0VGEwWG1jNTZhTkRrT2JWa18yYjEyc0dHN2xVSDlEQW42Y2hJSUs3U0JBaWNPX1FIZGE1NTQxa2Y1cWItR1d3?oc=5",
+     "title": "건설업 질병재해 신청 3년 새 4배 늘었는데…인정 문턱 더 낮아지나",
+     "summary": "건설업 질병재해 신청이 크게 늘어난 가운데 인정 기준과 문턱에 대한 논의가 이어지고 있습니다.",
+     "point": "업무상 질병 신청 동향을 모니터링하고 작업환경 유해요인을 철저히 관리하세요.",
+     "tags": [
+      "질병재해",
+      "산재신청",
+      "업무상질병"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "b5d11b8b4ba30420",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "한국시사경제",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54bGdKeUtxU1dMTm0yR3BteDdJSnd0MEk2eHM2a2NfUXJ3UXRDOV9fTVkwXzNRSFRSZWRhTVc5ZWh4UEpoZDd1MUpZR0wydE95eEp1Z0FpRnZ4WW9VamV1b1BtdkJ3ZlFoWmc?oc=5",
+     "title": "통영시, 2026년 4분기 산업안전보건위원회 정기회의 개최",
+     "summary": "통영시가 산업안전보건위원회 정기회의를 개최했습니다.",
+     "point": "사내 산업안전보건위원회를 통해 현장의 보건·안전 이슈를 노사가 함께 논의하고 개선하세요.",
+     "tags": [
+      "통영시",
+      "산업안전보건위원회",
+      "노사협의"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00",
+     "eventDate": "2026-12-11"
+    },
+    {
+     "id": "bc9e06f551f77afa",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "OhmyNews",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MTXRoTFdWTHFZQTdKczV3cFBtek1YY2g4RUIxaDBVR003ZUFmSmRxR2QzLUZ0aGZLQlZORjVCTTNKdnY5V2hTNE9wZDZFWV9PcGdSS2xoWW52VHpJcUJkTHZlZmZ0azVhdng4eG9ldk9sYzExNzNv0gF0QVVfeXFMUGgydW8wOUVpaTdicXM3Y0J4Z2hFRjF6aWlzRjBWc3Mzb3kxdFBiX0lWeEItVjZIM1B3YVhOTFd1Y0w0R0gtMjlMMmpBVG5nNmdHX19FSFlJaXd5eDVlVjNfdlhWcnoxVHJuNzc3dkhYQzEwb2M?oc=5",
+     "title": "야간노동 사회적 논의, 용두사미로 끝내지 않으려면",
+     "summary": "야간노동에 대한 사회적 논의가 실효성 있게 이어져야 한다는 지적이 제기되었습니다.",
+     "point": "교대근무 및 야간작업 근로자의 건강보호 대책과 특수건강진단 실시 현황을 점검하세요.",
+     "tags": [
+      "야간노동",
+      "교대근무",
+      "건강장해"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "537f432b26136f00",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "세이프타임즈",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yaFJFOUdSWlJ0SEpxeUdIUFJrSEF3V3JHVXk5dmx0QXNBV1EwTktPLVBsN0l0X0lQbmVPRWJFWEFmd2pMNTdDa2xvTlp1dnlrWm1pUVc0eHBXV2IwVW5adEZzdnREMFBoTmQ1SHF3MzljVVXSAXNBVV95cUxNcmhSRTlHUlpSdEhKcXlHSFBSa0hBd1dyR1V5OXZsdEFzQVdRME5LTy1QbDdJdF9JUG5lT0ViRVhBZndqTDU3Q2tsb05adXZ5a1ptaVFXNHhwV1diMFVuWnRGc3Z0RDBQaE5kNUhxdzM5Y1VV?oc=5",
+     "title": "[오지은 칼럼] 주 40시간 일해도 '과로'는 쌓인다",
+     "summary": "법정 근로시간을 준수하더라도 누적되는 과로와 직무스트레스에 대한 관리 필요성이 강조되었습니다.",
+     "point": "근로자의 직무스트레스 요인을 평가하고 심리상담 및 휴식 프로그램을 운영하세요.",
+     "tags": [
+      "과로",
+      "직무스트레스",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "da00821b81fcf89d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "안전정보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sd1RyWnEzeXNsODd3T0dwTkI0a3NTeW80SktoX0VWUFBMVWxpajdDWGRoVWhhZG51VDJLcjh0SUllUThlRE5vTjhGTjgwY0k0MmEtMmlOdXlLNjAzNXRHZVNfZVNDNkM3U2pjOA?oc=5",
+     "title": "처벌 리스크 대전환기, 건설사업관리자(CM)의 생존 전략은?",
+     "summary": "건설 및 제조 현장의 처벌 리스크 강화에 따른 관리자의 생존 전략과 대응 방안을 다룬 기사입니다.",
+     "point": "강화된 중대재해 처벌 규정에 대비하여 현장 안전보건 관리 체계를 점검하고 리스크 요인을 미리 파악해야 합니다.",
+     "tags": [
+      "중대재해처벌법",
+      "안전관리",
+      "리스크대응"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "28041d81e23bf60a",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LN1oyM1Q1TDZ1U0dYaXA0ck5ENjV1QWZSSlp5NmNuYm5SSzUzc2pqZ2sxaW1KUzFjQTRHMlp5YUNQZ2xrYVh5YXVpY2RPV3pXS2ZBYXVzTXNnOEdFc0NFUzRLbXM4TWowZ01EM0x2OV9UN0ky0gF0QVVfeXFMT0s3WjIzVDVMNnVTR1hpcDRyTkQ2NXVBZlJKWnk2Y25iblJLNTNzampnazFpbUpTMWNBNEcyWnlhQ1BnbGthWHlhdWljZE9XeldLZkFhdXNNc2c4R0VzQ0VTNEttczhNajBnTUQzTHY5X1Q3STI?oc=5",
+     "title": "충남테크노파크, 서천 해양바이오 기업 정주여건 안내·안전교육 실시… 안정 정착 지원",
+     "summary": "충남테크노파크가 지역 기업을 대상으로 정주여건 안내 및 안전교육을 실시하여 안정적인 정착을 지원합니다.",
+     "point": "관련 유관기관의 지원사업 및 안전교육 일정을 확인하고 사업장 안전 역량 강화에 활용합니다.",
+     "tags": [
+      "충남",
+      "지원사업",
+      "안전교육"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "f883c2bf3111dd7a",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "이론경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14amRpLVBONzAxVU1mcVV3RlhyZ0FHcWliLUtBNzV4Q284MHVRbVFxQ1F0bzlPS0JPX2tsRDR6cW5KcV9PNk1NUEhaYTN4eEVZbDBJTmVOOUlmbUxfc0VPS0k4X3k4NG5jMjVjZw?oc=5",
+     "title": "충남TP, 서천 해양바이오 기업 정주여건·안전 역량 강화 지원",
+     "summary": "충남TP가 지역 기업들의 정주여건 개선과 안전 역량 강화를 위한 지원에 나섭니다.",
+     "point": "지역 내 관련 지원사업 정보를 파악하고 사내 안전보건 프로그램에 연계 방안을 검토합니다.",
+     "tags": [
+      "충남",
+      "지원사업",
+      "안전역량"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "136f5508fdc2e4ae",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "베이비뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRdDdVY29IYVhpR085Tmt5N0c4SlpvbndicFp3N2hMN0Q0VWpHbzEyQ1NFbHdFbzhUaktNeFRJQlA1STdaUl80YkRHay1WOFl3MWtFanVQQkpfRTJHblJhUHo5Ym9lY1pCYUw5NA?oc=5",
+     "title": "[건강뉴스] 쿠팡, 경남 산청서 찾아가는 건강검진 ‘온동네 케어’ 개최…주민 700여 명 지원 外",
+     "summary": "기업 차원에서 지역 주민들을 대상으로 찾아가는 건강검진 서비스를 지원했습니다.",
+     "point": "대외 건강증진 프로그램 운영 사례를 참고하여 사업장 내 취약계층 근로자 지원 방안을 구상해 봅니다.",
+     "tags": [
+      "경남",
+      "건강검진",
+      "지역사회공헌"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "12481cceeababc10",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "다경뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5Ldnhzd0VRT1ZBWkNUMjEycm5NWUN6Y205SDhKcjFpSnpWSTZjeDNzMzNBMkdjdlhINGluMHRLcw?oc=5",
+     "title": "경북교육청, 중대재해예방안전단 학교 공사현장 점검 실시",
+     "summary": "교육청 산하 중대재해예방안전단이 학교 공사현장을 대상으로 안전 점검을 실시했습니다.",
+     "point": "현장 내 작업 전 안전점검 절차를 준수하고 유해위험요소를 수시로 확인해야 합니다.",
+     "tags": [
+      "중대재해예방",
+      "현장점검",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "c891d0993876e6ba",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-11",
+     "source": "고용노동부 훈령·예규·고시",
+     "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20261200535",
+     "title": "[고시] 전문기관의 지정 등에 관한 고시",
+     "summary": "전문기관의 지정 등에 관한 고시가 제·개정되어 안내되었습니다.",
+     "point": "관련 전문기관 지정 기준 및 절차를 확인하시기 바랍니다.",
+     "tags": [
+      "고용노동부",
+      "고시",
+      "전문기관지정"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "8f33bda19ac2ec17",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "이로운넷",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CbFVkNGU2ZUhEZldpUDAwUHRyQzdxTnBIXzFZNWZPb0xRamp0WUNNQUpNQXUxM1hCTUViQkFYRW1fbU9XeFRMZ0xFYmpobUpuVmd4bkw1NVlqb1BNUDU3MkUxbXRHUQ?oc=5",
+     "title": "위험물 정보 통합·무인 소방차 도입…경기도, 소방 안전 53개 과제 추진",
+     "summary": "경기도가 위험물 정보 통합관리와 무인 소방차 도입을 포함한 53개 소방 안전 과제를 추진합니다.",
+     "point": "사업장 내 위험물질 현황을 재점검하고 비상대응 체계를 보완하세요.",
+     "tags": [
+      "경기도",
+      "위험물",
+      "소방안전"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "4cdac6ceab6de9f8",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "프레스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02b1RmZTI1MDVxdGxzSnFNdUVwSmE5cXJicmVmTXh3WldpeENvTmRuaWNzS1o3UGItZk5mc192NTM4RlVMUWNTbkdVQU1YVUFqcUHSAVJBVV95cUxNNm9UZmUyNTA1cXRsc0pxTXVFcEphOXFyYnJlZk14d1pXaXhDb05kbmljc0taN1BiLWZOZnNfdjUzOEZVTFFjU25HVUFNWFVBanFB?oc=5",
+     "title": "경기도, 위험물 정보 통합관리·무인 소방차 도입 등 53개 과제 추진",
+     "summary": "경기도가 위험물 정보 통합관리 및 무인 소방차 도입 등 53개의 소방 안전 과제를 추진합니다.",
+     "point": "사업장의 위험물 관리 실태를 확인하고 소방 안전 대책을 점검하세요.",
+     "tags": [
+      "경기도",
+      "위험물",
+      "소방안전"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "96f569c23b84628e",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HRTZ3Y0hrQnRJZ2ltVHNiTkhld1htWTgyMDJlaUJFOXBEelRwUEtVQ1hOSGprWHVyNkh2dUhrUGdZUXlOQ1IwUjRsbjdCOGN2RjBSNnNfYnltR0dTZTFhSWNtcUlOcW4xNEJMb2thUQ?oc=5",
+     "title": "다쳐서보다 병들어 쉬는 날이 더 많았다…영국 일터 질병 예방 과제 부각",
+     "summary": "영국에서 부상보다 질병으로 인한 결근이 더 많아지면서 일터 내 질병 예방의 중요성이 부각되고 있습니다.",
+     "point": "근로자의 만성질환 및 업무관련성 질병 예방을 위한 건강증진 프로그램을 점검하세요.",
+     "tags": [
+      "질병예방",
+      "건강증진",
+      "산업보건"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "a47cab8cf99eb032",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9qWW9kNWJac3hvbDVwUkswNXBMVjZSOThVWnNSRFY4VkVTQThMQ2hDZ3FuMUVGYmdtdEZOQ0YyT1dGRmhMWExzRkx6OF9ob1Vr?oc=5",
+     "title": "진주시, ‘2026년 4분기 산업안전보건위원회 정기회의’ 개최…안건 6건 의결",
+     "summary": "지자체에서 산업안전보건위원회 정기회의를 개최하여 주요 안건을 의결했습니다.",
+     "point": "사내 산업안전보건위원회를 통해 사업장 내 유해·위험 요인 개선 안건을 적극적으로 논의하고 반영해야 합니다.",
+     "tags": [
+      "산업안전보건위원회",
+      "동안전보건",
+      "노사협의"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "ec8fb9d610118543",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-10",
+     "source": "피디언뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sckJ3QXpONnpPc0I4R1VLSWZ0RVMyekJCclpQOEYtQmhCTlRBWGdFUEFRSDJia0pWUHFrV1B2X0VSMXNqZlhneUtYdlczSDYyV2RYY0JyQTJsbV9f?oc=5",
+     "title": "영종구, 스태츠칩팩코리아와 맞손…2027년부터 근로자 건강증진 사업 본격화",
+     "summary": "지자체와 사업장이 협력하여 근로자 건강증진 사업을 본격적으로 추진합니다.",
+     "point": "지자체 보건소 등 공공기관과 연계한 사내 근로자 건강증진 프로그램 발굴을 검토합니다.",
+     "tags": [
+      "인천",
+      "근로자건강증진",
+      "관내협력"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "45b7c16f6ea6f060",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-09",
+     "source": "제주일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HMHNCRGU1cHNJRzNwNXJJOUMwV0l6WjR5VFZ1cDNIWjhFZzVKYjRrOFQ0ZS1CbERCZ3BLU2VtbjBudFVFUGMzVG40djViUkhtNVEtNUtuVlVXOS1uT0J5Rkc0Yzc5d0ozc255dg?oc=5",
+     "title": "[안전문화대상] 안전보건협의체 운영·작업환경 개선으로 안전한 일터 조성",
+     "summary": "안전보건협의체 운영과 작업환경 개선을 통해 안전한 일터를 조성한 사례가 주목받고 있습니다.",
+     "point": "협력업체와 합동으로 안전보건협의체를 내실 있게 운영하고 유해 작업환경을 개선하세요.",
+     "tags": [
+      "안전보건협의체",
+      "작업환경개선",
+      "안전문화"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "f29d8d1a1dc7efc8",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-08",
+     "source": "병원신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Kd3RNcldna3VqckdUV2pzYVFkTy04bEFRZlZZNTA1aTJzWnlGa18xdmg3OTJ4MkN6bXhPOGNfcllWTkZuRmJocVFfNGdESGw1N2tDMHJVS2RfaWxTOUo5RkhMaW82cFc5OGc?oc=5",
+     "title": "강원직업병안심센터, 유관기관 협력 강화",
+     "summary": "강원직업병안심센터가 직업병 예방을 위해 유관기관과의 협력을 강화합니다.",
+     "point": "지역 내 직업병안심센터의 지원 사업과 연계해 근로자 건강장해 예방 활동을 강화하세요.",
+     "tags": [
+      "강원",
+      "직업병안심센터",
+      "직업병"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    },
+    {
+     "id": "59453573c0870c2c",
+     "cat": "law",
+     "imp": 1,
+     "date": "2026-12-11",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200580",
+     "title": "[행정] 지정직업훈련시설의 인력, 시설·장비 요건 등에 관한 규정 일부개정안 행정예고",
+     "summary": "지정직업훈련시설의 인력 및 시설·장비 요건 등에 관한 규정 일부개정안이 행정예고되었습니다.",
+     "point": "직업훈련시설 관련 기준 변경 사항을 참고하십시오.",
+     "tags": [
+      "고용노동부",
+      "행정예고",
+      "직업훈련시설"
+     ],
+     "addedAt": "2026-12-11T11:54:41+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-11T11:54:41+00:00"
+  },
   {
    "date": "2026-12-10",
    "items": [
