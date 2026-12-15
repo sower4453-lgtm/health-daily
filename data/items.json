@@ -1,6 +1,522 @@
 {
- "updatedAt": "2026-12-14T10:29:09+00:00",
+ "updatedAt": "2026-12-15T16:24:21+00:00",
  "days": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "id": "8e789985f1ad0c3e",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-15",
+     "source": "아파트관리신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80cll3cjVFZkZUM0NrdV9hTXNrdWxNdkdGZm55cWR2OWs2S2tQZ012cTJrTGdjZXVzV0tjMXFZTWJRRjJuQjJWcHF5bUlXUXZYa3RweDFVUlFzUTdzQnc4TUdfUnlwS0JL0gFsQVVfeXFMTmdkZnMzdWZsd1V4MUhZYmx0ZWdKTm1rVW9kV3Izd1lJR21VaWYybmZyN0IxZ1hrQ1BKVEdKOHhZMTQ1VEYtUkpHcXRZWFBCTzI0UmZqQXJIT3Y2RXVGT2Z5bWFVVTNpN3Y0SF92?oc=5",
+     "title": "“산재 판단시 상당인과관계 판단기준 명문화”",
+     "summary": "산재 판정 시 상당인과관계의 판단 기준을 명문화하는 방안이 논의되고 있습니다.",
+     "point": "질병과 업무 간의 연관성을 입증할 수 있는 작업환경 관리 데이터를 체계적으로 구축하세요.",
+     "tags": [
+      "산재",
+      "인과관계",
+      "법령"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "2e40140611852b8a",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-14",
+     "source": "법률신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbUdlbC1peXVGY1hoblc0ekgwSUx4X1kzMUo2ZHdqVWpDQWtDSU5OUi1wcWppTzl4amNzZURXTUF3MkY1RGNDTG9rUE4yVVV1bVBGUERJZWR6eHAtQm9HOXZZY002Y0xqSnc3VmR30gFyQVVfeXFMTjl4Tk5FT1d3d3piWm81TmY5c2U5MHFxUmpjdGJIMmFTSENYRTY3TXA0VUdJa0pBWUV5MUtrelNWU2JUVGN4ajNxWm1hM3BIZnNPeXlPWU16LWpnUGdxNUNET3Vsc04tU0VpbGtLVTVJZDZR?oc=5",
+     "title": "공동수급체 건설현장의 사고사망만인율 산정 기준: 실제 시공 참여 여부에 따라 엇갈린 서울행정법원 판결",
+     "summary": "공동수급체 건설현장의 사고사망만인율 산정 시 실제 시공 참여 여부에 따른 법원 판결이 엇갈렸습니다.",
+     "point": "도급 및 공동수급 작업 시 안전관리 책임 범위와 사고율 산정 기준을 면밀히 확인하세요.",
+     "tags": [
+      "건설안전",
+      "사고사망만인율",
+      "법원판결"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "e97220bcc183587b",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-12-13",
+     "source": "시사일보",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Z1RjTERtbFI2T2lLY0s0V2R4dE92WGlpZkNJRTU0cE5Zak9rNFBiS0FvZVk1V0xIMldqRTdQeUh6dnVVTmVPSldWRFI?oc=5",
+     "title": "고용노동부, 위험성평가의 길잡이, 사업장 안내서 배포",
+     "summary": "고용노동부가 사업장에서 쉽게 활용할 수 있는 '위험성평가의 길잡이' 안내서를 배포했습니다.",
+     "point": "배포된 고용노동부 안내서를 참고하여 사업장 내 유해·위험요인을 파악하고 위험성평가 절차를 현장에 맞게 재정비하세요.",
+     "tags": [
+      "위험성평가",
+      "고용노동부",
+      "안내서"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "7024b8da934027ce",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-12",
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SbGZGZ2RYSW9wdWlwNnNqcnJLVXpZWEFXdUtKSlc1T0F6NXp3VWZNZlZHRFdfVm5PTHo4THNNbG9JaEF4aThlTjZDdkhKdUI5LVhGSzd5bTRGUQ?oc=5",
+     "title": "특정 질병 걸리면 '자동 산재'…비상 걸린 기업들",
+     "summary": "특정 질병 발생 시 입증 책임을 완화하는 제도로 인해 기업들의 산재 대응 부담이 커지고 있습니다.",
+     "point": "업무상 질병 추정제와 관련된 유해물질 노출 이력 관리를 철저히 하세요.",
+     "tags": [
+      "산재",
+      "업무상질병추정제",
+      "법령"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "dbe007dedee629b0",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-12",
+     "source": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oWjJTbkJvU3FkekRZNy1ZRnlFNnhWSGJVUkdJWGllQjNFWnJhTUUydmlYUENsMjlpVkJIVG9VQklhMk1fS2VzSE1iajJraEFTeThEV0tn?oc=5",
+     "title": "걸리면 '무조건' 산재 인정...직종 따라 특정 질병 정한다",
+     "summary": "특정 직종에서 특정 질병이 발생하면 엄격한 입증 없이도 산재로 인정받는 제도가 추진됩니다.",
+     "point": "작업 환경 내 유해인자 노출 기준을 준수하고 관련 건강진단 기록을 체계적으로 관리하세요.",
+     "tags": [
+      "산재",
+      "업무상질병",
+      "노동부"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "c6806cf60668161c",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-12",
+     "source": "제민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kZTdfX05zVjB2YUYwSWF1cHN0TnpMNjlaS1NFRjNFOFpkc21pTTFYakFlTks2RTZLV0RPR2d6VnhHN1pxdGtwVF9IX1Zud3FFaEdKTk5rZ21NUmtPQ1IyU2dSSDdIUQ?oc=5",
+     "title": "업무상 질병 추정제, 노출·근무 기간 요건 충족해야…고용노동부 설명",
+     "summary": "고용노동부가 업무상 질병 추정제 적용을 위해 유해물질 노출 및 근무 기간 요건을 충족해야 한다고 설명했습니다.",
+     "point": "작업장의 유해인자 노출 이력과 근무 기록 관리가 산재 판정에 직접적인 영향을 미치므로 관리 기록을 철저히 유지하세요.",
+     "tags": [
+      "산재",
+      "업무상질병추정제",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "fe08cb86eeb37a67",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-12",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yc09zYWt6REg5ZG5ROEtOR3RrZlhwTko5N2o2TlcwdHpLYlpsQWZGT3hoLW9wZk80RDF3aDQyeG1DQjhtOWxDVVF3S2szRzBUOUYtdUprSkhVeVJjclVSc1JKYkNRdHZY?oc=5",
+     "title": "'입증' 없어도 산재로 인정",
+     "summary": "엄격한 인과관계 입증 없이도 특정 질병을 산재로 인정하는 제도가 주목받고 있습니다.",
+     "point": "작업장 내 유해인자 노출 기준 준수와 정기적인 건강진단 결과를 세밀하게 관리하세요.",
+     "tags": [
+      "산재",
+      "업무상질병",
+      "입증책임"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "f535b324257f1fd5",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-12",
+     "source": "한국안전뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaDdSRDhmWUk3b2syd05lalp6OS05YlBHUGhiVkR6VjFPcjlpU0dKdkdRQThndG5yMDFnb3hNQmkyc2RBT0VCRVlvaEpKd0V4bzBQQnc3T0d5bkNs?oc=5",
+     "title": "‘산재 추정제’ 입법 급물살에 산업계 초긴장… 기업의 입증 책임과 경영 리스크 확대 우려",
+     "summary": "산재 추정제 입법 추진으로 기업의 입증 책임과 경영 리스크 확대에 대한 산업계의 우려가 커지고 있습니다.",
+     "point": "작업환경측정 결과와 특수건강진단 기록을 철저히 보존하여 잠재적 리스크에 대비하세요.",
+     "tags": [
+      "산재",
+      "업무상질병추정제",
+      "규제"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "f8aaa8ad8e4b5b3a",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "경상일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Kc2ZNVDh1X0NaUDFVMGp0YXN5RVJsNFJ0OHZRZVZfVWZVanFzNEdabEtrLWdsaHp2a2YwakRpVTFKVDlIWU1WNnBlbktDRFBYNjd0S01lZTZUUUduV3VUeUQ2YWd4TWltcDRRcw?oc=5",
+     "title": "[독자권익위원칼럼]눈에 보이지 않는 불씨, 정전기부터 다시 보라",
+     "summary": "눈에 보이지 않는 위험 요소인 정전기로 인한 화재 및 안전사고 위험성에 대해 경각심을 강조하는 칼럼입니다.",
+     "point": "화학물질 취급 공정이나 인화성 물질 보관 장소에서 정전기 방지용 접지와 제전 장치가 제대로 작동하는지 점검하세요.",
+     "tags": [
+      "정전기",
+      "화재예방",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "6a19fe37f04da10e",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXNFRPWWNNUlpKSTJQMVBHdV9pblNGdjJpOVZGNFMxTWZSNXVBbHc4cDQydmsxZ3VsU2sxSFRCd2hPMzc3dmZuaVQ5SHdISGUzc1hUNERYdnNwd1ZEeDltVzJyWUFUcFU?oc=5",
+     "title": "'올해 5명 사망' HD현대중공업…493건 사법처리·과태료 5.8억",
+     "summary": "대형 조선소에서 다수의 사망사고가 발생한 후 특별감독을 실시한 결과, 수백 건의 안전법규 위반이 적발되어 사법처리 및 과태료가 부과되었습니다.",
+     "point": "고위험 공정 작업 시 산업안전보건법 준수 여부를 철저히 점검하고 현장 안전관리 체계를 재정비해야 합니다.",
+     "tags": [
+      "울산",
+      "산재사망",
+      "특별감독",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "b960f333581e2c60",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "비즈체크",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTRlNpa3J0SGdOSm4tMElNOFF2Tk04OW9jWXRoNmZtYlROVUdaX0RYa2wtYnBWb0NwQTB5N1M1S2ZYWmVaNlJFeENDZW9YZDBfQVlfSmRIY2QxekNSNnRKVzkxSmlCMGZXdWo0dFBjYw?oc=5",
+     "title": "직업병을 산재로 쉽게 인정하면, 부담은 누가 지나...직업병 산재 추정제 도입 리스크",
+     "summary": "직업병 산재 추정제 도입 확대에 따른 기업의 책임과 재정적 부담에 대한 우려가 제기되고 있습니다.",
+     "point": "작업환경측정과 특수건강진단 결과를 철저히 관리하여 직업병 발병 요인을 사전에 차단해야 합니다.",
+     "tags": [
+      "직업병",
+      "산재추정제",
+      "산업재해"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "58b84124d37352bb",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "일요시사",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0taU5ySVpVWkZMVkdvOGtITTZ3MXdCcEF3M3FpaTN5aU1Eem5QeUg2aHlXd0tZcXplS3luRXNuZG9icjBLalFsNnFZUW5ZZEo2TzhTeEdHOWk5ak8zWm9NVjdPalY?oc=5",
+     "title": "수천억 건설 현장 보건관리 허점",
+     "summary": "대규모 건설 현장에서 보건관리 체계와 실태의 허점이 지적되었습니다.",
+     "point": "사내 현장의 보건관리 실태를 점검하고 미비점을 보완해야 합니다.",
+     "tags": [
+      "건설보건",
+      "현장점검"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "6e1fc54e82f8fcc2",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80aFpCVDhTdW1kR0Vid3VjaVlwLWZoVmRabVFXMWd3WnQzTjMxWXdjaFRhbFhUU0p0Rm80Ty1qZ2JPUzYtaVh2Z3hMdFJHckZpVFVscXgxMXJ2X0dLa01tQXZ4dVU4bGNtcjFhUm9zSW1VMWFiaDhfeTFRWlo?oc=5",
+     "title": "[BP인터뷰] 직업건강협회 임정선 본부장 \"소규모 사업장 보건관리, 전문·연속성 확보해야\"",
+     "summary": "소규모 사업장 보건관리의 전문성과 연속성 확보 필요성을 다룬 인터뷰 기사입니다.",
+     "point": "소규모 사업장의 특성을 고려한 체계적인 보건관리 방안을 검토합니다.",
+     "tags": [
+      "소규모사업장",
+      "보건관리",
+      "산업간호"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "7dc25c44750827d7",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05SVhUelFlVlBRT0pKYUtmMnR5Nk9LeXVsSGVyU2JXbnZsNm5hSVBOd2dFUkt1QWdfb2pwdzQ3cDUyX2w1MF9hU0ZVaFptSWxrWGpqQVR6ZlBhZw?oc=5",
+     "title": "강화군, ISO 45001 국제인증 추진… 현장 근로자 안전관리 체계 전면 강화",
+     "summary": "현장 근로자 안전관리 체계를 강화하기 위해 ISO 45001 국제인증을 추진합니다.",
+     "point": "ISO 45001 등 안전보건경영체계 도입 및 유지에 보건관리자로서 적극 협조합니다.",
+     "tags": [
+      "인천",
+      "ISO45001",
+      "안전보건경영"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "f7b092b74d83df7d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "뉴시니어",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82T25CQXZnVVZ1ZmlSakEwaUZMZTc2RkxMSnB3Q2hFMm44YzdZN2sxUThzb0JIM3ZjbW1qeDNyWXBDVzM0S2RqMmNoczJjZEJ3LS0wS2Q5b0QwVFYtM3JPRVhHTQ?oc=5",
+     "title": "강화군, 2027년 중대재해 예방 강화…ISO 45001 인증·근골격계질환 관리 추진",
+     "summary": "중대재해 예방을 목표로 국제표준 인증 획득과 근골격계질환 관리 사업을 추진합니다.",
+     "point": "근골격계질환 예방 프로그램과 안전보건경영시스템 연계 방안을 마련합니다.",
+     "tags": [
+      "인천",
+      "근골격계질환",
+      "ISO45001"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "c39093ee58ac5b9c",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "인천교육일보",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XMGpPWmdyb3dCSnNoQnFZNVU1cEF0QkVsS2RUdmc3UXhNNlZqLWdFZl9qUEQ1N3htdzc4b1M5RnBPdm1IdXNYbkxROHVBVEpqNFctcmJ3WGxnLVRBSFpUNFJJY3pBZWlV?oc=5",
+     "title": "강화군, 국제표준 안전보건경영 인증 추진… 현업 근로자 안전 강화",
+     "summary": "현업 근로자의 안전성 확보를 위해 국제표준 안전보건경영시스템 인증을 도입합니다.",
+     "point": "안전보건경영체계 구축 과정에서 보건 분야의 세부 이행 사항을 점검합니다.",
+     "tags": [
+      "인천",
+      "ISO45001",
+      "안전보건경영"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "f155c2efc2ae90ad",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xY1FtaWVyVFktSDU1RzhNTE1ZVGVuRnNSUlU0Zncta2w5Y1EwcEw3dllHbG1LOWdnNV9lNWFuQWtPU2d6QmJrNHhJWF9aVFh6WXdCTjFfT2hTYm1kMDVOaVdDYzRvWUlEVW1kMFJaUjU?oc=5",
+     "title": "삼성전자 화성사업장 노동자 만성골수성 백혈병 산재 인정",
+     "summary": "화성사업장 노동자의 만성골수성 백혈병이 산업재해로 최종 인정받았습니다.",
+     "point": "유해인자 노출에 따른 직업병 발생 가능성을 점검하고 작업환경 개선에 만전을 기하세요.",
+     "tags": [
+      "산재",
+      "직업병",
+      "백혈병"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "1aac8c9e17b60954",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "피앤피뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zNjdoN0MwdHFBek9tUzlkLWZhd1ZRZGhHaEFERVNGMkYwNXpLVk5rWUVEWlQ5WlQtWUxaSExBTDk3TTdnd2NzQVdMMThEMUhNMjJleGN3?oc=5",
+     "title": "로블, 규제 변화를 추적해 주는 무료 서비스 ′Lawble(로블)′ 공개",
+     "summary": "기업들이 법령 및 규제 변화를 사전에 추적할 수 있도록 돕는 무료 서비스 '로블'이 공개되었습니다.",
+     "point": "개정되는 산업안전보건법 및 환경·화학물질 관련 규제를 놓치지 않도록 규제 추적 서비스를 활용해 법적 준수 사항을 미리 파악하세요.",
+     "tags": [
+      "규제변화",
+      "법령정보",
+      "법률서비스"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "7804f24ad9c2e3ba",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "잡포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NYjV1VHU0SU5ySFp1b003YjBZZ1JxbnFkbFRmTFlUeTVxRGVpODVMTEgtR2w4clItYlZkRnBCLWF0MEk5Qk9QYjRtVXdfWDV1M19fdExQLWcxdjd1bXd2c3M2cVJKaFFiV0JjanJ30gFyQVVfeXFMT1B4QTlkVEVlT19CYl9vNDFaVzZoMUwzN2hkdzFqdFNMY1czX3pEOWNsdk1uZzNpeUNqNENmWUtDTzN4RnRja0tKZldXYjdpdkhTU1JWdUplcmtkblpDTWY5VTR3NnYwSWN3YnRPMUFsTkJR?oc=5",
+     "title": "법무팀 없는 기업도 '시행일 전에' 알 수 있도록 규제 변화 추적해 주는 ‘로블’ 공개",
+     "summary": "법무 전담 부서가 없는 기업도 시행일 이전에 규제 변화를 미리 확인할 수 있는 추적 서비스 '로블'이 선보였습니다.",
+     "point": "사업장 안전보건 관련 법령 개정 사항을 실시간으로 확인하고 사내 규정을 적시에 정비하는 데 활용하세요.",
+     "tags": [
+      "규제변화",
+      "법령정보",
+      "안전보건"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "487d6f193ccb3448",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "해사신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85UVhwSlhQU0drT29Nd0JTeVE0d1prdjlWRUNmODk4ZlE0YkF5UFJoM0E0aVpzUzFDYjY1QmFhNmQ3U3Q0dW9tNlRlRlVZcUs1cnlqZXEzNVY2dzhDd0RqWE10QUVZc2hDVmNj?oc=5",
+     "title": "HD현대중, 5개월 새 5명 사망…특별감독서 안전법규 위반 798건 적발",
+     "summary": "반복되는 사망사고로 실시된 특별안전감독에서 다수의 안전법규 위반 사항이 적발되었습니다.",
+     "point": "사내 위험 요소를 사전에 발굴하고 법정 안전기준이 현장에서 제대로 이행되는지 상시 점검해야 합니다.",
+     "tags": [
+      "울산",
+      "특별감독",
+      "안전법규위반",
+      "중대재해"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "8df4b6645b9caa5a",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WR0tRaHoxM29wUWF0b3o4NEExVGpYQzRzSXo5azk4UUt2SUhjdklhc19TbHMwNWlMdlNnbUJ2a0ZDaEtTQjY5Y3R2T19aSXdXVWZLby1TcnFjVVNaaGpIeFBBdElnZjZjWDFMX0JGazhldEx5Y0o3RnpJbTc?oc=5",
+     "title": "[BP인터뷰] 직업건강협회 정미경 본부장 \"보건관리자, 책임만큼 권한도 커져야\"",
+     "summary": "보건관리자의 실효성 있는 역할 수행을 위해 책임에 상응하는 권한이 필요하다는 인터뷰입니다.",
+     "point": "현업에서 보건관리자의 실질적인 권한과 책임 범위를 점검해 봅니다.",
+     "tags": [
+      "보건관리자",
+      "산업보건",
+      "역할"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "8346adfe28d9c27d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "ESG경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnWk5MWG1Ob1NNeFZ4RUdhbk5EWllzdi1rLWpsQU1VSEM4T1BZLU1HdnhReTBJbVNWVF9Ja3hmNXpaeEFzRTZ4X2VnT2ZPcGpHWGFySUt4WVJDNUsyR3BiYUdBQmNUakpOcFhnOA?oc=5",
+     "title": "사망사고 빈발 HD현대重, 안전·보건규칙 무더기 위반…안전경영 도마",
+     "summary": "대형 사업장에서 다수의 안전보건규칙 위반 사항이 적발되어 안전경영에 제동이 걸렸습니다.",
+     "point": "사내 산업안전보건법 및 관련 규정 준수 여부를 다시 한번 자체 점검합니다.",
+     "tags": [
+      "안전보건규칙",
+      "법위반",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "a50a5f92446b5ca4",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "news.sbs.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oY0EwbjN3eG90a0tyOV9lblZkUU9nQVV6ODJOTXN4WEJTUi04NFhUOF9Gd25mRnMtMnBIc0VfVk9oOFRPVV9zeUpwaVM2cllUUDc4bXhnLVk5dC1qcExjVHdLZkxjS0dyeUtqMFhBb3duSk5qNGpLdw?oc=5",
+     "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발",
+     "summary": "고강도 근로감독 결과 대형 사업장에서 다수의 안전보건 규칙 위반 건이 적발되었습니다.",
+     "point": "사업장 내 유사 위반 사례가 없는지 확인하고 개선 조치를 취합니다.",
+     "tags": [
+      "안전보건규칙",
+      "고용부감독",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "08ea35b6a60d9ec1",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRExjcmkzbHNac2haTURWRGFRaFBIZW1Kd2ZhOUZMZENuZmQyN1NzZVE3NUoxVVFGNWRhOGhlajl1R0RuMkJOWWEyeWNWcHdnZFhOWVRmS2xsUQ?oc=5",
+     "title": "안전보건공단, 체험형 안전교육 확대",
+     "summary": "안전보건공단이 근로자들을 위한 체험형 안전교육을 확대하여 운영합니다.",
+     "point": "현장 근로자들의 안전意識 고취를 위해 공단의 체험형 교육 프로그램 활용을 검토하세요.",
+     "tags": [
+      "안전보건공단",
+      "안전교육"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "e196910747b841d5",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tZnQyTmR2Yk85eVk0c2JySVhuNmt3aGNRelFRZ2VCLXptUjdWZU8wVWpTZWRmdE1wY09Ic3BJUVF0dUZQeUZINk9fR2s4NTdUNEc1cDVZLWNZQQ?oc=5",
+     "title": "안전보건공단, 체험형 안전교육 늘린다",
+     "summary": "안전보건공단이 체험형 안전교육을 늘려 현장 실효성을 높입니다.",
+     "point": "사내 안전 교육 시 공단의 체험형 교육 과정을 연계하는 방안을 살펴보세요.",
+     "tags": [
+      "안전보건공단",
+      "안전교육"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "ce979354e1733358",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "사례뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11ZHpzQ3k1QWp4X0pvTlBXX2NjdlZmYms1SkptZ2xSLTJFNExsVVFHZEJIenBHby1iMU1EQkRrajl3SkdtLUs0S3VrLW1nZzQxOUh6Q1RIRzhkTEdsX212QW16V0VoaHV5ME8tV9IBb0FVX3lxTFBEVzRVWWhDQVlQWkVPaWZnX2pVUTNzZHZHOXZVYkV3dURsVnhjNmVOVERmTW94dTRJVG1CaFRxcmkzR2Qybk9sOUs2dk55bllwOXhxZm5iWkh4cVVvaWV3a1dZTTAxdGNoMkM5d2hNaw?oc=5",
+     "title": "산재 사망 9.9% 줄 때… 일하다 병든 사람은 27.7% 늘어",
+     "summary": "산재 사망 사고는 줄어드는 반면, 업무상 질병으로 인정받는 사례는 크게 증가하고 있습니다.",
+     "point": "사고사 뿐만 아니라 직업성 질병 예방을 위한 작업환경 측정 및 특수건강진단을 강화하세요.",
+     "tags": [
+      "산재",
+      "직업병",
+      "통계"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "7b982182ca741219",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "페로타임즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZjlIWW1TSEZvSU9XcWN6UkRybWI0a2ptRDF4bFZHQ0dkRzRpM0FIU0Uzd3JyOFJlb0FsU2lla2RQODJIWS1Eb2wyRE9jeWVkTUl4S0pEY245UXg5MWx4VTV5cWVoWTVlRzl6Ng?oc=5",
+     "title": "현대제철, 순천공장 중대재해 공시…9월 부상자 요양기간 연장",
+     "summary": "현대제철 순천공장의 9월 발생한 부상 재해와 관련해 요양 기간 연장 내용이 중대재해 공시를 통해 뒤늦게 전해졌습니다.",
+     "point": "사내 중대재해 및 부상자 발생 시 보고 절차와 요양 기간 연장 등 관련 규정 준수 여부를 점검해야 합니다.",
+     "tags": [
+      "중대재해",
+      "산재",
+      "현대제철"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "a672f28bb8f80247",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "센트럴경제",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16Z0k0aGd3WEdqOEdjNl9sV2VTQ19BbDdiOUhSazVZaGE1VDk2WWwtemgyZl9PT2NtRVk1VnlRM3lwcXpnd25IM1FMc1RKZThDemRLcnA5eHExbU4ybXk4ZDN2cTNVUdIBakFVX3lxTE9BRnlQU1E0S2hNZ202S1kwaEpsVW5lTDlzMlFxbnBrZXpqc2dsM3IxM3pRMEdmdWZGVGZPQlNNWFZLbmRjempjQTIxTHhiV3dlRVlaWFM0bFZneFd6V3lIeVJxNkpzSlYwZUE?oc=5",
+     "title": "현대제철, 91일 만의 중대재해 보고…엇갈린 사고 경위",
+     "summary": "현대제철에서 발생한 중대재해가 사고 발생 후 91일 만에 보고되면서 사고 경위를 두고 논란이 일고 있습니다.",
+     "point": "법정 기한 내 산업재해 및 중대재해 보고 의무를 철저히 확인하고 지연 신고가 발생하지 않도록 주의해야 합니다.",
+     "tags": [
+      "중대재해",
+      "산재",
+      "보고의무"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "3500046e83711e0d",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "포쓰저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqLUJhQ2tOaUJfVERFTFJVXzFzeDhQNVN1bmxaV3d2bWZuRWhxamZiSEdYZE56UDdCeWNta3lsanNBdFZrR210bTdpU0piSngya29mYW1tYkRmV1U1UktZNFQxSEQ?oc=5",
+     "title": "중대재해 발생 석달 만에 공개…산업재해 공시제도 사각지대 논란",
+     "summary": "중대재해 발생 후 석 달이 지나서야 공개되면서 현행 산업재해 공시 제도의 허점과 사각지대에 대한 지적이 제기되었습니다.",
+     "point": "사업장 내 산재 발생 시 공시 및 보고 제도의 미비점을 파악하고 안전보건 관리 현황을 면밀히 살펴야 합니다.",
+     "tags": [
+      "중대재해",
+      "산재공시",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "47ca9535252c1a59",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-13",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVjBsWkJVTndrbGVNS2lDc0dFcWRnVDBSYV90Wnd3M043bHMyUGM3eURRa1NnRVFPT0gweGl4QmNpSlNvWVVwZWJTSmZxUEE3RE52NXFWZWRIa05oSTZWT3RXQUVpcW5YbmdPYXdzbHo4aW5GR1gzc3VWOFpPUXNwVw?oc=5",
+     "title": "직업병 장해급여, 30년 직장 아닌 1년 직장 기준…法 \"적법\"",
+     "summary": "법원이 직업병 장해급여 산정 시 장기간의 근무 이력 전체가 아닌 마지막 근무지를 기준으로 삼는 것이 적법하다고 판결했습니다.",
+     "point": "유해인자 취급 공정의 이력 관리와 퇴사 전후 근로자 건강 관리 기록의 중요성을 인식해야 합니다.",
+     "tags": [
+      "직업병",
+      "산재보상",
+      "장해급여",
+      "판결"
+     ],
+     "addedAt": "2026-12-15T16:24:21+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-15T16:24:21+00:00"
+  },
   {
    "date": "2026-12-14",
    "items": [
