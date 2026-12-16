@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:24:21+00:00",
+ "updatedAt": "2026-12-16T10:04:48+00:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -513,9 +513,520 @@
       "판결"
      ],
      "addedAt": "2026-12-15T16:24:21+00:00"
+    },
+    {
+     "id": "2ac000f4fbc8c056",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-16",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMkFQM0k5Z0tmdXJ0VG5nMjZnVURMUWFhOHRiNkI4TW5xNzVuZGRsRWx6WGVQV2xNNExZdU5LNm5KOXJ1TklwYjlKODVVbHZIcWNKMDJfeXg3VGFOM3BqdmhoWkpqeE1TcUdvRmV3V2VzMlA2RmxyOGhwMTFJWlpyaA?oc=5",
+     "title": "[단독]'심야 소집' DL이앤씨 산안감독도 받는다…정부, '전수 점검'",
+     "summary": "정부가 주요 건설사를 대상으로 산업안전보건 감독 및 전수 점검을 실시한다.",
+     "point": "정부의 산업안전보건 감독 강화 기조에 맞춰 현장 안전 및 보건 관리 실태를 자율 점검합니다.",
+     "tags": [
+      "산업안전보건감독",
+      "정부점검",
+      "건설안전"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "a9cc9a7182d3267e",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-16",
+     "source": "월간노동법률",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2NQN21nQ05YaVJKUVZFTmtXNEFZMXVtdDlaMUZZVmFZcVhsb2Q5T0d6U255US1rZVFMTTg0bWMzeV90V2FWajQ1bEkzRzc2M0ViMDFzUHJUMG9VVldRQWF5RUtmTkdWZ2UxcVJGSnFvYzgzdF9BZW5reFk0ZzBWV0ItNld1dDktRWtn?oc=5",
+     "title": "위험성평가는 더 이상 서류가 아니다 : 대법 판결과 과태료 부과가 가리키는 것",
+     "summary": "대법원 판결과 과태료 부과 사례를 통해 위험성평가가 형식적인 서류 작성에 그쳐서는 안 됨이 강조되고 있다.",
+     "point": "현장 작업자의 참여를 보장하고 실효성 있는 위험성평가 실시 및 개선 조치를 이행해야 합니다.",
+     "tags": [
+      "위험성평가",
+      "법적기준",
+      "과태료"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "c623c0ff17d4cb3d",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-16",
+     "source": "알파경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ONU5rUTl2di16N3hXenRpamQ3eWZnVXJoY0EtSVpaeUNiSWNCMlpsVlQyZVhXTEFmNC1aZ2diNTUwbHY0ejFxMC15RkFqcFFmN0d3QTFFQXU4Qk8yZ2xZb2ZMNUVpRUFlMENQYXRR?oc=5",
+     "title": "[심층] '특별안전교육' 내걸고 전 공장 세 번 멈춘 HD현대중공업…법정교육 미실시 72건",
+     "summary": "특별안전교육 실시와 관련해 대규모 사업장에서 법정 교육 미실시 사례가 다수 적발되어 공장이 가동 중단되는 사태가 발생했다.",
+     "point": "정기안전보건교육 및 특별안전교육 대상 작업을 빠짐없이 파악하고 이수 여부를 철저히 관리해야 합니다.",
+     "tags": [
+      "특별안전교육",
+      "법정의무교육",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "05b03e3815520ff5",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-16",
+     "source": "에너지데일리",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40UDNLZWNnTHRnTUY3dmFyVVJFMTVNRFktYlUtSFJMSFNrZDRQT0RLTVYzd243RWlKRFRMNThYT1hqR1dKRmVTTnpLT0RpX2s5YUZyeFpPWjI2cTRydGxKTFp4X2N6cnM0Z2VzOUtGdTY1UQ?oc=5",
+     "title": "경비원·미화원 등 제3자 폭언·폭행 피해 보호 강화…산업안전보건법 개정 추진",
+     "summary": "경비원과 미화원 등 제3자에 의한 폭언 및 폭행 피해로부터 근로자를 보호하기 위한 산업안전보건법 개정이 추진된다.",
+     "point": "고객응대근로자 및 제3자 폭언 노출 직군의 보호 조치와 매뉴얼을 정비해야 합니다.",
+     "tags": [
+      "고객응대근로자",
+      "폭언피해",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "1e0e6e9827ac4777",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-16",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200734",
+     "title": "[행정] 산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업 운영규정 일부개정안 행정예고",
+     "summary": "산업재해예방시설자금 융자금 지원사업 및 클린사업장 조성지원사업의 운영규정 일부개정안이 행정예고되었습니다.",
+     "point": "정부의 산재예방 시설 자금 및 클린사업장 지원 사업 개정 내용을 파악하고 신청을 준비하세요.",
+     "tags": [
+      "산재예방",
+      "클린사업장",
+      "지원사업",
+      "행정예고"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "101b1cbf2457dad9",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "청년의사",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzNkdEUFgtZE1oa0pNckxxamE0MWM5Q1hlU2NDc2w0WlZVN2ZOWjRsUnBqUElpLTVueU11RkR4WVkyZ2tXZ0lrSTZpN0k2QjRXaFF2T1pxbi05Wl9xWW5FWHpHZEZuY3ljNldkVzByQXfSAXRBVV95cUxOak1fLXZEcHJjR3dYQlkzRzl4aWlIelZnNlV2dlRoamlOamJEakVUT3JRUGg5U2Fxa3BwU3J2MHk5eGs0TER5YzROY1dWdXJnWE91S3dScF9CLTlteXZCd0tGNXVGdC04bjRjdF9KeGFKaDJfTA?oc=5",
+     "title": "CGM으로 혈당관리…'웰다', 한국가스기술공사서 완주율 96.8%",
+     "summary": "연속혈당측정기(CGM) 기반의 혈당관리 프로그램이 사업장 건강검진 사후관리에서 높은 완주율을 기록했다.",
+     "point": "대사증후군 및 당뇨 위험군 근로자를 위한 디지털 기반 건강증진 프로그램 도입을 검토합니다.",
+     "tags": [
+      "혈당관리",
+      "건강검진",
+      "사후관리"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "e67c4889c0a43a14",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "보건신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45Q1JJVEptYjNSYW1WN21CWFZ5Y084ZGN2amd1ZGdmSWxDUkxkSEs3RUtQV1BoaXBRaVR6a0FRbm55Q0haakpCZ2Z2N0NfVzQ4dXJMaHJfLWR5clhnbDFNMk9Zaw?oc=5",
+     "title": "KMI한국의학연구소, 보건복지부 '건강친화기업' 3년 연장 인증",
+     "summary": "KMI한국의학연구소가 보건복지부 주관 건강친화기업 인증을 3년 연장 획득했다.",
+     "point": "사내 건강친화적 직장문화 조성 및 정부 인증 제도 활용 방안을 살펴봅니다.",
+     "tags": [
+      "건강친화기업",
+      "보건복지부",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "023a2065f5d9eafc",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "후생신보",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9oY0p2WUw5SnNZNV80SlRIT0NnTklzUXk3S05yZUItUDlEY1pGZk9iZFpNcUhmbVRGY3Bhb0lTOW1WWTly?oc=5",
+     "title": "KMI한국의학연구소, 건강친화기업 인증 3년 연장",
+     "summary": "KMI한국의학연구소가 건강친화기업 인증을 3년 연장받았다.",
+     "point": "근로자 건강증진을 위한 건강친화기업 인증 제도의 취지와 운영 사례를 참고합니다.",
+     "tags": [
+      "건강친화기업",
+      "인증",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "9563f00d1090e7ca",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "메디컬투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhakpLMTRLSWhJMEw2V3hJX1hRU1NsZ3pkWHFEcU54Q0JBRzhPNHdGaDlzOFh5V1p3RE9MalhWeWUtaHRya0JzeEcwOTNYa1UzWjRRNk94XzFvVFV5UWZBRXJnZjhjVjlITWRLVw?oc=5",
+     "title": "엠서클 ‘웰다’, 기업 건강검진 사후관리 성과…혈당 위험군 66.7% 개선",
+     "summary": "기업 건강검진 사후관리 프로그램을 통해 혈당 위험군 근로자의 건강 지표가 크게 개선되었다.",
+     "point": "일반 건강검진 결과 유소견자 및 대사증후군 위험군에 대한 체계적인 추적 관리 방안을 마련합니다.",
+     "tags": [
+      "건강검진",
+      "사후관리",
+      "대사증후군"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "a5009c3ff39a3086",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "전국매일신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRNUd5VXJ0eHZsT3BYYlh0MENyOU9uZVV4WDNjQU9pa3hfS2JmeEhCUzBXb3pMTktVX3dtWExkQ09sZ1oteDhFaDdSMDJRdXU0blFIMV9FcnU5RWNSVjIyeWNZRWlESWJZWWdXUw?oc=5",
+     "title": "예산군, 관리감독자 정기교육으로 산업재해 예방 강화",
+     "summary": "예산군이 관리감독자를 대상으로 정기 안전보건 교육을 실시하여 산업재해 예방을 강화했다.",
+     "point": "관리감독자 대상 법정 정기 안전보건교육을 철저히 이행하고 현장 안전 의식을 고취합니다.",
+     "tags": [
+      "관리감독자",
+      "안전보건교육",
+      "재해예방"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "7c1cbc32a18ae3da",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "영남연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40T1ZBdkNxakhNNFJsY2FvM0xScmFfWGd1TmxzcGhJZDQ2Smt1NUpVTVFXQ1BrMnBUTktITTg2RDN3bUxYUFpIeGtmNkt4RDI0SHF3dkg4THVYRnV4ck54aXhzR3Q0WVJwTHJONVlxSQ?oc=5",
+     "title": "경남도, 농업현장 안전 지킬 ‘농작업안전관리자’ 38명 모집",
+     "summary": "경남도가 농업현장 안전관리를 담당할 농작업안전관리자 38명을 모집한다.",
+     "point": "",
+     "tags": [
+      "경남",
+      "채용",
+      "안전관리자"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "a49f9ea7dfba0cdc",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "팜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiVDFqNU5RVjZtVG9IaDNXcEJOWE94ekJQdWtvMjB0bWdOVGJWREp5aVdnbmZVVllhNWp6MzhmZUhwUmMtSW45dXRNb1JQOHo4YjhJWVF0RzVIR09YcHQzSWJQeVAya3lid1l3LQ?oc=5",
+     "title": "대웅 '웰다', 한국가스기술공사에 혈당관리 프로그램 지원",
+     "summary": "대웅 웰다가 한국가스기술공사 임직원을 대상으로 혈당관리 프로그램을 지원했다.",
+     "point": "임직원 만성질환 예방을 위한 모바일 헬스케어 및 건강증진 프로그램 도입 사례를 참고합니다.",
+     "tags": [
+      "혈당관리",
+      "건강증진",
+      "만성질환"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "906b640341c52097",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "약업닷컴",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wQV9KY3lhcXdpNTdrMGhWLTV0RGlFWGtPOUNNcEgwaTRDVE5lM1R3OGd5N0dtU3pxTlhIdWhOeVl3N1gwM1FrekVRcloyR29laEY3UnhjS3JzNDlXMk9jQklQY0RCZTU5eEgtdVNqVk93V21CdkJv?oc=5",
+     "title": "대웅 ‘웰다’, 한국가스기술공사 혈당관리 프로그램 완주율 96.8% 기록",
+     "summary": "대웅 웰다가 진행한 한국가스기술공사의 혈당관리 프로그램이 높은 완주율을 기록했다.",
+     "point": "사업장 내 만성질환 예방 프로그램 운영 시 참여율과 지속성을 높이는 방안을 연구합니다.",
+     "tags": [
+      "혈당관리",
+      "건강증진",
+      "사후관리"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "9201d5f114a687a5",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "쿠팡 뉴스룸",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1RUF1QkJxWTY1bXVKQk5lN3QydHlVZC1rQWpVNzdVSk04WVJSa3pBUnkxNEdFQ0xfYnRXbnloZV9hYmI2dzdWNFRSVGZMbENPbmc?oc=5",
+     "title": "“안전엔 모두가 리더”…쿠팡 안전보건환경(EHS) 리더십 교육 확대",
+     "summary": "쿠팡이 안전보건환경(EHS) 리더십 교육을 확대하여 현장 안전 문화 정착에 나섰다.",
+     "point": "현장 리더 및 관리자를 대상으로 한 안전보건 리더십 교육 프로그램을 기획할 때 참고합니다.",
+     "tags": [
+      "EHS",
+      "안전보건교육",
+      "리더십"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "4f6a1788cc50094f",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "PRESS9",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oQjVoN2U4SzBUS240YU9zSmFPMEhocU5TNjBsaE5hSU96cHg2dFItZmk2Snh1ckROMFhXNXRzSTJHV3dnRzFZUllwcXJheTJ1eFFpa2VNamIzVkNmRWRhZnNoTDBtUQ?oc=5",
+     "title": "대웅 관계사 엠서클 ‘웰다’, 가스기술공사 검진 사후관리 성과",
+     "summary": "엠서클 웰다가 가스기술공사 임직원 대상 검진 사후관리에서 우수한 성과를 거두었다.",
+     "point": "건강검진 결과 유소견자 관리를 위한 외부 전문 건강증진 프로그램 연계 방안을 검토합니다.",
+     "tags": [
+      "건강검진",
+      "사후관리",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "5627c7b4dc753859",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xQ3FiMGo0LXRFMGdjU2tGWmdfVDl4VE4wYzRLUXlHYV9tekgyV29uMXlzRG96VXBNV2hZQ1ctb29VUWZmSkFSU1NfWk5BUFRvQ05NZTlnamlQWjBzR0lyMTR0UW5VWVRvRkFjdw?oc=5",
+     "title": "KMI, 직원 복지도 경쟁력…건강친화기업 재인증",
+     "summary": "KMI한국의학연구소가 직원 복지와 건강 증진 노력을 인정받아 건강친화기업 재인증을 획득했다.",
+     "point": "직장 내 건강친화 제도 운영 우수 사례를 참고하여 사업장 보건관리 계획에 반영합니다.",
+     "tags": [
+      "건강친화기업",
+      "재인증",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "1ba56fd291b63663",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "대경일보",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WY1NXQXQyNDJMVW94NlR5ZWt2WGpXSG9STkhOUzFrVGEwUnVFZlVBc0V2WW9xcHBfMVU5aHJMdkNfb3hOaHVjamFwZWxiRWpBeG1rblJkSjVYeC1kcUFPWE1JdW05QlRJ?oc=5",
+     "title": "대구시, ‘산업안전보건 선도기업’ 5곳 선정…우수 2곳에 표창·현판",
+     "summary": "대구시가 산업안전보건 선도기업 5곳을 선정하여 우수 기업에 표창과 현판을 수여했다.",
+     "point": "지자체 주관 산업안전보건 우수기업 선정 사업 및 지원 혜택을 확인해 벤치마킹합니다.",
+     "tags": [
+      "대구시",
+      "산업안전보건",
+      "우수기업"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "8aff29904dca243a",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "와우테일",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNV0R5dXdaVXRXQkY2SGxXLXh2aktfR2VKeWc3X3gyU3BQdkpMNHY5RlIzQUZJZmRQdnp1d1poVXZHc19MZWVKXzBPRWNXbXc?oc=5",
+     "title": "산업안전 피지컬 AI ‘슈어포인트’, 엑스플로인베스트먼트로부터 시리즈A 투자유치",
+     "summary": "산업안전 피지컬 AI 솔루션을 제공하는 기업이 시리즈A 투자를 유치했다.",
+     "point": "스마트 안전 기술 동향을 파악하고 사업장 내 안전보건 리스크 관리 도입을 검토합니다.",
+     "tags": [
+      "산업안전",
+      "AI",
+      "투자유치"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "ba93de6e74d21e57",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "김포신문",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xVmhhWDRuYkt5dm85bWVzRG5tQl8xVmRKTHJqV2I2dnR1d3piU181SVNzWTFjelNTaklYci1vZUcxaTAxTDkxVXRBZ2hLYnA3bThfaTMwSkxUOUprX3ZNWlJyRXQ5ZmPSAWtBVV95cUxQMjJ1U044QVpYeFRyTmRtcWJJR3NhaFdILTVNcUJtQWRPSzZEUlhsOXdRdnN5b1R2M21iTnRGYWZoTzlCMnVkcmo5MzB0dVZCZi1rU25zZzMxWlcxc2xBR0ZpUFhIeDAwYVBIcw?oc=5",
+     "title": "[탐방]김포근로자건강센터",
+     "summary": "근로자 건강증진을 지원하는 김포근로자건강센터의 운영 현황과 시설이 소개되었다.",
+     "point": "소규모 사업장의 경우 지역 근로자건강센터의 직업병 상담 및 건강진단 연계 프로그램을 활용합니다.",
+     "tags": [
+      "김포",
+      "근로자건강센터",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "24c6fc7263e6bd1c",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54M0J2ZzhUZjI2ZkluYlU3OFM3T2ItSlctdFdlSzVpaDlGM19pbmFHeFdFMkV4WVl6aWI1dDF2amNuakNVVDFuZnNyOWpiMVZ2eU9YYjl3?oc=5",
+     "title": "웰다, 가스기술공사 임직원 혈당관리 지원…완주율 96.8%",
+     "summary": "웰다가 가스기술공사 임직원을 대상으로 혈당관리 지원 프로그램을 운영하여 높은 완주율을 기록했습니다.",
+     "point": "임직원 대상 만성질환 예방 및 건강증진 프로그램 도입 시 참고할 수 있습니다.",
+     "tags": [
+      "건강증진",
+      "혈당관리",
+      "만성질환예방"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "7c35cbd3074e68ad",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zX1djenVHeFNoRm1iRTc1WjN6U3hKeEpnTHdjb2lzNEVkbXJBdHRGVFRueE1fbm5ENFE5WWhfUkNTbmt6ZERwakNYVHpndHFvczFjalJoSXVzVy1ZYVgyLXoyclFWS0dzRENRNERIdVM?oc=5",
+     "title": "삼성전자 화성사업장 노동자 백혈병 산재 인정",
+     "summary": "삼성전자 화성사업장에서 근무하던 노동자의 백혈병 발병이 산재로 인정받았다.",
+     "point": "직업병 발생 요인이 있는지 작업환경과 유해물질 노출 이력을 철저히 점검해야 합니다.",
+     "tags": [
+      "산재",
+      "직업병",
+      "백혈병"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "7d08c03161b2dfa1",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBla3FMWVZlTktTZWxqcVhKbGc0WlJjbERTQVRhbm0wenRIb0QtX056eWRFTEJza2MzWU1tbnZlVUVjVWVwUEQyT1pJbWxyZXAzcVlQNHFCZGlyRi0zbUZOUHpIMXRqdGI4dTdkcHBJRTk?oc=5",
+     "title": "부산항 청원경찰 과로 산재 최초 인정 판결 – 규범적 관점에서의 상당인과관계 판단",
+     "summary": "부산항 청원경찰의 과로에 따른 산재가 최초로 인정되며 상당인과관계 판단 기준이 재조명되었다.",
+     "point": "장시간 노동과 스트레스가 누적되지 않도록 직무스트레스 관리와 근로시간 관리를 철저히 해야 합니다.",
+     "tags": [
+      "과로산재",
+      "상당인과관계",
+      "판결"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "219120706c1b2bc1",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1eDUxMzViY3J3Yjh5VTk1YVdfWjd1UktjUmlwNWkySDBJdWIyU3VoRVFWY3RuWkVWdW5heVBKblVHVTZsQnhTWXVMQmpBT1J0cDRITHdwUEVLT21GY0l5ckVjNWFQei1HUWV4ZGpXSFk?oc=5",
+     "title": "기술사·기능장 응시 경력요건, 내년부터 1년씩 단축",
+     "summary": "내년부터 기술사와 기능장 응시를 위한 경력 요건이 각각 1년씩 단축된다.",
+     "point": "사내 기술 자격 취득을 준비하는 근로자들에게 변경된 응시 자격 요건을 안내합니다.",
+     "tags": [
+      "국가기술자격",
+      "기술사",
+      "기능장"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "3404b824c4f9df43",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-13",
+     "source": "https://www.seoulilbo.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OblRTTEZrSWhfX0lGVzgyMGVaRUctNWN6YVBFRTExWlFPYVBZQ1VBOW5SYTdyWmdLTnVyVmJyNmVGNkZpWDRFbktYVmIzMl84YWVJaGphMnhERWVHOTQ0Z3ZGZDFsOGtNRWpYYXln?oc=5",
+     "title": "잠들지 않는 항만, 지쳐가는 노동자들",
+     "summary": "항만 노동자들이 장시간 노동과 고강도 업무로 인해 신체적 피로와 건강 악화를 겪고 있다.",
+     "point": "야간작업 및 교대근무 사업장에서는 뇌심혈관계 질환 예방을 위한 건강증진 대책을 강화해야 합니다.",
+     "tags": [
+      "항만노동자",
+      "과로사",
+      "야간근무"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "0e4257a3890154d4",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-12",
+     "source": "로톡",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tWGF0Z1ZiVnhhbGl2WUJHVllhQlRfaHNJY2gybmtfVzR2SUZzaFNtcFVkbmNwYUhfQkdKc19Va0NqTXk3eHhqSlRXRm5obGM?oc=5",
+     "title": "택배기사 과로사 유족급여, 근로자가 아니어도 노무제공자로 산재보험 청구할 수 있다",
+     "summary": "근로자가 아니더라도 노무제공자라면 과로사 유족급여 등 산재보험을 청구할 수 있다는 판결 및 해석이 나왔다.",
+     "point": "사내 특수고용직 및 노무제공자 종사자의 건강관리와 재해 예방 체계를 점검해야 합니다.",
+     "tags": [
+      "노무제공자",
+      "산재보험",
+      "유족급여"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "06d44562f44e1067",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-07",
+     "source": "갤러리",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpMUFkNE9RTjZJNUJha19GYU50c3VBb3A0R0JWU3NFcG9vb25keTBjb2ZVS1FjUFl0ZXV5cWVteEE4cnhJOGxCbWdQb0xmemJZQVA4ZmtvY004RGtNSHdReTVkLVctNVNKNmpvS3VhRDJQUUZn?oc=5",
+     "title": "신보·대한산업보건협회, 안전보건 경영 협약…우대보증·컨설팅 지원",
+     "summary": "신용보증기사와 대한산업보건협회가 안전보건 경영 우수 기업을 위한 우대보증 및 컨설팅 지원 협약을 체결했습니다.",
+     "point": "안전보건 경영 도입 사업장의 우대보증 및 컨설팅 지원 혜택을 확인해 보세요.",
+     "tags": [
+      "안전보건경영",
+      "컨설팅",
+      "우대보증"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "f22287e7ebb37ebc",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-16",
+     "source": "파이낸셜포스트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NWRNQmw5eFBPVE9TbkhndE9pd2w1TWZXQ3dzUTlSVjFwT0pzb3ZTUm1VMFFHOGxDRkUycWRTMlU0QXpVYVhJZ2Y0R0toMV9qRFM1U2hrRjdTRFRvYTdiSHVwR2M2MjV3a2Z1aG1PUkRhcVJx?oc=5",
+     "title": "강경윤 의원, 직업계 고등학교 건강진단 공백 방지 주문",
+     "summary": "국회에서 직업계 고등학교 학생들의 건강진단 공백을 방지하기 위한 대책 마련을 주문했다.",
+     "point": "실습생 및 연령별 특성에 맞는 학생 근로자 건강진단 관리 체계를 참고합니다.",
+     "tags": [
+      "건강진단",
+      "특성화고",
+      "학생근로자"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "365db0c47b781bf4",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-16",
+     "source": "경남포스트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GWTU2WXlaU1RUaWFpcDE5S3JlY1JnQXJ3OEhlMW04YlpiSEVaMWdkQkRGMk1aaHE3ZU5teEhHSWswUVUwTllJcXIwWXJSWU1Y?oc=5",
+     "title": "근로복지공단, 일하는 모든 사람을 위한 노동복지 안전망 구축에 속도 낸다",
+     "summary": "근로복지공단이 일하는 모든 사람을 위한 노동복지 안전망 구축에 속도를 내고 있다.",
+     "point": "산재 보상 및 복지 제도 변화 추이를 살펴 사내 노동자 지원에 참고합니다.",
+     "tags": [
+      "근로복지공단",
+      "산재",
+      "노동복지"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "31009bde8b3dabf3",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-15",
+     "source": "미디어생활",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85cGJiQWtKOEZhUUdEYUlCalVITnp2Y3pyMmFQTEFJUHJXTkc5blNFbnhEcTdySVJFUGRLYjl1YXcwSl9fNW5tY3lpSTRRQmxGWml5aExqbGkybk5OeTQtd2NGZl9fbVY5TXc?oc=5",
+     "title": "강화군, 현업근로자 건강상담 실시",
+     "summary": "강화군이 현업근로자를 대상으로 맞춤형 건강상담을 실시했다.",
+     "point": "현업근로자 대상 건강상담 및 사후관리 프로그램을 운영할 때 우수 사례로 참고합니다.",
+     "tags": [
+      "건강상담",
+      "현업근로자",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
+    },
+    {
+     "id": "dc974fc27b79f4f0",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-15",
+     "source": "웹이코노미",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jLWlyN09mZmU5bTBmOEV1b0pwWUUyQWVkZzY2OGFxcmE1VzlkcWJfb1JxZlhKMDhkSjRGOGZOc1pIcmJDUWdITTZ6UVgzSDlxWXBRQWtNUjZhMnN1dEJnaVhWWkdGbXJJRFU1djRGS0VoUQ?oc=5",
+     "title": "강화군, 현업근로자 대상 맞춤 건강상담 진행",
+     "summary": "강화군이 현업근로자를 위한 맞춤형 건강상담 프로그램을 진행했다.",
+     "point": "현업근로자들의 건강 위험요인을 파악하고 맞춤형 상담을 제공하는 건강증진 활동을 참고합니다.",
+     "tags": [
+      "건강상담",
+      "현업근로자",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-16T10:04:48+00:00"
     }
    ],
-   "updatedAt": "2026-12-15T16:24:21+00:00"
+   "updatedAt": "2026-12-16T10:04:48+00:00"
   },
   {
    "date": "2026-12-14",
