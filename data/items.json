@@ -1,6 +1,111 @@
 {
- "updatedAt": "2026-12-16T10:04:48+00:00",
+ "updatedAt": "2026-12-17T03:00:31+00:00",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "74ff34010df2e4f2",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zT296bHdvTjBoUFNTaXNjcnBmYzZpSkR2UURMaExGUGhQN2g0VEt0ZVhWSk5qeWs5Um5WZnZsZEI5YXVlSVVuUi00ZzU4QkJSVkJiM0RfWXFrbHlQU1N5aUlxUlk1c1k?oc=5",
+     "title": "\"산재 처리기간 120로 줄인다\"…근로복지공단 TF 가동",
+     "summary": "근로복지공단이 산재 처리 기간을 단축하기 위해 전담 태스크포스를 구성하고 운영에 들어갔습니다.",
+     "point": "산재 신청 및 처리 절차의 변화 동향을 파악하고 관련 업무 진행 시 참고합니다.",
+     "tags": [
+      "산재",
+      "근로복지공단"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    },
+    {
+     "id": "d266bd2c068094f4",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200769",
+     "title": "[행정] 「고용보험지급사무규정」일부개정안 행정예고",
+     "summary": "고용보험지급사무규정 일부개정안이 행정예고되었다.",
+     "point": "고용보험 관련 행정사무 규정 개정 내용을 확인하고 사업장 실무에 참고합니다.",
+     "tags": [
+      "고용노동부",
+      "법령개정",
+      "고용보험"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    },
+    {
+     "id": "5115072e507ba70b",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "헬스경향",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9famkxSS1kMzFkeW1pbHBDQzV1TU9wQU1WUGFZeXdpS1FEMEFUUWY5b09jSDNwUGRIYUZidGtTNWpfTW9mVjhrZkQ3TDhCaGdCSzBfSjJaR1JGYmQ3bHRNN2JUN3AtUWFrbXo4?oc=5",
+     "title": "국가검진 흉부방사선검사, 내년부턴 50세 이상만…예외대상은?",
+     "summary": "내년부터 국가건강검진 시 시행되는 흉부방사선검사의 대상 연령이 50세 이상으로 변경됩니다.",
+     "point": "근로자 일반건강검진 항목 변경 사항을 숙지하고 향후 검진 안내 시 참고합니다.",
+     "tags": [
+      "건강진단",
+      "일반건강검진"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    },
+    {
+     "id": "69bd15b709d67537",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkaWpJa2JpWHpqNEpPTWJJQk9GN2Q3ZlotZzVyNEI1T0NIb1AydVRzY1gzVE1ZWURDT3FjbnlscE1xbXRsUjY1WTh6NDA4dG94MGNDV2hCWGtnU3pvYUJFLThiRDlNWWJfRXI1ckJ0VXQ?oc=5",
+     "title": "넓어진 재해원인조사 대상, 과로사는 왜 빠졌나",
+     "summary": "재해원인조사 대상이 확대되었으나 과로사가 제외된 것에 대한 노동계의 지적과 논의가 이어지고 있습니다.",
+     "point": "산업재해 조사 관련 제도적 범위와 향후 법령 개정 움직임을 모니터링합니다.",
+     "tags": [
+      "산업안전보건법",
+      "재해조사",
+      "과로사"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    },
+    {
+     "id": "6b38c32fc3b12895",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-13",
+     "source": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nZUdFeHBiOHM2OVg4MTEwS29wekprVDA1OHJ2RGJYWEd6V1BKUFZGSUJxOFFLckpxMzg3NXdjTVBOdXJMODlXQVZhU0FNbnFWdHVTZGJ2Q1djU0hENHJQVGdQSDNhNTlVMGtMYUdn?oc=5",
+     "title": "30년 일한 곳 놔두고 1년 일한 곳 기준?… 법원 \"직업병 장해급여 산정 적법\"",
+     "summary": "직업병 장해급여 산정 시 최근 근무지를 기준으로 한 법원의 판결이 적법하다는 판정이 나왔습니다.",
+     "point": "직업병 관련 산재 보상 및 장해급여 산정 기준에 대한 판례 동향을 파악합니다.",
+     "tags": [
+      "산재",
+      "직업병",
+      "법원판결"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    },
+    {
+     "id": "1e1482cea9f6b019",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-17",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVDFxcG5HMlp4WTdJekVxbzVWMS1HZmdQVDFEaW83Qmlvd1luVzc0dU1YdWdqWEhOZVpoTnJsdVNzU0M4Tmg2VUU4SnYxcy05dDd4WlprMGZrclRZMTNvV254M0hsNWdqc2RDT2xsTkdmbW5XZDY4cDVJU1JIVTNiemN0RVE0WWU5TmhTb1JR?oc=5",
+     "title": "드론으로 사각지대 살피고 안전모 착용 관리… 근로자 안전 최우선",
+     "summary": "드론 기술을 활용하여 사각지대 안전 점검 및 근로자의 안전모 착용을 관리하는 현장 사례가 조명되었습니다.",
+     "point": "스마트 기술을 접목한 현장 안전관리 우수 사례를 참고하여 사업장 모니터링에 적용을 검토합니다.",
+     "tags": [
+      "안전관리",
+      "스마트안전"
+     ],
+     "addedAt": "2026-12-17T03:00:31+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-17T03:00:31+00:00"
+  },
   {
    "date": "2026-12-16",
    "items": [
