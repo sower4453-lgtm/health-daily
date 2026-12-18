@@ -1,6 +1,369 @@
 {
- "updatedAt": "2026-12-17T03:00:31+00:00",
+ "updatedAt": "2026-12-18T01:56:37+00:00",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "id": "6cd025fe64c58415",
+     "cat": "info",
+     "imp": 3,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VWmRHdnY5YzhpRzVPcHh4WHdaZFdWVk9QTXp5ek83dHljNXVvLVJnYVg3Uk5FQ08wUVowcEFuYWxPQ3VMajVRSjVSbF9aNk9PLUtQRzlhN0c0WWQzUUVfd2tfVWJVeTcxb3doS2xpMktyMXJzdmJSQjVudw?oc=5",
+     "title": "클릭 한 번으로 산재예방 서비스를 한곳에서 안전보건공단, '산업안전포털' 오픈",
+     "summary": "안전보건공단이 각종 산재 예방 서비스를 한곳에서 이용할 수 있는 '산업안전포털'을 새롭게 오픈했습니다.",
+     "point": "법정 교육 자료, 안전보건 가이드, 지원사업 신청 등 산업안전보건 업무 시 해당 포털을 적극 활용해야 합니다.",
+     "tags": [
+      "안전보건공단",
+      "산업안전포털",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "2788ca0a1fc482bb",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-18",
+     "source": "누리일보",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PV3ZqZGV4TGoxLUwxUzFTTUtKTjU0SWZwWHpyTS1UenlXenZxekQzcWNlUDBQNVluV0c2MFcwV3RfNWg3M2Nkb2dqaS1LTmFLd2t3MjREcE9yODMx?oc=5",
+     "title": "안호영 의원, '산업안전보건지도사법' 제정안 대표발의... \"산업재해 예방, 전문가가 현장 지킨다\"",
+     "summary": "안호영 의원이 산업재해 예방을 강화하기 위해 산업안전보건지도사법 제정안을 대표발의했습니다.",
+     "point": "향후 법안 제정 시 산업안전보건 전문가의 현장 활동 범위와 사업장 적용 사항을 미리 파악해 두어야 합니다.",
+     "tags": [
+      "산업안전보건",
+      "법령제정",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "f9a63b4c10d6a2b4",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PbjVlSE5vQ3VhVUdZMi1xRlZQWXZuU0RxajdUMk5CRWM3YWJtbE9vbk9VNWJOZE9iUUdwN2gtNm1USWtZSVkwdUROU2lQdm54T3lOVDNmS3RPalhIeE13ZUgxTFk5U3p3MHBRYldwZmUyNXdVUWZyV9IBeEFVX3lxTE1PbjVlSE5vQ3VhVUdZMi1xRlZQWXZuU0RxajdUMk5CRWM3YWJtbE9vbk9VNWJOZE9iUUdwN2gtNm1USWtZSVkwdUROU2lQdm54T3lOVDNmS3RPalhIeE13ZUgxTFk5U3p3MHBRYldwZmUyNXdVUWZyVw?oc=5",
+     "title": "건설현장 전자카드 단말기 미설치 1058곳…내년부터 과태료",
+     "summary": "건설현장 전자카드 단말기 미설치 사업장에 대해 내년부터 과태료가 부과됩니다.",
+     "point": "관련 현장의 출입관리 및 노무 관리를 위한 전자카드 단말기 설치 상태를 확인해야 합니다.",
+     "tags": [
+      "건설안전",
+      "법령시행",
+      "과태료"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "407b02d423080cd0",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55ZnhqZzhjY3ljbWl0VnhLR2EyU2gxSFVKVGxMbGJnMmlzNlF6UGNBUkhlZ3BTV3diN3ZBUmJVV2x3ancxRjZCNlFJZw?oc=5",
+     "title": "새벽배송 기사 연속 야간근무 제한 추진…규제 논의 본격화",
+     "summary": "새벽배송 기사의 연속 야간근무를 제한하는 규제 논의가 본격화되었습니다.",
+     "point": "야간 작업 특수건강진단 및 야간노동자 건강보호 조치를 철저히 이행해야 합니다.",
+     "tags": [
+      "야간근무",
+      "특수건강진단",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "3e4d873994ebaddb",
+     "cat": "chem",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "은평시민신문",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jUkF2aWp1am9sZmZDMUFxWnRmSzhCQ0FRV3hXbTlZYWtoOHgyMUtvTGNEcFg3dEtQVXBtWVJmVkVwTVo0MFpjdlM0VWdwTFhKMWMtQzVMZ1F3STA0OEtjWU5sb1RwUQ?oc=5",
+     "title": "화학물질 취급 사업장 일제 점검",
+     "summary": "화학물질을 취급하는 사업장을 대상으로 일제 점검이 실시됩니다.",
+     "point": "화학물질 취급 공정의 유해인자 관리 상태와 관련 법규 준수 여부를 자체 점검해야 합니다.",
+     "tags": [
+      "화학물질",
+      "안전점검",
+      "유해인자"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "2d37dd81b5010b66",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fdjZQaEU3dzRyWk4zYnExcTNTT3VGR2RZTTJzWDlzelFPTm11VlZOOWZKTW5xdjRRVzcyTGM3NF9CT1VxZWdnWmlyam4yV1RTNmx3WmZlemRYN3lMNVZHZzJFU3ZZWW1BVzIwc01hUjg?oc=5",
+     "title": "류현철 산업안전보건본부장 “비일상적 활동 안전보건 프로토콜 있어야”",
+     "summary": "산업안전보건본부장이 비일상적 작업 활동 시 안전보건 프로토콜의 필요성을 강조했습니다.",
+     "point": "정비, 보수 등 비일상 작업 수행 시 작업 전 안전 점검과 별도의 작업 허가 및 프로토콜을 준수해야 합니다.",
+     "tags": [
+      "비일상작업",
+      "안전프로토콜",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "abb5834ccf08e855",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZUxuTEVlelVIN2FfaUNTUVFkUDBvQmRTaXFnc0l6TnQ4dXVtMUNGZ0dpYjh5SWxfM1hsN2hMNC11SjVMZnZJMEJVUHRURFFJMFZqNkx3WGdRRklkMTZnSzBGaEFDYWN2MVQ1WFdYUkNHQm9WdVZSeUNKSkpINWRtVmxvS0lPWlBtRWdIeHMzQWJqZGRwZ0pVb3BR0gGaAUFVX3lxTE9lTG5MRWV6VUg3YV9pQ1NRUWRQMG9CZFNpcWdzSXpOdDh1dW0xQ0ZnR2liOHlJbF8zWGw3aEw0LXVKNUxmdkkwQlVQdFREUUkwVmo2THdYZ1FGSWQxNmdLMEZoQUNhY3YxVDVYV1hSQ0dCb1Z1VlJ5Q0pKSkg1ZG1WbG9LSU9aUG1FZ0h4czNBYmpkZHBnSlVvcFE?oc=5",
+     "title": "정부, 새벽배송 근로자 야간 연속근무 제한 검토",
+     "summary": "정부가 새벽배송 근로자의 야간 연속 근무를 제한하는 방안을 검토하고 있습니다.",
+     "point": "야간작업 및 교대근무 근로자의 건강장해 예방을 위한 보건관리 지침을 점검해야 합니다.",
+     "tags": [
+      "야간근무",
+      "근로시간",
+      "뇌심혈관질환"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "4b1c6e6d10253d78",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "인벤",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzanU2b041RllDOFJ3Yzkzbk5ZblVVR3VkZUVMYUw3MHM4NEZzUEpNMHQ2eHhQNV9zZHdJNUFBV1VBOGhNbTIyQXE5U0dUQkc4UUo0R2tjWW03aEhtdTdJ?oc=5",
+     "title": "[이슈] 정부, 새벽 배송 본격 규제 나선다",
+     "summary": "정부가 새벽 배송 분야에 대한 본격적인 규제 마련에 나섰습니다.",
+     "point": "야간 물류 및 배송 작업 관련 보건관리 기준 준수 여부를 선제적으로 확인해야 합니다.",
+     "tags": [
+      "새벽배송",
+      "야간노동",
+      "정부규제"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "3679242faa0f050b",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zT296bHdvTjBoUFNTaXNjcnBmYzZpSkR2UURMaExGUGhQN2g0VEt0ZVhWSk5qeWs5Um5WZnZsZEI5YXVlSVVuUi00ZzU4QkJSVkJiM0RfWXFrbHlQU1N5aUlxUlk1c1k?oc=5",
+     "title": "\"산재 처리기간 120일로 줄인다\"…근로복지공단 TF 가동",
+     "summary": "근로복지공단이 산재 처리 기간을 120일로 단축하기 위한 전담 조직(TF)을 가동합니다.",
+     "point": "향후 산재 처리 절차의 신속성이 높아질 것으로 예상되므로 관련 업무 시 참고해야 합니다.",
+     "tags": [
+      "근로복지공단",
+      "산재처리",
+      "산업재해"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "7370f0a6b7efb953",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "CEO저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hX1dPandhMXRpcklxeWdFLV9HVnVCam1YaXhqZ0tVVUNqUElRQmdsTVlpWHVVOUFjSlJBc3ZocVJLcVlLclhvUk9mX2xFNGtBNFBzUDlzT2Z0aHlzWXhOdEd5UE1IUWfSAWtBVV95cUxPX0lPYlV0UlBNZTFIb0lKcHlka0h3S3BWSXdmQTY2UWlLeVVLXzNEQlpZRzM1RXJvNFJkUC0zZGNORlczNmZibWloRV9Sd0Z3Z0daTHZoS1BaZGNUbTBsUFNhZlhGNUdzZGZRYw?oc=5",
+     "title": "청주 오송 의약품공장 폭발…20대 직원 2도 화상",
+     "summary": "청주 오송의 한 의약품 공장에서 폭발 사고가 발생해 작업자가 화상을 입었습니다.",
+     "point": "화학물질을 다루는 제조업 사업장에서는 폭발 및 화재 예방 설비와 안전수칙을 철저히 점검해야 합니다.",
+     "tags": [
+      "화재폭발",
+      "화학물질",
+      "사고"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "b43799f8978b0b93",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "코리아타임뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JVnI2YWYyT3NLVk5KWGs2MFBJcDRqZ1JSNVhQakdoclV0dk15Nl9fdERYNzIzNndGUUhmYzN2RkRYeHEwc3BYNVMzRzMxQ01rcmwwbTVDTC05TUdGZ2hWZEtFNnNHZlJlQVE?oc=5",
+     "title": "서산시시설관리공단, 서산시보건소와 함께『마음봄 캠페인』시행",
+     "summary": "서산시시설관리공단이 서산시보건소와 손잡고 근로자 정신건강 증진을 위한 '마음봄 캠페인'을 시행합니다.",
+     "point": "사내 정신건강 증진 및 직무스트레스 예방 프로그램 운영 시 지자체 보건소와 연계 방안을 검토할 수 있습니다.",
+     "tags": [
+      "서산시",
+      "정신건강",
+      "캠페인"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "d963d95d8a95607c",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "톡톡뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VYjJlOThmTXVTTzA4RVN6aXhaUVhEaDVxaFZacnQ2TUxfY1FZb3d4eTVHRG15RjhyTlJRbFV5aDM0U0ZpRUNaR3hNU0xabzlxT3ByN0NOc3l6ZFZUS1JpS1JDNA?oc=5",
+     "title": "여수소방서, 오천산업단지 방문해 겨울철 화재안전 현장점검 실시",
+     "summary": "여수소방서가 겨울철 화재 예방을 위해 오천산업단지를 방문하여 현장 안전점검을 실시했습니다.",
+     "point": "동절기 화재 위험에 대비해 소방서 등 유관기관과 협력하여 사업장 내 소방 설비 및 피난 경로를 점검해야 합니다.",
+     "tags": [
+      "여수시",
+      "화재안전",
+      "동절기"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "719876baf37c780c",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-15",
+     "source": "사례뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2SURzckc0YldENGoxRTQxRTJ3UlpwTXNPNUpueFRIamhtYlM1b0dOX0RETWtOcjI5MlFzVWVEaDlwdHhOMFNUbzd4NW9kZlNod0VudFBCNFp1SDV0X2l3bXhmQW40SFlxREN2TdIBb0FVX3lxTFB2empIbk8wWU1id2dGeU5ZWVpUY3N6ckNZUXc2RmJUbDE4dG93R1IyamZLcXFKUDlfQzh4VFFTbkk4MGRJY3pSaEVSN2NTUXJHdXFfT05lLXZXTndCaTNNaDEwZmpubEdyd19JU2ViZw?oc=5",
+     "title": "노동자 5명 숨진 HD현대중공업, 위반 798건 뒤 안전은 누가 바꾸나",
+     "summary": "다수의 사망 사고가 발생한 HD현대중공업에서 대규모 안전보건 위반 사항이 적발되어 현장 안전 관리의 실효성에 대한 지적이 제기되었습니다.",
+     "point": "중대재해 예방을 위해 현장의 위험 요인을 재점검하고 실효성 있는 안전 관리 대책을 마련해야 합니다.",
+     "tags": [
+      "중대재해",
+      "안전관리",
+      "산업재해"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "ec068ee474ec5cec",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-14",
+     "source": "울산저널i",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MRHdlVDNaQk9mSnRESjU1TEVWM0xqR3BOZHhsZTVQY2NBWllhcmN5ZWlPTXI1UW9xT1EwWW9mR1lBc25ab3RBT0xPRmFJb2p3dUdHRzJjN1g0QkVLM3BsVm1LbktJRm1oRkpyOTVXYmc2TTQ?oc=5",
+     "title": "HD현대중공업 울산·군산조선소서 안전보건 위반 798건 적발",
+     "summary": "HD현대중공업 울산과 군산 조선소에서 다수의 안전보건 위반 사항이 적발되었습니다.",
+     "point": "사내 안전보건 규정 준수 여부를 철저히 점검하고 유사 위반 사례가 발생하지 않도록 관리해야 합니다.",
+     "tags": [
+      "안전보건점검",
+      "조선업",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "b6d18cee09104231",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-18",
+     "source": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91WWoxdEtLVUs2MkNLakZ0STNLWnVwUFVlcmhFMnBkanpMRHR1dUY2eHZneVhvX0ZYYzJLczhYU25tM0xwd1c5SFVJc1BoSGNjeUk5ZXRjZjFXSFdzNzJJa3RKeXRNa1BfUmhFNUQyTDM?oc=5",
+     "title": "미래에셋생명, 소비자 응대 직원 마음부터 챙긴다…'마음토크쇼' 개최",
+     "summary": "고객 응대 근로자들의 심리적 안정을 돕기 위한 마음 챙김 토크쇼가 개최되었습니다.",
+     "point": "감정노동 근로자의 직무 스트레스 완화를 위한 심리상담 및 감정케어 프로그램을 운영해야 합니다.",
+     "tags": [
+      "감정노동",
+      "직무스트레스",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "bc254152e16c4ab7",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-18",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1c0UXhzLUdnc0NhZjBvOUoyYnZvOU1IUlRxdU5WcGhiUkh5T1JieXBWdkt1YjljeWljOHN6Q2xYOGNRdnFXQzQxd3BPRDNNMElud0M3STBGTktDckttZnIxR1JIZEFtd2NUYnYzNlZxTVNRMy1CSEFKV25YSXhjVA?oc=5",
+     "title": "[사설] 선의만 앞세운 심야배송 규제, 피해는 누구 몫인가",
+     "summary": "심야배송 규제 추진에 대해 부작용과 실효성에 대한 우려의 목소리가 제기되었습니다.",
+     "point": "야간 작업 제한 정책 변화가 교대제 및 건강관리 업무에 미치는 영향을 모니터링해야 합니다.",
+     "tags": [
+      "야간작업",
+      "규제",
+      "근로조건"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "3ace23f8170da1d6",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-18",
+     "source": "프라임경제",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HTU83UkdPcDhrU19NMHhJU2NncURESVFzd3hiRGc3VjU4WHluUXZneUowbWpDUWxKUE9kVDBNV05WNVVSbWVzcDYwUXBWUjNramV0OVBiN3lNRFlxV3JsakZsVFdodw?oc=5",
+     "title": "[산재 청구서①] 사망사고는 줄었는데, 더 커진 현장의 아픔",
+     "summary": "산재 사망사고 감소 추세 속에서도 산업 현장이 겪는 아픔과 과제를 다룬 기사입니다.",
+     "point": "현장 근로자의 안전과 건강을 확보하기 위한 실효성 있는 예방 대책을 점검해야 합니다.",
+     "tags": [
+      "산재",
+      "사망사고",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "9c001b82108f1bc2",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-17",
+     "source": "서울신문",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93UHZyWHdSRlo4N3RsZ2lpN0t6Yl84OHdxTkI4aGlTRU1kWEpBTlJJbWRIZEFjOWZNS25pMVRRQXhvekxGQjRzaHYzM1VCT1ZidTBUXzNDOA?oc=5",
+     "title": "같은 폭염에도 양극화된 월급…일용직만 연소득 60만원 감소",
+     "summary": "폭염 등 기후변화에 따라 야외 일용직 노동자의 소득이 크게 감소하는 격차 문제가 대두되었습니다.",
+     "point": "기후변화에 따른 옥외 작업자 온열질환 예방 및 임금 보전 대책에 관심을 기울여야 합니다.",
+     "tags": [
+      "온열질환",
+      "기후변화",
+      "취약노동자"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "b131d11a433b039f",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-17",
+     "source": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjlBeUNmTkhqRzJuSnVRdkYxLWFlcDdkYzNwOTNWLUhoN2Q5UTVoNWNHYjZCaFBuNkhJbTZiY3A4OWd3TERIN1g0b2hGX0pBUGFCSTlDQkg5ZnQ0SGF2SFFCODFkajNWQ1EySmlJNGllSUxIMjdFQUdEc05QRzBudA?oc=5",
+     "title": "폭염 청구서도 양극화…\"지난해만큼 더우면 일용직 임금 연 60만원↓\"",
+     "summary": "폭염으로 인한 작업 중단 등으로 일용직 근로자의 연간 소득 타격이 큰 것으로 나타났습니다.",
+     "point": "하절기 폭염 시기 옥외 작업자의 건강 보호 및 작업 중지 기준을 철저히 적용해야 합니다.",
+     "tags": [
+      "온열질환",
+      "작업중지권",
+      "폭염대응"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "9885ade7681a1ebe",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-17",
+     "source": "프라임경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RZ3RpRm9DMDduY3NyNHRRT2JDMlM2TGpvNzhLUmdtQWduOTVKa2lmaXZyV1BsSWtlVE05RDdjSFVJN2c3YmFaWUZGbTY1RFJrVlhhZEJEU0lWVU9qZE51cjZlREdDU2tDVTE0em1oaWdmZw?oc=5",
+     "title": "더울수록 일용직 소득 낮아진다…지난해 폭염 땐 60만원↓",
+     "summary": "여름철 폭염이 일용직 근로자의 소득 감소로 이어지는 기후 불평등 현상이 확인되었습니다.",
+     "point": "폭염 대비 근로자 건강 보호 대책과 유연한 작업 시간 조정 방안을 검토해야 합니다.",
+     "tags": [
+      "폭염",
+      "근로환경",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    },
+    {
+     "id": "74a6e8a4200085c8",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-17",
+     "source": "인천뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43aGtpOEY0NnQ0UXRRYkVJRjB1NWEtM0tiY0JZaURaTnRadE8wb2lkQWNrVElrWDA5Z0E5Tm9YMjJZajVzM0dNckJVaG5WNG41Zk41OUxldTZ1QnNaVmUxaFl3cGJCMFZkN2s5bHE0Zw?oc=5",
+     "title": "[강화는 지금] 강화섬쌀 연 50톤 공공급식 공급 추진…전입주민 정착 지원·산업안전 관리체계 정비",
+     "summary": "지역 내 공공급식 공급 추진과 함께 전입주민 정착 지원 및 산업안전 관리체계가 정비됩니다.",
+     "point": "사업장 내외의 산업안전 관리체계 구축 현황을 점검하고 보완해야 합니다.",
+     "tags": [
+      "산업안전",
+      "안전관리체계",
+      "지역사회"
+     ],
+     "addedAt": "2026-12-18T01:56:37+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-18T01:56:37+00:00"
+  },
   {
    "date": "2026-12-17",
    "items": [
