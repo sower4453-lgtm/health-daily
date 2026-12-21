@@ -109,6 +109,13 @@
 
   .catlinks{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:baseline;margin-top:14px;padding:11px 14px;background:var(--mist);border-radius:10px;font-size:14.5px;letter-spacing:-.02em}
   .catlinks[hidden]{display:none}
+  .jobbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;padding:10px 14px;background:var(--wash);border:1px solid var(--line);border-radius:10px;font-size:14px}
+  .jobbar[hidden]{display:none}
+  .jobbar>label[for]{font-size:13px;font-weight:700;color:var(--navy);white-space:nowrap}
+  .jobbar select{border:1.5px solid var(--line);border-radius:8px;padding:5px 8px;font:inherit;font-size:14px;background:var(--bg);color:var(--ink);min-width:150px}
+  .jobbar select:focus{outline:none;border-color:var(--navy)}
+  .jobbar .chk{font-size:13.5px;color:var(--sub);white-space:nowrap}
+  .jobbar .jh{font-size:12px;color:var(--steel);margin-left:auto;white-space:nowrap}
   .catlinks .h{font-size:12.5px;font-weight:700;color:var(--sub)}
   .catlinks a{font-weight:700;color:var(--navy);text-underline-offset:3px}
   .catlinks small{font-size:12.5px;color:var(--sub);margin-left:5px;font-weight:400}
@@ -243,6 +250,7 @@
         <label class="chk"><input type="checkbox" id="onlyUnread">안 읽은 것만</label>
       </div>
       <div class="catlinks" id="catlinks" hidden></div>
+      <div class="jobbar" id="jobbar" hidden></div>
       <div id="list">
         <div class="skel" style="margin-top:30px;border-top:2px solid var(--ink)"></div><div class="skel"></div><div class="skel"></div>
       </div>
@@ -441,6 +449,7 @@
       list=list.filter(function(i){ var end=i.eventEnd||i.eventDate||i.deadline; return !end || end>=t; });
       list.sort(function(a,b){ return String(a.eventDate||a.deadline||"9999").localeCompare(String(b.eventDate||b.deadline||"9999")); });
     } else if(state.cat!=="star" && state.period>0){ list=list.filter(function(i){ return dayDiff(t,i.day) < state.period; }); }
+    if(state.cat==="job") list=list.filter(jobMatch);
     if(state.onlyImp) list=list.filter(function(i){ return (i.imp||0)>=3; });
     if(state.onlyUnread) list=list.filter(function(i){ return !readSet[i.id]; });
     if(q){ list=list.filter(function(i){ return [i.title,i.summary,i.point,i.source,(i.tags||[]).join(" ")].join(" ").toLowerCase().indexOf(q)>=0; }); }
@@ -470,7 +479,7 @@
     var list=filtered(items);
     if(!list.length){
       var msg = !state.days.length ? "첫 수집이 끝나면 이곳에 소식이 표시됩니다." :
-                state.cat==="star" ? "☆ 버튼으로 저장한 소식이 여기에 모입니다." : "조건에 맞는 소식이 없습니다. 기간을 넓히거나 검색어를 바꿔 보세요.";
+                state.cat==="star" ? "☆ 버튼으로 저장한 소식이 여기에 모입니다." : (state.cat==="job"&&state.jobRegion) ? state.jobRegion+" 지역 채용 공고가 없습니다. 근무지를 '전체 지역'으로 바꾸거나 기간을 넓혀 보세요." : "조건에 맞는 소식이 없습니다. 기간을 넓히거나 검색어를 바꿔 보세요.";
       el.innerHTML='<div class="empty">'+msg+'</div>'; return;
     }
     var html="", last=null, shown=list.slice(0,state.shown);
@@ -573,6 +582,64 @@
       {l:"재해조사보고서 공개", d:"고용노동부", u:"https://www.moel.go.kr/info/dsstExaminRpt/list.do"}
     ]
   };
+  // ---------- 채용 지역 선택 ----------
+  var SIDO=["서울","부산","대구","인천","광주","대전","울산","세종","경기","강원","충북","충남","전북","전남","경북","경남","제주"];
+  var SIDO_LONG={"서울특별시":"서울","부산광역시":"부산","대구광역시":"대구","인천광역시":"인천","광주광역시":"광주","대전광역시":"대전","울산광역시":"울산","세종특별자치시":"세종","경기도":"경기","강원도":"강원","강원특별자치도":"강원","충청북도":"충북","충청남도":"충남","전라북도":"전북","전북특별자치도":"전북","전라남도":"전남","경상북도":"경북","경상남도":"경남","제주도":"제주","제주특별자치도":"제주"};
+  var CITY_SIDO={"수원":"경기","성남":"경기","용인":"경기","화성":"경기","평택":"경기","안산":"경기","안양":"경기","이천":"경기","시흥":"경기","김포":"경기","파주":"경기","고양":"경기","부천":"경기","광명":"경기","오산":"경기","의정부":"경기","남양주":"경기","판교":"경기","창원":"경남","김해":"경남","거제":"경남","양산":"경남","진주":"경남","통영":"경남","사천":"경남","구미":"경북","포항":"경북","경산":"경북","경주":"경북","김천":"경북","안동":"경북","칠곡":"경북","영천":"경북","달성":"대구","천안":"충남","아산":"충남","당진":"충남","서산":"충남","태안":"충남","청주":"충북","충주":"충북","음성":"충북","진천":"충북","여수":"전남","광양":"전남","순천":"전남","목포":"전남","전주":"전북","군산":"전북","익산":"전북","원주":"강원","춘천":"강원","강릉":"강원","송도":"인천","서귀포":"제주"};
+  function sidoOf(s){
+    s=String(s||"").trim(); if(!s) return "";
+    if(/^(전국|온라인|재택)/.test(s)) return "전국";
+    for(var L in SIDO_LONG){ if(s.indexOf(L)===0) return SIDO_LONG[L]; }
+    for(var k=0;k<SIDO.length;k++){ if(s.indexOf(SIDO[k])===0) return SIDO[k]; }
+    for(var c in CITY_SIDO){ if(s.indexOf(c)===0) return CITY_SIDO[c]; }
+    return "";
+  }
+  function jobRegions(i){
+    if(i._jr) return i._jr;
+    var out={};
+    (i.tags||[]).forEach(function(g){ var r=sidoOf(g); if(r) out[r]=1; });
+    if(!Object.keys(out).length){
+      var txt=[i.title,i.summary].join(" "), L, c, k;
+      for(L in SIDO_LONG){ if(txt.indexOf(L)>=0) out[SIDO_LONG[L]]=1; }
+      for(k=0;k<SIDO.length;k++){ if(txt.indexOf(SIDO[k])>=0) out[SIDO[k]]=1; }
+      for(c in CITY_SIDO){ if(txt.indexOf(c)>=0) out[CITY_SIDO[c]]=1; }
+      if(/전국|온라인|재택/.test(txt) && !Object.keys(out).length) out["전국"]=1;
+    }
+    try{ Object.defineProperty(i,"_jr",{value:Object.keys(out),enumerable:false}); }catch(e){ return Object.keys(out); }
+    return i._jr;
+  }
+  state.jobRegion = lsGet("hd-jobregion","");
+  state.jobWide = lsGet("hd-jobwide", true);
+  function jobMatch(i){
+    if(!state.jobRegion) return true;
+    var rs=jobRegions(i);
+    if(rs.indexOf(state.jobRegion)>=0) return true;
+    return state.jobWide && (!rs.length || rs.indexOf("전국")>=0);
+  }
+  function renderJobBar(items){
+    var el=$("jobbar");
+    if(state.cat!=="job"){ el.hidden=true; return; }
+    el.hidden=false;
+    var t=kstToday(), cnt={}, all=0;
+    items.forEach(function(i){
+      if(i.cat!=="job") return;
+      if(state.period>0 && dayDiff(t,i.day)>=state.period) return;
+      all++; var rs=jobRegions(i);
+      if(!rs.length) rs=["기타"];
+      rs.forEach(function(r){ cnt[r]=(cnt[r]||0)+1; });
+    });
+    var opts='<option value="">전체 지역 ('+all+')</option>'+SIDO.map(function(r){
+      return '<option value="'+r+'"'+(state.jobRegion===r?" selected":"")+'>'+r+' ('+(cnt[r]||0)+')</option>';
+    }).join("");
+    el.innerHTML='<label for="jobRegionSel">근무지</label><select id="jobRegionSel">'+opts+'</select>'+
+      '<label class="chk"><input type="checkbox" id="jobWide"'+(state.jobWide?" checked":"")+(state.jobRegion?"":" disabled")+'>전국·지역 미표기 공고 함께 보기'+((cnt["전국"]||0)+(cnt["기타"]||0)?' ('+((cnt["전국"]||0)+(cnt["기타"]||0))+')':"")+'</label>'+
+      '<span class="jh">선택은 이 브라우저에 기억됩니다</span>';
+  }
+  document.addEventListener("change", function(e){
+    if(e.target.id==="jobRegionSel"){ state.jobRegion=e.target.value; lsSet("hd-jobregion",state.jobRegion); state.shown=60; render(); }
+    else if(e.target.id==="jobWide"){ state.jobWide=e.target.checked; lsSet("hd-jobwide",state.jobWide); state.shown=60; render(); }
+  });
+
   function renderCatLinks(){
     var el=$("catlinks"), ls=CATLINKS[state.cat];
     if(!ls){ el.hidden=true; return; }
@@ -584,7 +651,7 @@
 
   function render(){
     var items=allItems();
-    renderStatus(); renderBrief(items); renderTabs(items); renderCatLinks(); renderList(items);
+    renderStatus(); renderBrief(items); renderTabs(items); renderCatLinks(); renderJobBar(items); renderList(items);
     lsSet("hd-ui",{cat:state.cat,period:state.period});
   }
 
