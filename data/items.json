@@ -1,6 +1,522 @@
 {
- "updatedAt": "2026-12-18T01:56:37+00:00",
+ "updatedAt": "2026-12-21T01:49:17+00:00",
  "days": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "e85422b5b4ff2b76",
+     "cat": "news",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlZUS21wdWhsSGdKcElPTEs4aVZ1aXdnOVV2THk1cEYyV3FaZjgtM0Rra0d4Zm43bWR6ckFUSGM5Y3MyOTN2Zko2QjNOaktfckg4QkVpbTVYQmtvVE9xNjZIYzhRR25qbmNWdmVQSTVDdDZnLXBNV2xzOUhYZHZJN3pn?oc=5",
+     "title": "팔꿈치 관절염, 어깨 힘줄 염증까지…산재 추정 질환 확대",
+     "summary": "팔꿈치 관절염과 어깨 힘줄 염증 등 근골격계 질환이 산재 추정 질환 범위로 확대되었습니다.",
+     "point": "업무상 질병 인정 기준 변경에 따른 사내 유해요인 조사 및 근골격계 질환 유소견자 관리 체계를 재점검하세요.",
+     "tags": [
+      "산재추정",
+      "근골격계질환",
+      "업무상질병"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "fc248e5b00405d6d",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDTVRYX0Fya1FQVG01b3ZsS3FiQXBrSnVWaXdpVXd3OXRRX0RTcnBUTlFTOS04eWpSWTAwOVU5eTVkUDBaNkxrdGdneVhacVl1dklzSkxKT0RqVHUwcW9nT295d0psU2VVWHFfc1QzQjIyRl9OdXAxWXJHSQ?oc=5",
+     "title": "산업재해 보호 대상 노무제공자 현재 80만 명에서 173만 명으로 늘어난다",
+     "summary": "산업재해 보호를 받는 노무제공자의 범위가 대폭 확대됩니다.",
+     "point": "특수형태근로종사자 및 노무제공자의 산재보험 적용 확대에 따른 사업장 대상자를 확인하세요.",
+     "tags": [
+      "산재보험",
+      "노무제공자",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "0dc974f6715fb6b8",
+     "cat": "chem",
+     "imp": 3,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5idUFDcmh4Ym9Fdi1USzlUTVZtYVBPSXlCd2oxYkx6cHBwc1NHUWdsUFh1ZExjczFYZEJ3Y0pHZXNjeVJIajVzS0JyRHhjN2NhdUYtUGF6QkNxZEp6TmZDZS1WdGFVY19nbmk5aGRzUWdtSjJtZEtDSFprYw?oc=5",
+     "title": "2025년 3분기 신규화학물질 60종 유해성·위험성 공표",
+     "summary": "정부가 신규화학물질 60종에 대한 유해성과 위험성 정보를 공식 공표했습니다.",
+     "point": "사업장에서 취급하는 화학물질 목록과 비교하여 신규 공표된 물질이 포함되어 있는지 확인하고 MSDS 및 노출기준을 점검하세요.",
+     "tags": [
+      "화학물질",
+      "유해성",
+      "MSDS"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "03e16f772c0481aa",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rZzBtbVgwMElweHc4dl84VHpnYlZYVWtEUS1INjVpSWpxZVVmSTFIYU1xS01KWlM2NjdpSVZuY2JQRkQ0eEd0Tzl1ZDhnQjdOTjMtVUZoZ19udGM5alBzSXNoaldlRDZhMG52VjNmQXh6R053ekJCVzA0aw?oc=5",
+     "title": "[보도자료] 상시근로자수 기준 규제의 고용친화적 개선방안(규제혁신추진단)",
+     "summary": "상시 근로자 수 기준에 따른 규제를 고용 친화적으로 개선하기 위한 방안이 발표되었습니다.",
+     "point": "근로자 수 변동에 따른 보건관리자 선임 등 법적 의무 사항에 미치는 영향을 미리 검토하세요.",
+     "tags": [
+      "상시근로자",
+      "규제혁신",
+      "노동법"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "6ee5f5bbb0525096",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-11-26",
+     "source": "법률신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CSXdDdDhDN2FVSnBTTlhXTXdRXzBVVWpldGlHYkxFWHFyX1BrdjRGcXk5TDVjSW5iWVhraDgyUUxZUHkxNHc1dXlkLURSNUV2N2dVRWtYenFadW9nNzZON0FXUC02cDdCRDY2eXBn0gFyQVVfeXFMUHVKZ2xBb3dyOEtNRmVMSG5tYUhELWRJbEx2b1c3WWVidWdoSk5JSVpLWEpkQ2xCZ2tDaDNLRmhKVjVDN0FQQW9LMmkzeVdRNHI1Y2QtNW03UDBJTzlNMWw1U185NEt1UTR2M0x6azNLSTBn?oc=5",
+     "title": "‘안전보건 현황 공시 가이드(안)’ 행정예고",
+     "summary": "기업의 안전보건 현황 공시를 위한 가이드라인 제정안이 행정예고되었습니다.",
+     "point": "향후 의무화될 수 있는 안전보건 공시 항목과 작성 기준을 미리 확인하고 준비하세요.",
+     "tags": [
+      "안전보건공시",
+      "행정예고",
+      "ESG경영"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "817e34c3b491c09b",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "병원신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BWWxSeUxmNk5HSGg2UkhWMHhDVUpuVDJYbGgwcngxMFpRR3I5YlE5STdsYXluRDZmR2NPMVNTQ1JPb29wY1JhY0xNY2JUUmZOaUVTN0V5X1ZmQ1hFOGZMQWJmZ3lWY1FvOUE?oc=5",
+     "title": "[노무칼럼] 야간 근무표에도 관리체계가 필요",
+     "summary": "야간 근무표 작성 및 운영 시 체계적인 관리가 필요하다는 노무 칼럼이 제기되었습니다.",
+     "point": "교대근무 및 야간작업 근로자의 생체 리듬과 건강 장해 예방을 위한 근무표 관리 체계를 점검하세요.",
+     "tags": [
+      "야간근무",
+      "교대근무",
+      "근로자건강"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "4324a2b05062fd2b",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-20",
+     "source": "한국사회복지저널",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mVnAzdV9jN1pjMkVUNXF0WWUtWDI4aWRuZmlGZzZ3RmNQZHM5Szh5b2NsTTBleklVSmhEd1VrUWN5YURHYzB6bXpZTktYWDA1dXRvQ3JLSmRkMjlTVDR3X2ZCaUtMams2YlZYVw?oc=5",
+     "title": "구미시·구미보건소, 2026년 5개 기업 건강한 일터 인증서 3년 유효·인증사업장 확대·산업보건관리자 역량 강화",
+     "summary": "구미시와 보건소가 건강한 일터 인증 사업장을 확대하고 산업보건관리자의 역량을 강화하는 활동을 추진합니다.",
+     "point": "지역 내 지자체 및 보건소의 일터 건강증진 인증 사업 및 지원 프로그램을 확인하고 참여를 검토하세요.",
+     "tags": [
+      "경북",
+      "산업보건",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "5262948263ff14b5",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-20",
+     "source": "동아경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWRHByMV84ZllZSlg5NE5mMEFRYXhpMWNDdHN4RklTTE9uTkg5aHJKU3hqMWdWejNzYmkxbjIyTFdCaVViRHfSAWJBVV95cUxONHk4ZlktbTBydERqZG5rZnVFb2JmUjh5QUVHWnRmaDVRV3ZCMlp4SWVqTG5lOWZQZlJXeWJVc3pvVVR0dk5tSW5Jd05PRmV3YWJlTXo2M2hPMlRicUowLVd1QQ?oc=5",
+     "title": "체계 미비한 ‘산업안전·보건지도사’…독립 법률 제정 추진:동아경제신문 & daenews.co.kr",
+     "summary": "체계가 미비한 산업안전·보건지도사의 지위 향상을 위한 독립 법률 제정이 추진되고 있습니다.",
+     "point": "산업안전보건 전문가 활용 및 외부 위탁 관리 제도 변화 추이를 주시하세요.",
+     "tags": [
+      "산업안전보건지도사",
+      "법률제정",
+      "전문가"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "f266b18c48826682",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-19",
+     "source": "OhmyNews",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSkN5cktoVGpDZlFRZXktTVhKTHBKRlkyLUJZbDJvZ3hlekl6UHVtODA1eEtQRW0wTXc4RDNoal9iQnA5NHlheXBFU0hUbTZkY25fUmYteTA3TmtVcnAxbzVUTk5jQUt1T0U1YjRZR1VaVVhXX1c4?oc=5",
+     "title": "납 수치 낮추는 주사, 지키지 못한 건강... 한국산업보건의 민낯",
+     "summary": "산업보건 현장에서 발생한 납 중독 관리의 문제점과 보건 관리의 실태를 다룬 보도가 나왔습니다.",
+     "point": "사내 유해인자(납 등) 취급 공정의 노출 기준 준수 여부와 근로자 건강보호 조치를 재확인하세요.",
+     "tags": [
+      "직업병",
+      "유해물질",
+      "납중독"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "0af1d71fe3d562b4",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-19",
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0tfS3FRNlBST2ctNjJNMWtrTFFGYnk0bmpNdXRuaFRjTzdMRWh5OWZsVDR0MjRpRkJBMURUN0h5anFWYm9ZSkpvMHVLaHpkQVk0QldDLURhNHRyb0lCc0dVNjYyRnV2TmdRakN6MmVpLWlDRGdDWFhGQ3JoSGhOdTdJWk1JQlVsZERCdjN2Y0Z0N2lpRWpwN3Noal9mYVU0VU1leG05VQ?oc=5",
+     "title": "방사선 환경에서의 작업: 시간 제한, 강화된 건강 보호.",
+     "summary": "방사선 노출 위험이 있는 작업 환경에서 작업 시간 제한과 건강 보호 조치를 강화하는 내용입니다.",
+     "point": "방사선 취급 공정 작업자의 피폭 선량을 관리하고 건강진단 및 작업 시간을 철저히 관리하세요.",
+     "tags": [
+      "방사선",
+      "작업환경",
+      "건강보호"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "43069bf8dbbfcb6b",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-19",
+     "source": "뉴스스페이스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtenpHN0VwNFN2eVUySmc2Rklad3VOWXRYcTVOdUk3YkRQbmlIZ0djdzRZb0tQbDJoTFlrQnBVMk9ZNGp4RkpuRjU0TU9JWm9TY1hMUzRTSnQxMG9HRHZTRw?oc=5",
+     "title": "[이슈&논란] 작업은 끝났지만 위험은 남았다…SK시그넷 영광공장 주차구역서 퇴근하던 직원 숨져",
+     "summary": "공장 주차구역에서 퇴근하던 직원이 사망하는 안전사고가 발생했습니다.",
+     "point": "사업장 내 차량 통행 구역과 보행자 통행로를 분리하고 구내 안전 수칙을 점검하세요.",
+     "tags": [
+      "사내사고",
+      "교통안전",
+      "중대재해"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "ecf867fa6a539cc7",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdjRDalJBZEs3X2F4bDkycFpTWjJPV3VEV0pyUzN1NFRqQWl5Tzd2TV9mZjkwNXE5NzFaNmZoalJBQUpvNVo2bzNkRjR0ZFNSVm5XUi1wV1pZN0RiLWx2YUtvaG1JZDh4YndfVnlfRDYxaDViX3ZmX3c3UTdaX2l3YzJncw?oc=5",
+     "title": "일터의 과제, 노사·원하청·지역이 함께 해법 찾는다",
+     "summary": "일터의 과제를 해결하기 위해 노사, 원하청, 지역 사회가 함께 협력 방안을 모색하고 있습니다.",
+     "point": "사내 협력업체 및 원·하청 상생 안전보건 활동 시 보건관리 협력 체계를 강화하세요.",
+     "tags": [
+      "원하청상생",
+      "노사협력",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "1271f36e3a94ee4f",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNak5SdVhEbDByY2tDSFhDaU9Gck9LYWxlUjBwMEhjbWpNR2RpOTlxYWpPMVhMYktyWXBzaGlrV3VpU1lHOEhaZ2JBMWRXNWhBVFNsMkMzVjhGZE5ZdVdLbDdISnFza3U4Z1JNMjVsQVhKdFNZLTVZMkdjeUQ3TDVyS1VFNG5uVXlmYUV2Nw?oc=5",
+     "title": "직업병 안심센터 1호 개소식",
+     "summary": "직업병 안심센터 1호가 개소하여 직업성 질병 조기 발견 및 지원에 나섭니다.",
+     "point": "직업성 질병 의심 환자 발견 시 지역 직업병 안심센터와 연계하여 진료 및 조사를 지원받으세요.",
+     "tags": [
+      "직업병",
+      "직업병안심센터",
+      "산업보건"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "72e38026ede02f24",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmxfU3k1cm1TVW1OQ0ZRZFdlMDVYSl94amRyV1o2dmlZdlhhRDNCa3lURG8wenZSLXpoX3VSMVU3MExZWjZ0X3M5TzZ5bTVoWkFsMmNZTHhKSFIyMnFvZUhBSmV5blV5ckN2TExiVzQ0d1I4ZnA4bHlDVWtRQjlIRzJ0V20?oc=5",
+     "title": "2022년 제3회 태안군 임기제공무원 경력경쟁 임용시험 시행계획 공고(안전관리자, 보건관리자)",
+     "summary": "태안군에서 임기제 공무원 안전 및 보건관리자 경력경쟁 임용시험 시행계획을 공고했습니다.",
+     "point": "",
+     "tags": [
+      "충남",
+      "채용",
+      "보건관리자"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "c7439b5a4abfe4b2",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45bnF1bGNEWlJHendYT3hEVnJYZHg2d1lmY0UyZU5fbmtJQlAxQTJDUFQxZmVDemM1bDgwbFc2MUxIdjRYcDZLaGZMS014cmR2R0dMaDRCd1hibEdTWmZHVTZvMzNNWGctemNZbTZJODR4MVRoZTlENXBYUQ?oc=5",
+     "title": "건설근로자 '온열질환 예방 및 상해보험 무료 가입 지원' 캠페인 전개",
+     "summary": "건설근로자를 대상으로 온열질환 예방 및 상해보험 무료 가입을 지원하는 캠페인이 전개됩니다.",
+     "point": "옥외 작업 근로자 대상 온열질환 예방 대책 수립 및 관련 복지 지원 혜택을 확인하세요.",
+     "tags": [
+      "온열질환",
+      "건설안전",
+      "근로자복지"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "148041cb184ddcab",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03N1hfVW9IdHZuYWtIenVPZWs3T0hTdFRfckZKbkhiLXMwR0pQMGRqY0ZjR0x2NEl6Yk0yejQ3YUV4MlFnMkEwLVo3MjNMcnRNeVNYd01YcXVEY2htRGo1MFJxd3BDNlBNQXVHVTFFODgxQ1VJb2Z0dmZHRQ?oc=5",
+     "title": "2.1.부터 휴게시설 설치비용 지원사업 시행 안내",
+     "summary": "근로자 휴게시설 설치 비용을 지원하는 사업이 시행됩니다.",
+     "point": "기준에 맞는 휴게시설 설치를 계획 중인 사업장은 지원사업 공고를 확인하고 신청하세요.",
+     "tags": [
+      "휴게시설",
+      "지원사업",
+      "설치비용"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "f32a22ce8931933a",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rQ0p2OUVxeVlqRFhiWWtVSnlkWWZoQjYyQ0FjVG1ELTAzZHZnNVBNVkR4WlJlMEdaSW9VZ2hkSVI3MWhFNHFGS1pxWTM2UFBZS1hubXRzb3BkZzUxX0VSYWhUSS1DWm9nRnYxcXBhaV9Cd2VWeTREVVJXcw?oc=5",
+     "title": "산재예방투자, 더 이상 고민하지 마세요!",
+     "summary": "산업재해 예방을 위한 투자 및 지원 사업 관련 정보가 안내되었습니다.",
+     "point": "사업장 내 노후화된 안전보건 시설 개선을 위한 정부 지원사업 참여를 검토해보세요.",
+     "tags": [
+      "산재예방",
+      "지원사업",
+      "시설개선"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "e85805dca52b3449",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFZYQjdHZVVhaXdmN3F4TlJYVDJPb2hUQmhwa0d4R2ZFOWltZ1QwNnMxNVMzODkyVGg3Mmgtd0VVOExKWUdqZXJNdVdLSUtXRDdiNG1Pb0NRdHFkRURST2dFdGxUOXZ5UWNQUnZESUtxMVNReUJianJnNm52eHlDRnJYaWtNVGdkMWx2MA?oc=5",
+     "title": "안전보건활동 우수 기업을 찾습니다",
+     "summary": "안전보건 활동이 우수한 기업을 발굴하고 지원하기 위한 공모가 진행됩니다.",
+     "point": "사내 안전보건 활동 실적을 정리하여 우수 기업 포상 및 지원사업에 응모를 준비하세요.",
+     "tags": [
+      "안전보건",
+      "우수기업",
+      "포상"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "c6c441d10867da9e",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XdXp5MTVaU2IwZVQ4alBWR1Q0WTdrMFBnNFhqMjhyb01jRElTTUNWYnhQNUFudlRhb3JqUUFGdk94YlZNNlVuWWVIaE1JYjBqVDZBbThPMExqX1d6b0lrMTVwWDB4clBveWVTN0xLVkYtSnJOY1otNFJLRQ?oc=5",
+     "title": "2023년도 유해화학물질 시설개선 지원사업 공고",
+     "summary": "유해화학물질 취급 시설의 개선을 돕기 위한 지원사업 공고입니다.",
+     "point": "화학물질 취급 시설의 개선이 필요한 사업장은 해당 지원사업 조건을 확인하고 신청하세요.",
+     "tags": [
+      "유해화학물질",
+      "시설개선",
+      "지원사업"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "c31d88507dc283c6",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ScU00d00xZllSN29ram8xQVQxaHBCa2FoUmJvUnhtNWZFTGlTdUl4c3UzNjJGSDRwVUNEeDhZYkpHUXFnZFBKaTNod09YNGZLWWY2REdkWC1xeW40NU81dUItZDlpX0xBVFdmeWk2Um9RNmxVM19PbmZIZw?oc=5",
+     "title": "“2023 한 권으로 통(通)하는 고용노동 정책” 발간",
+     "summary": "고용노동 주요 정책 내용을 종합적으로 정리한 안내서가 발간되었습니다.",
+     "point": "최신 고용노동 정책의 방향을 파악하고 사업장 인사·노무 및 보건 관리 지침에 반영하세요.",
+     "tags": [
+      "고용노동정책",
+      "가이드북",
+      "법령정보"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "0c6d4ec1a40c21b6",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "서울Pn",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZYjBkVURDSjQxMmZsazJWN2ExWWgxN19qazdPR0hDcG5jbURreE9Ubkh3aEFUNEd3bmlhSHI4bGlhclJLSmRGZDBybUE5bXRuOG1jdjJqbndjQzJWWS1VcXpwa1VDbXpicG4wZlZYbkNoS2JVOTVOYmVmMA?oc=5",
+     "title": "현장의 실효성을 높인 근로자 안전보건교육 제도 개선",
+     "summary": "현장 적용성을 높이기 위한 근로자 안전보건교육 제도 개선 사항이 안내되었습니다.",
+     "point": "개선된 교육 제도에 맞춰 사내 정기 안전보건교육 계획 및 실시 기준을 재정비하세요.",
+     "tags": [
+      "안전보건교육",
+      "제도개선",
+      "법정의무교육"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "91fb13eaf94d39d9",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-17",
+     "source": "한국공공정책신문",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE90LXBJS3dhQi04NHg1a1M3RjB6SkZOSEo0ZWJUbEtjbVE5M1RmMVZVTUJ1NTVwaW9rNTBXcklMUEFMeUE?oc=5",
+     "title": "새벽배송 규제 논의…노동자 건강권과 근무 선택권 사이",
+     "summary": "새벽배송 규제 논의와 관련하여 노동자의 건강권 보장과 근무 선택권 사이의 쟁점이 다뤄졌습니다.",
+     "point": "야간 및 심야 노동에 따른 건강 영향 요인을 모니터링하고 근로자 건강 보호 대책을 검토하세요.",
+     "tags": [
+      "야간근로",
+      "건강권",
+      "심야노동"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "009b35263e9391e5",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-16",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NdDhVaXlMb0dZcENPRVZUTDNwTjBEYnBoX2F6dzc1N21tcmNPa3hlcnpZZ2NIWVpxbXdaRm5POWwzbC1OaEJPTGRQSVdPVkRaZ1J1amNaWjlqZWdyNG5HSnpNcUp6TkdLVThsSlhHdzc?oc=5",
+     "title": "겨울철 콘크리트 양생작업 질식재해 예방 역량 높인다",
+     "summary": "동절기 콘크리트 양생 작업 시 발생할 수 있는 질식 재해를 예방하기 위한 지침이 강조되었습니다.",
+     "point": "겨울철 갈탄 사용 등으로 인한 질식 위험 공간에 대한 출입 금지 및 환기 조치를 철저히 이행하세요.",
+     "tags": [
+      "동절기작업",
+      "질식재해",
+      "밀폐공간"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "c701ac090686d8ed",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-21",
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR20xU3VZTGNCVWtOM0k3Z2dFckMyak5tZEhWSW1PUnFnNFI1UGRMRnhRUFZ3UktOdlN6ODJ3Mmlod3ZPWEdMWTA0eklSLXVzTlFBb0Nobk1nNnJhZkJ1OGlWRFhvS1ViTldhak00V1FsTTZJTnVDc0ltUE9ERHFhbHVKcjMyS0VaRVhxNUNneWRSVE5z?oc=5",
+     "title": "수산물 가공 공장 근로자 약 1,500명이 정기 건강 검진을 받았습니다.",
+     "summary": "수산물 가공 공장 근로자를 대상으로 정기 건강검진이 실시되었습니다.",
+     "point": "근로자 건강검진 주기와 수검률을 관리하고 사후관리가 필요한 유소견자를 지원하세요.",
+     "tags": [
+      "일반건강진단",
+      "건강검진",
+      "사후관리"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "472cfc01a600c9f0",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-20",
+     "source": "www.hidomin.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40NVdnZWhuV1BJYjRaU3U1WkI0ek80OXg1dE40R1pfdjBYNzd5OFRRTlJDZjY3cDZjRzdGQ1dzTkFjT1FvdzJZZmZEYXU0MW56VGJ3bktzTEFCZzRnRUJUUDd0d1FKM29jSnc?oc=5",
+     "title": "구미시, ‘건강한 일터’ 5개 사업장 인증…근로자 건강 지킨다",
+     "summary": "구미시가 근로자 건강을 충실히 지켜온 5개 사업장을 ‘건강한 일터’로 인증했습니다.",
+     "point": "사업장 내 건강증진 프로그램 우수 사례를 벤치마킹하고 사내 보건관리 수준을 높여보세요.",
+     "tags": [
+      "건강한일터",
+      "건강증진",
+      "사업장인증"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "a382f692e32bf9d3",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-20",
+     "source": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GbUh5cnpQZ2N6Xy1EaXlKbEJpd3dlRl9qTDFfSnkzNk5QY1pycnFsNFJwNC1oRTMwcGFGaEVoVEZxalNrM0RqVzVjTQ?oc=5",
+     "title": "여수시, 근로자 건강 챙기고 안전한 근무환경 만든다 > 뉴스",
+     "summary": "여수시가 근로자의 건강 증진과 안전한 근무환경 조성을 위한 다양한 활동을 추진합니다.",
+     "point": "지자체의 지역 내 사업장 지원 정책 및 근로자 건강 보호 시책을 파악해 두세요.",
+     "tags": [
+      "전남",
+      "근로자건강",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "1b829502ba2bed20",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-20",
+     "source": "OBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wLWE0U240THZLNjJ3VjRXa1h2bEp6bzkyakpuaENDNWhfVlV3Y0tob0N3d1JxRkpVa2ZHXzFuamUzU1RUWDlzckQ1cHJEdVdNRE9ORDJudFgwdkhXZGZ4YVlxRGZrbjRIaHc?oc=5",
+     "title": "스트레이트｜107조 번 삼성전자…보상 밖의 아이들과 하청의 죽음",
+     "summary": "산재 보상 사각지대와 하청 노동자의 안전 문제에 대한 보도입니다.",
+     "point": "사내 하청 근로자를 포함한 전사적 안전보건 관리 체계를 점검하세요.",
+     "tags": [
+      "산재",
+      "하청근로자",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "e43eb68ebd38fd3b",
+     "cat": "case",
+     "imp": 1,
+     "date": "2026-12-20",
+     "source": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SZ2djcllUZFlqWGNVSWl4QW0yZjUybnBucjUzOHc2NE1wdFBaNGJCYmpmQ0FTNjRZNHJYV3NMR0NRcXk3Q3hzYXp1bXlxd3h0c3N1QVR3?oc=5",
+     "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 인정받았다 [세상&]",
+     "summary": "배달 업무 중 교통사고로 사망한 건에 대해 업무상 재해가 인정되었습니다.",
+     "point": "사업장 외 업무 수행 중 발생하는 사고에 대한 산재 인정 기준을 참고하세요.",
+     "tags": [
+      "산재",
+      "교통사고",
+      "업무상재해"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "8bcfc3d89bf688f2",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-19",
+     "source": "비욘드포스트",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5INDByaWVoNnpobDU0UVdZM3V3c1RSVDE4eVZUZWUySHE5S2dpSUNBeGlsYzhoeEI4ZXhNc3VOR0FFaFZPeDdZdmhJaEgyNllTTG5adnpSZng5NWROMnlrUnBSc2NyYkpPR0tXcnhkaTZUd29wMnlrbDMyTTY?oc=5",
+     "title": "가톨릭관동대 강원근로자건강센터, 지역운영위원회 새로 구성",
+     "summary": "가톨릭관동대 강원근로자건강센터가 지역운영위원회를 새로 구성했습니다.",
+     "point": "지역 근로자건강센터의 소규모 사업장 건강관리 지원 프로그램을 활용해 보세요.",
+     "tags": [
+      "근로자건강센터",
+      "소규모사업장",
+      "건강관리"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    },
+    {
+     "id": "37b54e67ce95f6bf",
+     "cat": "news",
+     "imp": 1,
+     "date": "2026-12-18",
+     "source": "경북문화신문",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1seC1nS3pTNFVCY1VId29KcXhQUkFLbWpmc1ZKUS1OV2hTVG9jMXVnTkNleFZIaEQ5dkJudWJQSW42ZGd3NDhpc0tiN1JYbkRLckxWNzVJV1lNdGhNLTZVcFlXcmt0X2w4MVRTWWV2R2s0Um1zS1J1eGp5Zk1DaW8?oc=5",
+     "title": "순천향대학 구미병원, 특수건강진단기관 평가 ‘최우수’",
+     "summary": "순천향대학 구미병원이 특수건강진단기관 평가에서 최우수 등급을 받았습니다.",
+     "point": "사업장 근로자 특수건강진단 실시 시 기관의 평가 등급과 전문성을 참고할 수 있습니다.",
+     "tags": [
+      "특수건강진단",
+      "건강검진기관",
+      "산업보건"
+     ],
+     "addedAt": "2026-12-21T01:49:17+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-21T01:49:17+00:00"
+  },
   {
    "date": "2026-12-18",
    "items": [
