@@ -1,6 +1,525 @@
 {
- "updatedAt": "2026-12-21T01:49:17+00:00",
+ "updatedAt": "2026-12-22T03:40:58+00:00",
  "days": [
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "id": "8243b3191bd836fb",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aEsxOUJBX2FDRHVmRGRkR29CUklObTFZakM1b3Z0eXNUcGYxRGhmemI1WDR6OExJWVZQSFQ5NUJtUjRkVEtmLW5BaXlDanFiU2RWWHl0WmdDY09KV2RjOUlJUmg5VGM?oc=5",
+     "title": "정부, \"고위험 업종 안전관리자 선임 의무 ‘20인 이상’으로 확대 \"",
+     "summary": "정부가 고위험 업종의 안전관리자 선임 의무 범위를 20인 이상 사업장으로 확대하는 방안을 추진합니다.",
+     "point": "개정되는 법령 및 선임 기준 확대 대상에 사업장이 포함되는지 미리 확인하고 안전보건 인프라를 정비해야 합니다.",
+     "tags": [
+      "안전관리자",
+      "법령개정",
+      "중대재해예방"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "9417c3b33bcd9704",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRXRzRElnVE9kcEV0QTFQMDl3ZFRxNFJiNEFqQVBpM3RQMU5aa3FROHRKNEQzZWwyUFRqYWpDcTFhYXUxOGx6Z2FvUEJjMkhWRm9DRUZRejV5NTJ3T2pBWlVJRlM1QmttVnBLeGhjTGc0bjc5WVBMWndvU1JBaUttUldFb08xZw?oc=5",
+     "title": "[2027 경제정책] 전국민 산재보험 본격화…5인미만 사각지대 해소추진",
+     "summary": "전국민 산재보험 본격화와 함께 5인 미만 사업장의 사각지대 해소가 추진됩니다.",
+     "point": "소규모 사업장 산재보험 적용 확대에 따른 관련 절차와 보험 가입 현황을 점검해야 합니다.",
+     "tags": [
+      "산재보험",
+      "고용노동정책",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "42b341efb59ff06a",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "뉴스락",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94bDhGZUtWWXZjazlNeTZJbWJsa3pxOTF2Z3lwdE1VaHR6eGxuNEFYUHdCTnY3NWtqWV9vXzluVUZldUlqVGdtTFdfS2w2RjcyZktqeHlpb3VFTERZUEJ3dmdxT0YwTzRVY0tKaQ?oc=5",
+     "title": "현대건설, 부산 에코델타시티 사고 중대재해 판정...부분 작업중지",
+     "summary": "부산 건설 현장의 교량 사고가 중대재해로 판정되면서 부분 작업중지 조치가 내려졌다.",
+     "point": "관련 공정의 작업중지 범위와 재발 방지 대책 이행 여부를 확인합니다.",
+     "tags": [
+      "중대재해",
+      "작업중지",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "bfc2ca95e1f35538",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201076",
+     "title": "[입법] 산업재해보상보험법 시행규칙 일부개정령안 입법예고",
+     "summary": "산업재해보상보험법 시행규칙 일부개정령안이 입법예고되었다.",
+     "point": "산업재해보상보험 제도 변경 사항을 파악하고 업무에 참고합니다.",
+     "tags": [
+      "산재보험",
+      "시행규칙",
+      "입법예고"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "f7b675a7aa2bab00",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201075",
+     "title": "[입법] 산업재해보상보험법 시행령 일부개정령안 입법예고",
+     "summary": "산업재해보상보험법 시행령 일부개정령안이 입법예고되었다.",
+     "point": "산재보험 적용 범위 및 보상 기준 개정안을 검토합니다.",
+     "tags": [
+      "산재보험",
+      "시행령",
+      "입법예고"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "7a8341fa15b7cd6b",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44UkFQLXlKXzhRdElSTVdHUm00T1VxM1NMUHNiTWlSOUJmbC0tWFpPem9sTnAwNERjcl9zcGlvcTR3UVhhdXVRLVRpYWJSbWtYRkF3RzVURVFsMjh2THEzdtIBeEFVX3lxTE1Eam81RmtydzNheWZtWWVYOUtTdUZHNExYN3RaVmstRHhNN3dRbWRhY2pEdmhpaDlsUldiV0YwUmRCZXl0T0hNR25HRVV1S081N29wV3Y0ak91ZVJzb1FOYXpJcGxEeXNBTGNTc0pKeFJHcG9NUU9XRw?oc=5",
+     "title": "현대건설 에코델타시티 현장 교량 전도, 중대재해로 뒤늦게 판정",
+     "summary": "건설 현장에서 발생한 교량 전도 사고가 뒤늦게 중대재해로 판정되었다.",
+     "point": "유사한 중량물 취급 및 가설구조물 작업 시 안전 수칙 준수와 위험성평가를 강화합니다.",
+     "tags": [
+      "중대재해",
+      "건설안전",
+      "사고사례"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "a2679cf0c214bcc1",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXRlkzWXh3WGFZenlTd1RnU1lKUkxNMWwzU3ZJWkFuV1N1MTd5eGN3NlVfc2UzZE04enY0S3ROOHBkaTltc3RISFFXdGpUaDZCMlk0VkM2Ul8yZVhI?oc=5",
+     "title": "현대건설 부산 에코델타시티 교량 붕괴, 중대재해로 뒤늦게 판정",
+     "summary": "부산의 한 공사 현장에서 발생한 교량 붕괴 사고가 중대재해로 최종 판정받았다.",
+     "point": "현장 내 구조물 안전성 확보와 하중 관리 상태를 철저히 점검합니다.",
+     "tags": [
+      "중대재해",
+      "붕괴사고",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "30c52db005a34c5f",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tcUJ5UmhXNFNkVXFTcWQyOHN1bzhuQnF3aTNtMFRwODc2dkx3VFdfN2NDc090ZkFZa3B6VWt3Ukk2UUo4ZzJyMnZwY2ROMlR6SEJ4MktCQmJXVmZNaHV0U2U5a29VMkp0NzhFZ3gwSW7SAXRBVV95cUxPbEFCVFp3VTVMOWlKLUp4LXdOdWxEOUF1STh6Wlk1TEJ0TDJ5cnBlOFJ1ZlR0dVFVMkxkcU1PUFEtYThkVVd3a18xby1vUGFzaFlGeDFmUzJOcUNFVUc3aHk5SUFxQ0w3cnpiY0xndjRkQ01iWg?oc=5",
+     "title": "SK시그넷 직원 지게차에 머리 부딪혀 사망...사고 경위·책임 여부 조사",
+     "summary": "사업장 내에서 지게차와 충돌하는 사고로 노동자가 사망하여 정확한 사고 경위와 책임을 조사 중이다.",
+     "point": "지게차 작업 시 유도자 배치, 출입금지 구역 설정 등 충돌 방지 조치를 재점검합니다.",
+     "tags": [
+      "지게차사고",
+      "중대재해",
+      "기계안전"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "3ece6ef2de143223",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "잡포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tam1fMmhIV0ZXelVkaEV3QlpOb2hQZlV5SFhoNXJYVVc1UVpYMFZ2Nm1VdWt4WV83MnU0WkUwZ29oeF9VNHJRZ1drRzhNSGZaRTVNVjVWX3FhdjFaOGw5VmhFUUVkdlJjemh1R3RR0gFyQVVfeXFMUENHZ1RxWEM5dEdfU0ZFWU1ZQUdHOU9Gc2JXS1djZTZyckgwdE5nUDNtYU5UOFU0WXFfVWUwbDc3a2J0OFVnODJVNnZhaFZ5ZDc3YUJmTlRDOHl3VGE5a2F1QWQyQ25BejI4Wl9Xb3hmV1B3?oc=5",
+     "title": "SK그룹 친환경·신성장 동력 'SK시그넷', 노동자 사망 중대재해 '4일 늑장 보고'…산안법 위반?",
+     "summary": "사업장 내 노동자 사망 사고 발생 이후 보고가 지연되어 산업안전보건법 위반 여부가 조사 대상이 되었다.",
+     "point": "중대재해 발생 시 관련 법령에 따른 지체 없는 보고 의무 절차를 준수합니다.",
+     "tags": [
+      "중대재해",
+      "법위반",
+      "보고의무"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "695ab4ed5c809b8e",
+     "cat": "fund",
+     "imp": 3,
+     "date": "2026-12-21",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoU1dva2tlOGZtYVVqWFp0aFlfZWdzVUtpZVI4alJrcWxQRXRjRWdZaHJOY2RLdlVaOTFDbTFrYk10dDA3U0NuM3JOeVB4U0JpVmJYc2tKcjBMYTN5dWU5Ry1uTEZRbEU?oc=5",
+     "title": "내년 대·중소기업 안전보건 상생협력사업 지원 확대",
+     "summary": "대기업과 중소기업 간의 안전보건 상생협력 사업에 대한 지원이 내년에 더욱 확대된다.",
+     "point": "상생협력 사업 참여를 통해 중소 협력사의 안전보건 역량 강화 지원금을 활용합니다.",
+     "tags": [
+      "상생협력",
+      "안전보건",
+      "정부지원"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "be42156a2fd398ae",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fRzRoM1BRZkR6ZWhQa3haV0ZUUnZMYXRsS1M2YW1yRzFSbjFsNnQ3WFZaVnBXcDNzblNaM1NNamp6cWVrb0p1OGpjQzgxRzlaZ3FyeEdyekY1aGFGdHhqetIBeEFVX3lxTFBJcklIbHZORTlIX1FTeXh3cG5oWm82UTgxTE8zSkN2aV92eEgtb2xrbUhValg1UWQzSldMcld1eXphR2EzZWhGbjFpRzBnX3VvbzJhWFUtLVdSZWZVQnJhYmlYSkh1QjBmTWJRU3YwTkxQemJUTWZPQQ?oc=5",
+     "title": "'중대재해 예방' 포상금 도입…자영업자·프리랜서 육아수당 150만원[2027 경제정책]",
+     "summary": "중대재해 예방을 위한 포상금 제도 도입 등 2027년 경제정책 방향이 발표되었습니다.",
+     "point": "정부의 중대재해 예방 시책 변화를 파악하고 사업장 내 안전보건 인센티브 제도를 검토합니다.",
+     "tags": [
+      "중대재해",
+      "안전보건정책",
+      "정부지원"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "a06e0fe27c4c12a2",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvdUl0NmhVaGU1Q0JMYWd0SXQ0YVlfSDlSSVJlaUtfbHZOVFV4Ny1oVlMtSUFraVRvZU52OVMtSlRNb2k0RXhqX1ExSjBnRXl4NzlmallvWnI3Q3BJNEE?oc=5",
+     "title": "[N2 기획ㅣ고려시멘트 철거 검증 ④] 전남광주 장성 고려시멘트 철거 맡은 성림그린산업, 노동청 점검서 안전법규 위반 적발",
+     "summary": "철거 현장을 맡은 한 업체가 노동청 점검에서 안전법규 위반으로 적발되었습니다.",
+     "point": "공장 철거 및 보수 공사 시 현장 안전수칙 준수 여부와 하도급 업체의 법규 위반 사항을 철저히 감독해야 합니다.",
+     "tags": [
+      "산업안전",
+      "노동청점검",
+      "법위반사례"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "4b269cab5dff9a95",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "충남내포뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUDFyejRvazJLc1JfVTJfUVpseF9RRTloSHJHVzBnc0hxODA4QUU2TWRzdlR5QXMwWUtNTWk0TDlOMnBGdFdhS2F0S0tfRU9DX2w2U3NwZS1ZZEpNRzBYcThGcHBpbWd5M1FoM1B3?oc=5",
+     "title": "충남도 농업기술원, 안전관리자 19명 모집",
+     "summary": "충청남도 농업기술원에서 안전관리자 19명을 채용합니다.",
+     "point": "",
+     "tags": [
+      "충남",
+      "안전관리자채용",
+      "구인공고"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "d1dab401a1558ac7",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSkJzUHZWOFhSbHQ1WDZlNUxJLWN4Mm5VY3RZd0xBTDA2OHJ5WUR2a0Vha2JRa2VZLWZ5T3hPRTgteVYzV1J0M01HNG1pbDgzVElpYw?oc=5",
+     "title": "일터 규모에 따른 노동권 격차 해소…5인 미만 사업장부터 [2027 경방]",
+     "summary": "5인 미만 사업장을 중심으로 일터 규모에 따른 노동권 격차 해소 정책이 추진됩니다.",
+     "point": "소규모 사업장에 적용되는 강화된 노동 및 안전보건 기준 변화를 모니터링해야 합니다.",
+     "tags": [
+      "근로기준",
+      "노동권",
+      "소규모사업장"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "e0784bc2684fa4fc",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "뉴스홈(newshome)",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4taWlwb3BXUzE3dnZDanZ0b3M5WnJEaGpqRXlIdkNCS202dEl4cko5RlJQanVxMC1iS0RLV1RXWFotaUxTUXdoS3VYSW1sVWF1alRTWnFaVTVseW9RS0xpTFh3VFM1RThnaFhyQUFB?oc=5",
+     "title": "농작업 안전관리 전문인력 19명 모집…현장 안전 강화",
+     "summary": "현장 안전 강화를 위해 농작업 안전관리 전문인력 19명을 모집합니다.",
+     "point": "",
+     "tags": [
+      "충남",
+      "안전관리자",
+      "채용공고"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "122242a1e774dfdf",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "굿뉴스365",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2a1NfbVN3QUVWaFRveGNKQkwtdGlCWlV2bGlSMmJrY1dnRElvd0dQQ3NCMGJNb2FFeUluNTJFc2laaUs5UmxmbmZXUm9pd1B0QUZUTnlYRHRsZnNuUnFTbE5KQ0dFOUVadzg3SV9TcEFYbkI2QWc?oc=5",
+     "title": "충남도, 농작업안전관리자 19명 모집",
+     "summary": "충청남도에서 농작업안전관리자 19명을 채용합니다.",
+     "point": "",
+     "tags": [
+      "충남",
+      "안전관리자",
+      "채용"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "c0fd5929317be81a",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "헬스경향",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Q21Pb09CWFVfYWRsdm1iT3FjNGEyWFJzTkQyM0R1OHMwU1FlS0lDYzF3UkRDSGd4ekNqVUJsalpmNHRWYjBFMUcxN1YxRXRuOC1wQWp4UE52Q0JqMlR3LVFMV2RQSmdEbmdv?oc=5",
+     "title": "[윤종우 노무사의 이로운 산재지식] 2027년부터 달라지는 고용·산재보험",
+     "summary": "2027년부터 새롭게 달라지는 고용보험 및 산재보험 관련 주요 내용을 다루고 있다.",
+     "point": "제도 변경 사항을 미리 숙지하여 사업장 산재 관리 및 보험 업무에 대비합니다.",
+     "tags": [
+      "산재보험",
+      "고용보험",
+      "제도변화"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "07a352380160fcb1",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6NTIteHlEdV9JZm9xMU04a1czcjA3a1AyV0JxemQwd1FHVFJCWkFtbzZiYkZHOFV2RTV6a2lKOWxCSGRmRHdUaGo3RWExNWVHZ09RN0R4aE5mbF9yR2Rn?oc=5",
+     "title": "바다 위 일터 바꾼 '어선 클린사업장'…만족도 81.8% 넘어 주거까지",
+     "summary": "어선 클린사업장을 통해 작업 환경과 주거 여건을 개선하여 높은 만족도를 기록하고 있다.",
+     "point": "해당 업종의 정부 지원 사업 내용을 확인하고 작업환경 개선에 활용합니다.",
+     "tags": [
+      "지원사업",
+      "작업환경",
+      "클린사업장"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "1c04db3a81b93ff1",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20454",
+     "title": "「2026 중대재해 사고백서」 발간",
+     "summary": "고용노동부가 2026년 중대재해 사고백서를 발간했다.",
+     "point": "사고백서의 주요 재해 사례를 사내 안전보건 교육 및 위험성평가 자료로 활용합니다.",
+     "tags": [
+      "중대재해",
+      "사고백서",
+      "고용노동부",
+      "재해사례"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "c3b53232df263d8f",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201077",
+     "title": "[행정] 「산재보상 대리인 선임신청을 할 수 있는 사람의 기준이 되는 월평균보수」 고시 제정안 행정예고",
+     "summary": "산재보상 대리인 선임 신청 기준이 되는 월평균 보수 고시 제정안이 행정예고되었다.",
+     "point": "산재보상 대리인선임 관련 규정 개정 내용을 확인해 둡니다.",
+     "tags": [
+      "산재보상",
+      "행정예고",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "6ac6f82c3fd0718a",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "덴탈아리랑",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhcTRPNEl5bVNnV0F3N1FJU1U2REx3cUE3V0k5dTlHbFdaZ0l4TDFNRDFia3dDdDdwZi1UVlJyUE5BZ0dVZm0wUGpScTl6R2NhTUNBR0U2cERWZVpNM0tSSVRGMWsyc0JiYXpIUHVXRzU?oc=5",
+     "title": "직업성 치아부식증을 찾으러 간 공장, 구강검진부터 비어 있었다",
+     "summary": "일부 공장의 직업성 치아부식증 예방을 위한 구강검진 체계가 부실한 것으로 지적되었습니다.",
+     "point": "사업장 내 유해인자에 노출되는 근로자를 대상으로 정기적인 구강검진 및 유해인자 관리가 제대로 이루어지고 있는지 점검해야 합니다.",
+     "tags": [
+      "직업병",
+      "구강검진",
+      "치아부식증"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "917fa503753d9852",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QdUpyYlhfb0U5dFE5Z1N3RU5aZVpwUnVFSjlKSDRSRWxjdDNCeWhWVm9hX1lUNEt0N2FHV2JvYzBXci1ZRHpnWmRyVU1DampoLUprZ0lURFdMREZWQVg5eFRqcFhNR1JNNmc?oc=5",
+     "title": "충남 당진시, 고용노동부 주관 산재예방 지방정부 우수사례 선정",
+     "summary": "충남 당진시가 고용노동부 주관 산재예방 지방정부 우수사례로 선정되었습니다.",
+     "point": "지자체의 우수 산재예방 시책을 참고하여 사업장 내 안전보건 활동에 접목할 방안을 모색합니다.",
+     "tags": [
+      "산재예방",
+      "우수사례",
+      "지자체"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "05fde4cd33af9feb",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "팍스경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3dUkxdlV5UU1tVVpJNmNMQW5YWVUzY1BuNlh6dkdMcFFpWVc3eTdWTDM5T09jZzRaTVB1ZncyMFNSa3VQTUQzU1NBZkdQR2p4aEhMaC1tYXVlbGtmUlExODRoSUN0Qi1C?oc=5",
+     "title": "삼환기업, 혹한기 대비 현장 안전점검…방한 이너웨어 지급",
+     "summary": "삼환기업이 혹한기에 대비하여 현장 안전점검을 실시하고 방한 이너웨어를 지급했습니다.",
+     "point": "동절기 한랭질환 예방을 위해 옥외 작업자에게 보온 용품을 지급하고 발열 관리 상태를 점검해야 합니다.",
+     "tags": [
+      "한랭질환",
+      "혹한기",
+      "안전점검"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "f1ecf4d933ae0135",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "프라임경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XTzZKV05TYjliVy1oM3FaZW11NG1IaHNlbXpGZGQzLWdaZE1SeG11YVhMZjd2ckZXb1J1SnRuZmxMbzZjMExSanY4bjJyR3NrRF96U09jalpKdHpnUWZJYWF3eVo5LU5BcTJRUA?oc=5",
+     "title": "[마지막 퇴근, 그날②] 산재 이후, 부부는 대화를 잃었다",
+     "summary": "산재 사고 이후 일상과 가정에 찾아온 어려움과 심리적 상처를 조명하고 있다.",
+     "point": "사고 발생 시 부상자뿐만 아니라 트라우마 관리와 심리지원 연계의 중요성을 살핍니다.",
+     "tags": [
+      "산재",
+      "심리지원",
+      "직업트라우마"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "4183cf5268e932f0",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13MkJvT3VTZnZ6YVRNSGJKMkVzWmxWUkozN1NMdXpZQm9DODlvS2N1WHFIVEdaSnRPRjZpTTdjRDJnRWdZRjRCR0p1cjU2RzNjc2l4ZlpsaVFsNC1wNUw3bnRIalhYanNaMHpJUjZkRnM?oc=5",
+     "title": "경기, 한파 취약 사업장 多…보호조치 세부기준 시급",
+     "summary": "한파에 취약한 사업장이 많은 지역에서 노동자 보호를 위한 세부 기준 마련이 시급하다는 지적이 제기되었다.",
+     "point": "동절기 한파 대비 옥외 작업자 대책 및 한림질환 예방 가이드라인을 점검합니다.",
+     "tags": [
+      "한파",
+      "한랭질환",
+      "보호조치"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "8760cc8cf0cc1f7b",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PZjhCUW5YamYyaEZ2aVRLLXpiWGdsaDQ0dU1pdDlJUHlCOUdWT0k5X1dlcElWSkJVaVA5WXR5YVVvTlNDcmI5QU9HZzJqNEQ3ZlJGd3kzVTBfNFVZTTV0UUFR?oc=5",
+     "title": "[지원사업 공고] 12월 18~21일 새 정부 지원사업 공고 38건… 기술 13건·경영 12건",
+     "summary": "기술 및 경영 분야를 포함한 정부의 다양한 부문별 지원사업 공고가 집계되었다.",
+     "point": "사업장에 필요한 기술 및 경영 지원 공고를 확인하고 신청을 준비합니다.",
+     "tags": [
+      "정부지원",
+      "공고",
+      "중소기업지원"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "003d6165996cbd60",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiwApBVV95cUxQYTRPQ0FYNWdFU3FVT2s0WmM3MnZuSmpUNUtieGpYRHJTeHdzS05lMnNFT2VKZmF4QXNtWnBQcHVfZjVlM2J4ZEdDaGpSaUlXVlRKUXJiQl9RbUE1NnRzd1hGblk0VUNkak42N3VwTUtGdF96MUgwMGtOWEhPREFUN0o3d3VRR2NVd3RkVzJWZEFvS0lDWG1TTDVaZWowRHUyRi0tRjdINXRsSklTTVFPUWdnS3Y5T3ZRVE9pdXdqQ3hJek9sR2ZuQzhJeG45VHcydHRaWGhhQXRVYU1xTHpCZ2pNUjNiTS0tUFpWWHBkYjZHUDdIYVlqcFZGZlFDd2VNOHZZTzVGeGlwZjAzM2ZoeWpWOTdGUk5KMjBZQXlUVjFMSFR5bHlZajhtNmJBbmllc0VqTWllRWk2S1prZzVUR0VhWnhqYTlKejNBVmxhaE4zdDRrZnlVdTF5LU1xMzJTcktBcU5yV0VzVmRHeWRNN1V0a19pbUYyY0tVYldMd21fLTAxNU9CYnNGMXBUbTZqeXYtRGtvemhScmpGbW05N1ROQnJrekw5ZXQ4QWRPZnNTMWNiT2ZqQlZISkd4eDVuUDdCenZYMDJCa3YybWZabHFwLWtBdWZRc3JqemFqV0xrVF9iSFFEV2p0c0ZvMVkweVh6RnQ3WjVpRnhEOXFMdUZQeHk5bk40NWdWTzFSb0NSOVpwLUgxTXBvZVRVNVhYQ2dpVUdfRlZwOGxaMGQ0dDVsOEVFUHI2M2cxUTB5eEp1S1d5ajVsMTVMd3JrQ2QybGh0TDlaWmFnMDh3ZjZ6cnZoc0xjOW9qcDI1Mmh5b01TbDNheUM3ZjRycElmVDNvZDVBdldVRFo4UUo4WEpoYjVpUXV1SktNd0pGV2F6VWRXbmFDc0JBY2otMzdmYWdKRVhLUERWQjlTV0pOZnhOYTN4SmhHektWelRzZXlHWEl4MmFPZ1FzUjZNbnc5aDgwaUtEOTZFc1FiRS0xV1FhT0ViN1B2OWNkN2RGbWlkaDNncDA4cWNXMDhIT1pEVXl0STNRbzdnY0NlMkpfb0phQjVzaHphMVdwWEx2RzN0SlFhWHBsQ2dyVlhRdGZybkl3X2J3ZkMtWTk2Ry1fVTRpeXRYZFdPUDBlLWtXMXNZdWFvWEhkd1piaERsdzhDOGlWRlpoNEIyZDg0NjNKWE5Ic1VSbkdFQW0zWGpJZWJjb1BWQ0Y5Y2g2bjhvM0FFdUdLdFZqVG5TbUF6Skplc1hKcVJjSEoyd3V3OGR5R0dZMXdKOGhDR3JPbGNLR1M5eVlfaUlZR3NNQXdCRFJLNFVSbUJva3ZkdEE0THJYZ1liLVY1MWlFSlFNVm5XSTB2QXlQS0pSOGNncTJJQ1RyZjVaa2RKUTZOaGg3dDhjaW5vX0NKUkpCWl9YaTZLeVlQQXpqMGVpWkhEdmxma2lqbTRFdG9aVlhyczZvLXBqYnYxbm5BbVRZVVNlQ3h6eG5qMFNyZ1VzS0xxeUpOa1QtWTYtOEhsZVFHUE1RN0J0THZyUHBVYkdzVUxta0tveUVRd19oNG50blRoMG8zdkY1ZHpyd1BuaVZxRnZMaTVjdzBjdEhDVmdUWnVDeXZJdG9KNHZwSm1YOWp6V0JmRkU5RnpXclRsV3E0MkNSRUtjMkZITUhObzRDeWFpdWt1UktHdG9CVzQyNzRjV3BNQTlBRTNrVmFpOW5ISmI2S200ek5PTmp0c0VibDRwY054ZUhDcGM3YmdoRkdfWGprcWxvNUR1LVJ3Zy13MXFLZkhHYXFuems?oc=5",
+     "title": "11월 30일 신수환 안전보건공단 서울동부지사장(오른쪽)이 김범수 삼성SDS EHS센터장(부사장)에게 근로자 건강증진활동 우수사업장 선정서를 전달하고 있다.",
+     "summary": "안전보건공단 서울동부지사가 삼성SDS에 근로자 건강증진활동 우수사업장 선정서를 전달했다.",
+     "point": "사내 근로자 건강증진활동 우수사업장 인증 취득 및 유지 방안을 점검합니다.",
+     "tags": [
+      "서울",
+      "건강증진",
+      "우수사업장",
+      "안전보건공단"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "605abb6596c69ff6",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20448",
+     "title": "공공부문 비정규직 집중감독 결과 발표",
+     "summary": "고용노동부가 공공부문 비정규직 집중감독 결과를 발표했다.",
+     "point": "",
+     "tags": [
+      "근로감독",
+      "고용노동부",
+      "비정규직"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "4fc21aad05f60bd3",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-21",
+     "source": "고용노동부 정책자료실",
+     "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261201067",
+     "title": "2026 중대재해 사고백서(함께 할 때 안전이 완성된다)를 게시합니다.",
+     "summary": "2026 중대재해 사고백서가 정책자료실에 게시되어 원문 열람이 가능하다.",
+     "point": "유사 업종의 중대재해 발생 원인과 예방 대책을 사내 보건·안전 교육에 반영합니다.",
+     "tags": [
+      "중대재해",
+      "사고백서",
+      "재해사례",
+      "안전교육"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    },
+    {
+     "id": "c113d25d3cd4b9ca",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-18",
+     "source": "세이프티퍼스트닷뉴스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ld3VZaEtkZUpSX1VUWWlKVENyYjlJaWowaHBpWnpyZUZuVlFOaV9YTkNPdUtIREloU0MybThLMnc2MjZqVE0wMXRpWF9kaFd5c3BxY18wNUFvM19RTHY4Nm5qRVpSeFloaWFmV1VZcw?oc=5",
+     "title": "사고조사의 ‘결과 편향’…피해가 판단에 미치는 영향",
+     "summary": "사고 조사 과정에서 피해의 심각성이 조사 결과 판단에 영향을 미치는 결과 편향 현상을 다루고 있다.",
+     "point": "사고 원인 조사 시 주관적 편향을 배제하고 객관적인 사실에 기반하여 재발 방지 대책을 수립합니다.",
+     "tags": [
+      "사고조사",
+      "안전관리",
+      "위험성평가"
+     ],
+     "addedAt": "2026-12-22T03:40:58+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-22T03:40:58+00:00"
+  },
   {
    "date": "2026-12-21",
    "items": [
