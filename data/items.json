@@ -1,6 +1,524 @@
 {
- "updatedAt": "2026-12-23T03:04:54+00:00",
+ "updatedAt": "2026-12-24T03:00:14+00:00",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "id": "9210261e757b2763",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "에너지데일리",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdkdsUDVRb0RRT3hfdmdfUm5PNmZqV252QzFSZUlLOTZaRmNNSjBQMHc3WTViN3RIaVFrWWMyd000MjhWNnhEbGlvbFM3b2Q1VWFMVFJQVURQNGVSNzFIVDRhZUp3QzdnanF1dUNCTVg1Zw?oc=5",
+     "title": "[초점] 고위험 업종 200명부터 안전관리 전담 추진…풍력 작업·화재 대피 기준도 강화",
+     "summary": "고위험 업종에 대한 안전관리 전담 인력 배치 기준이 강화되고 풍력 작업 및 화재 대피 기준이 정비됩니다.",
+     "point": "사업장의 업종별 안전보건 관리 전담 조직 및 비상대피 기준 변경 사항을 선제적으로 확인하세요.",
+     "tags": [
+      "산업안전보건법",
+      "안전관리자",
+      "중대재해처벌법"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "51d77ca68f0ae037",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "시사코리아",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1KN0xPY0ZKR1lVd1ZZanNKczVFN2wxMTNjeGxhNkpTUWFFVGRXYVZhUUU1WEpoczNGektLYjBnRFJ5Q2Z1OUE?oc=5",
+     "title": "‘안전일터 포상금’ 시행...500만 원 지급",
+     "summary": "안전일터 포상금 제도가 도입되어 위반 사항 신고 시 최대 500만 원의 지급이 이루어집니다.",
+     "point": "내부 고발이나 신고에 대비해 작업장 내 안전 조치 미흡 사항을 선제적으로 시정해야 합니다.",
+     "tags": [
+      "안전일터포상금",
+      "법령준수",
+      "산재예방"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "2a3d16812109504d",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "기계설비신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Hd1h0Q1gtMEVvdlZWdXEzcktnNVAtTmFldDJyLXdyTjBibXY1S05KSTh6NDBEM051azZlQy00VDdqQVN6WGRLcWtRaTVBVEIxQVY2aU5jQldvR1A1cmFtUkZiWkQ0cHdadXJuOA?oc=5",
+     "title": "고위험 사업장 안전관리자 전담 기준 300명→200명으로 강화",
+     "summary": "고위험 사업장에서 안전관리자를 전담으로 배치해야 하는 대상 기준이 상시 근로자 300명 이상에서 200명 이상으로 강화됩니다.",
+     "point": "사업장의 업종별 위험도와 상시 근로자 수를 확인하여 전담 안전보건 인력 배치 기준 충족 여부를 검토해야 합니다.",
+     "tags": [
+      "안전관리자",
+      "배치기준",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "a066a0982d0a16d0",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201229",
+     "title": "[입법] 「산업안전보건기준에 관한 규칙」 일부개정령안 입법예고",
+     "summary": "산업안전보건기준에 관한 규칙 일부개정령안이 입법예고되었다.",
+     "point": "개정안의 세부 내용을 검토하여 사업장 내 안전보건 기준 준수 여부를 미리 점검하세요.",
+     "tags": [
+      "산안법",
+      "입법예고",
+      "안전보건기준"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "c4b5308fe7e1530c",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201227",
+     "title": "[입법] 「산업안전보건법 시행규칙」 일부개정령안 입법예고",
+     "summary": "산업안전보건법 시행규칙 일부개정령안이 입법예고되었다.",
+     "point": "시행규칙 개정에 따른 사업장 보건 및 안전 관리 절차의 변경 사항을 확인하세요.",
+     "tags": [
+      "산안법",
+      "시행규칙",
+      "입법예고"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "4379835b7dc84d4b",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "고용노동부 입법·행정예고",
+     "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261201226",
+     "title": "[입법] 「산업안전보건법 시행령」 일부개정령안 입법예고",
+     "summary": "산업안전보건법 시행령 일부개정령안이 입법예고되었다.",
+     "point": "시행령 개정으로 인한 적용 범위 및 의무 사항의 변동을 파악해 두세요.",
+     "tags": [
+      "산안법",
+      "시행령",
+      "입법예고"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "c6376581c28d38f3",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uY0xjYkJGSEFhd3NDQnRvbWNvX2gya3BWY19LeGNUV0JUMHVBYkwydWdpXzJOUnFPeHpKdHpuNzBJQjA0OGZ4cTMwdEMzSlJfWWZhWTBXdXJwVnRJcGdBMDJvcThvOGVKTlE?oc=5",
+     "title": "경비·미화 노동자 휴게권 침해…노동부 천안지청, 과태료 1600만 원 부과",
+     "summary": "고용노동부 천안지청이 경비 및 미화 노동자의 휴게권을 침해한 사업장에 과태료를 부과했습니다.",
+     "point": "사내 현업근로자(경비·미화 등)의 휴게시설 설치 기준과 실제 이용 실태를 즉시 점검하세요.",
+     "tags": [
+      "충남",
+      "휴게시설",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "c1fafc1c633d2557",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "코리아방송",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93Ujc5N01Za1c3aFp6WlZYMmV6ME1ybXF1eFZtOHlqSmJzYko2aTlURUZIOGtHNlFWWEQzbVV1WlBSQ0p1aGVjZWRnV25yUXVNNzlHemFrY0pkN3JmTG1QUnJ6TnVJeTQ?oc=5",
+     "title": "고용노동부, 국민의 눈으로 중대재해를 예방합니다 \"안전일터 포상금\" 세부 기준 담은 고시 제정안 행정예고",
+     "summary": "고용노동부가 중대재해 예방을 위한 '안전일터 포상금' 세부 기준을 담은 고시 제정안을 행정예고했습니다.",
+     "point": "안전일터 포상금 제도 도입에 따른 세부 요건을 파악하고 사업장 내 안전보건 이행 실태를 점검하세요.",
+     "tags": [
+      "산업안전보건법",
+      "행정예고",
+      "중대재해예방"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "70f3e85f5eb64379",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "https://www.newscenterkorea.com/",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNjgxbmhnOGpISk96V3VWT2hpRFQwd1NIdXZPUmxqeWZTWGYxWWlPVTEwcFlvWHk2SnVDbWZMYnpZbXdrWXZXR1FfRGx1OVQ4RFBhdUxkOEp6a0NDX2d4dmVCaHdNMlREU3VrQmloU2E3dw?oc=5",
+     "title": "산재 은폐·작업중지 위반 신고하면 500만 원…‘안전일터 포상금’ 내년 1월 28일 시행",
+     "summary": "산재 은폐 및 작업중지 위반 등 중대 법령 위반 행위를 신고하면 최대 500만 원의 포상금을 지급하는 제도가 내년 1월 28일부터 시행됩니다.",
+     "point": "사내 안전보건 법규 준수 상태를 점검하고 근로자의 안전조치 이행 여부를 철저히 관리해야 합니다.",
+     "tags": [
+      "산재포상금",
+      "법령개정",
+      "안전일터"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00",
+     "deadline": "2027-01-28"
+    },
+    {
+     "id": "9234f461ab68f3d3",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5NUZhaDJRUWpVdHRpbkhuemJqVTBTN1ZmVXNyc1lHb3FJaFhkVU40MWY5ZjZZRU5VVnNXQnpqQV9YNjJkT1dZNnhJWGswNDRoWHk2ZXEtNHc3RnlTeXozStIBeEFVX3lxTFBmRThwQ0dteDBzQWx3MVlFQ21NRjhMUHhINjRXV3lzcEZKUGJGNFo2SFVYLVpoZ1NLeTF3ZEhmM2VQYVhDRGVGUTlwbXptaDhXc0dvMWxVVVJNamRKcGFnNWZNQUJwWVJmLWJYWVAzbW5KUHc0d1JQSQ?oc=5",
+     "title": "산재 위험 신고 포상금제 시행…중대 법령 위반 500만원",
+     "summary": "중대 법령 위반 및 산재 위험 요소를 신고하는 근로자 등에게 포상금을 지급하는 제도가 새롭게 도입됩니다.",
+     "point": "사내 작업 중지 대상 요인이나 안전 수칙 위반 사항이 발생하지 않도록 현장 점검을 강화해야 합니다.",
+     "tags": [
+      "산재위험신고",
+      "포상금제도",
+      "산업안전보건법"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "7b520cc6e87df4d8",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Rb01vM1JJZVFFOG94Vk5xd3N2b1JjZEtmVnhRVmJUNGJ3dldwV2d1elozdDhfRVd1NzZCMTB4Tkdrb2FyNFJBdkxvSVZCS1U5aFNkT1F3?oc=5",
+     "title": "'이것' 신고하면 5만원부터 최대 500만원까지 받아요…내년부터 시행",
+     "summary": "내년부터 특정 안전 위반 행위 및 위험 요소 신고 시 최소 5만 원에서 최대 500만 원까지 포상금이 지급됩니다.",
+     "point": "현장의 잠재적 위험 요소를 사전에 발굴하고 개선하여 신고로 이어지지 않도록 예방 활동을 강화해야 합니다.",
+     "tags": [
+      "신고포상금",
+      "안전관리",
+      "제도변화"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "498499dff85e49cb",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "CBC뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91dXhJNTRzVE1pNFZKcmV1S2htYk9aM014MlN4OHJUSDJOUzRTMHNUSG9qdmdPb2VBU3NQaTJYeFlnajF3RzhhLWJueWFkTmk0ajZXZjNwdThaRTh5cmpMcXBJMTd3YzQ?oc=5",
+     "title": "'안전일터 포상금' 내년 1월 28일 시행…중대재해 위험 신고에 5만~500만 원",
+     "summary": "중대재해 위험 요소를 신고하는 이들에게 포상금을 지급하는 안전일터 포상금 제도가 내년 1월 28일부터 시행됩니다.",
+     "point": "근로자가 위험 상황을 외부 신고하기 전에 사내 건의 채널을 통해 시정될 수 있도록 소통 창구를 정비해야 합니다.",
+     "tags": [
+      "안전일터포상금",
+      "중대재해",
+      "시행일정"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00",
+     "deadline": "2027-01-28"
+    },
+    {
+     "id": "d6a75ea01f138220",
+     "cat": "notice",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "고용노동부 보도자료",
+     "url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20464",
+     "title": "국민의 눈으로 중대재해를 예방합니다 “안전일터 포상금” 세부 기준 담은 고시 제정안 행정예고",
+     "summary": "중대재해 예방을 위한 안전일터 포상금의 세부 기준을 담은 고시 제정안이 행정예고되었다.",
+     "point": "신설되는 안전일터 포상금 제도의 세부 요건을 미리 파악해 두세요.",
+     "tags": [
+      "고용노동부",
+      "중대재해예방",
+      "행정예고"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "1dd035a75b69cb27",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "금강일보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFUWlwUWpfc3VVT05vQ0ZkLTdyQ2VBTGc4dW9KeFpsYXRrbXd1bnNIdlBFWHp1Q3BDSXByMGxQdWN6NWZwY0hkWE1tcTdkNVZoaHUxR2lsOWdEUGhHNmY1QkY2OTVNcmFkTEE?oc=5",
+     "title": "노동부 천안지청, 공동주택 휴게시설 불시점검 ··· 위반 사업장 과태료 1600만 원",
+     "summary": "고용노동부 천안지청의 불시 점검 결과 휴게시설 설치 규정을 위반한 사업장에 과태료가 부과되었습니다.",
+     "point": "사업장 내 휴게시설 위치, 온도, 조명 등 필수 요건이 규정에 맞게 유지되고 있는지 확인하세요.",
+     "tags": [
+      "충남",
+      "휴게시설",
+      "점검"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "91fb6546c8a6a20b",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-22",
+     "source": "매일노동뉴스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTVVhtQjdwOW93dmt0SjBnMEhIRkV1aTBZdVVpclJiQzhYdTctbHM3Q2xhVi04blB0Z1F6ekJwYUFrQXhiYlphWTZJd2JPdV9DM2F4S0g2RDk4VzNBc0FlYnV3b0VhRk96M0J0RURSSmY?oc=5",
+     "title": "안전조치 위반·산재은폐 신고시 포상금 최대 500만원",
+     "summary": "안전조치 위반 행위나 산재 은폐 사실을 신고할 경우 최대 500만 원의 포상금을 지급하는 제도가 추진됩니다.",
+     "point": "은폐 소지가 없도록 정확한 산재 보고 체계를 확립하고 현장 안전조치 이행 상태를 철저히 관리해야 합니다.",
+     "tags": [
+      "산재은폐",
+      "안전조치",
+      "포상금"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "2c1547dca79692e9",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "잡포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JX2J5b3M5ck9uTWlMalY5b0NNMVFPR1Z2VzlzTlFKYldkb2ZtMTRtQXIyaHp1NkthOE9mSlNOZjZsdE4zTGRQMWRYMllDM29PdEFOZ2dveFR2b3BuT29VQWRRVVJBczN2cjZrN2t30gFyQVVfeXFMTU56Q2NXSUpEcWpiMGh3SVVPU2VFZ192UmhucXJRd3RGNXo3bkJaQ1g5ZUp6ay1JQnZnblNjUWoxTm92WTlBU2ctYzNxUVR1S2hWSFVGWHVoUWc5aF80RlFDVkNCNEthRkhXbmdGTjhzUTRR?oc=5",
+     "title": "한국서부발전, 김포발전본부 보건관리자 1명 채용",
+     "summary": "한국서부발전 김포발전본부에서 보건관리자를 채용합니다.",
+     "point": "",
+     "tags": [
+      "경기",
+      "보건관리자채용",
+      "한국서부발전"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "8a8698064b64f493",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "아웃소싱타임스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wLVhTN242dkVRWHZmSHJwdTdXWUNqWUFxcF9QV0NDV19kQ09Ldk1yNVhERXdrRDd2cTM4OVNCdGFIVnZvTWlQTzRFclc2c0h1UkRIb0hBQWJOTl9yWVROb3Q5NzFzNnBqTXMyZmF5a05sQQ?oc=5",
+     "title": "[노동뉴스] 급식·돌봄·청소업 안전관리 강화...위험성평가에 성별 특성 반영 제안",
+     "summary": "급식, 돌봄, 청소 등 직종의 안전관리 강화를 위해 위험성평가 시 성별 특성을 반영해야 한다는 제안이 나왔습니다.",
+     "point": "위험성평가 실시 시 현업 근로자의 신체적·성별 특성에 따른 유해·위험요인이 제대로 반영되었는지 살펴보세요.",
+     "tags": [
+      "전국",
+      "위험성평가",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "b0e688f5e854129b",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "뉴스후플러스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CbUlSOEQ1MDdUWWFQcWx4SUkzc0FleTB2Qlo2MzQ4VGJsbG8xMzFLNDNhMEFFUnoyMU5QWWFmMWxKYllrQ3FSZ21PSExrV0VCZWJwQUtRNUhWamp2N2lueTY4aWRNV2pUQjlVdVJn?oc=5",
+     "title": "급식·돌봄·청소 현장 위험도 따로 살핀다…성인지적 산재 예방 제언",
+     "summary": "급식, 돌봄, 청소 등 현장별 특성을 고려한 성인지적 산재 예방 체계 마련의 필요성이 제언되었습니다.",
+     "point": "현장 근로자의 직종별 특성과 성별 특성을 고려한 위험성평가 및 산재 예방 대책을 점검하세요.",
+     "tags": [
+      "산재예방",
+      "위험성평가",
+      "여성근로자"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "912381a04d86a014",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "광역행정신문",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBlQ3llOFJMUmZfOFlKdFVYQ3hfQTFHejc5ODdFRGNZc2cwVDlLOHpaX01VX0lESmI1UUtLWFNOUmNoa1c2?oc=5",
+     "title": "고용노동부,내년부터 산업안전보건법 위반행위 신고 시 포상금 지급",
+     "summary": "고용노동부가 내년부터 산업안전보건법 위반 행위 신고 시 포상금을 지급하는 제도를 시행합니다.",
+     "point": "사내 산업안전보건법 위반 소지가 있는 요소를 사전에 점검하고 개선하여 법 위반 리스크를 예방하세요.",
+     "tags": [
+      "산업안전보건법",
+      "포상금",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "3d15256e30a274ff",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "국민뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE51VE9SZUVKUXZUaG5QZUFxMjZyMkRzR3F0YWI4NDZVcm9ONlBvNDYzYTgtdXVVR2NkQUl5Qk12REc1S01QRHlHQ0FB?oc=5",
+     "title": "국민 안전 대한민국 구현 `안전일터 포상금` 고위·중대 위반 신고 500만 원 내년 전폭 시행",
+     "summary": "고위 및 중대 산업안전보건법 위반 행위 신고에 대해 최대 500만 원의 포상금을 지급하는 안전일터 포상금 제도가 내년부터 시행됩니다.",
+     "point": "현장의 안전기준 준수 여부를 철저히 확인하고 법 위반 사항이 발생하지 않도록 관리하세요.",
+     "tags": [
+      "산업안전보건법",
+      "안전일터포상금",
+      "법위반신고"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "adf34b96be214962",
+     "cat": "fund",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "기계설비신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cWN5X3RHY24yZ3dfWXM2eWNjanc1R2J5cTdrUmRnSW1qX19jdHQzRy01bG8yQW9CbmswX2NUVHMxSDdldTdnb21EeW9RQ1l3b19HNjFWaFBtOWl4Ni1tU093YUpXUkM4VDQ1cA?oc=5",
+     "title": "산업안전보건공단, 내년 초소규모 건설현장 기술지원에 180억원 투입",
+     "summary": "산업안전보건공단이 내년 소규모 현장의 안전 기술 지원을 위해 막대한 예산을 투입할 예정입니다.",
+     "point": "소규모 사업장의 경우 공단의 기술지원 사업을 적극 신청하여 안전 역량을 보완하는 데 활용해야 합니다.",
+     "tags": [
+      "전국",
+      "기술지원",
+      "안전보건공단"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "80e49facfbfcd4cb",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "서프라이즈뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMmM1emdVUEJfbXQwdHE0SFdTNkp3THB1V2xWVW5IenJPN1k4eGhtdnBmWU9waFFaeGQzT2UxUDAtRFNnaThCRHRJdVpqZEpMM2R5Q3R6VjVXMEE5d2Q4UFlFMnJmckY4d0NSdW53?oc=5",
+     "title": "회사·구청 함께하니 절반 금연 성공… 강남구 사업장 금연펀드 성공률 47.4%",
+     "summary": "지자체와 기업이 협력하여 추진한 사업장 금연 지원 프로그램이 절반 가까운 성공률을 기록했습니다.",
+     "point": "사내 보건관리 시 지자체 보건소와 연계한 금연 프로그램 등 임직원 건강증진 캠페인을 적극 도입해 볼 수 있습니다.",
+     "tags": [
+      "서울",
+      "금연지원",
+      "건강증진"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "61f4e8b65dc849ed",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1OVWNSOExPdWtfWS1wUUN2Nl9XQS1SVzVKOWxKSldKc0NYV1R0NUpwOGpKRTFjaFc1dWlGdUdKVUtUWUswcXJmTkE1MlF1YVNx?oc=5",
+     "title": "강남구, ‘2026년 사업장 금연펀드’ 금연 성공률 47.4% 달성",
+     "summary": "구청과 사업장이 손잡고 진행한 금연 지원 사업을 통해 높은 금연 성공률이 달성되었습니다.",
+     "point": "근로자의 생활습관 개선을 위해 외부 보건기관과 협력한 건강증진 프로그램을 운영하는 것이 효과적입니다.",
+     "tags": [
+      "서울",
+      "금연펀드",
+      "보건사업"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "96440ecaf2b15d88",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "자치의정브리핑",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqdDNNemZkbm9HQ201bktHbXdQVHBkai1TNTJFTldXNlZKT1Y5NW9DTTlYMWkxR2Rqc2FnRlhybDJUZ3lkX19tLU1SUXJlalVJYjdTV0l4MndNOXVUeWJJ?oc=5",
+     "title": "검단구, 출범 첫해 산업재해 0건…2027년 중대재해 예방 16개 과제 추진",
+     "summary": "인천 검단구가 출범 첫해 산업재해 제로를 달성한 데 이어 2027년 중대재해 예방을 위한 16개 과제를 추진합니다.",
+     "point": "지자체의 중대재해 예방 정책 방향을 참고하여 사업장 내 안전보건 관리 체계를 점검하세요.",
+     "tags": [
+      "인천",
+      "중대재해예방",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "f51f482bf7588dac",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "충청매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54OWdaT3lzMHh4VFJ0RlpQZXY4OFZWdXN3TXR6R2hUY2EyZzZNWFNRVXhvVVdqbktaWUFGVHJCZ05HTFhaRHBLSmc1Z2phbE0ybzFFUXl5WnZ6WUlUa1hmeVVZQ2c3T3dTWkE?oc=5",
+     "title": "충남 4개 기업, 근로자 건강증진 우수사업장 선정",
+     "summary": "충남 지역 4개 기업이 근로자 건강증진 우수사업장으로 선정되었습니다.",
+     "point": "우리 사업장도 근로자 건강증진 프로그램 운영 실적을 점검하고 우수사업장 인증 지원을 검토해보세요.",
+     "tags": [
+      "충남",
+      "건강증진",
+      "우수사업장"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "797a6cd64db233a0",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV1lscE9BY0VOQjZ1NnBDYkszRGNsYjlxcnhvMHM3ZW1YejE3b2ZsQXlZd1czTWxrSHNRdGFMeWFGdm13UnEtNnhKNEUyVE91R3didXhOMXF4ZXFLbVhlWGhhcDRpMjh4YmxTWGNRZHA?oc=5",
+     "title": "현대차 아산공장 등 4곳 근로자 건강증진 우수사업장 선정",
+     "summary": "현대자동차 아산공장을 포함한 4개 사업장이 근로자 건강증진 우수사업장으로 선정되었습니다.",
+     "point": "사내 건강증진 활동 우수사례를 벤치마킹하여 보건관리 프로그램에 반영하세요.",
+     "tags": [
+      "충남",
+      "건강증진",
+      "우수사업장"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "1932f4df60c9f732",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "안전신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUUNGa0JzRUhQTW1HZnFRaUVURmFkSFBMMTJENEF2X0I5QW1vVHJXdS1VM3NTU2dUdEMzeDJENV9IMkl3dmhVeUw1OGZZUFVxd3p6Sk1VNEZ2NE1mOTZMV3d3dm1EeFZyRzVWb2VGbUE?oc=5",
+     "title": "안전한일터위원회 출범 목전... “취약 노동자 대표성·회의록 공개해야”",
+     "summary": "안전한일터위원회 출범을 앞두고 취약 노동자의 대표성 확보와 회의록 공개 등의 개선 요구가 이어지고 있습니다.",
+     "point": "사내 산업안전보건위원회 운영 시 다양한 현장 노동자의 의견 수렴과 투명한 회의록 관리를 준비해야 합니다.",
+     "tags": [
+      "안전보건위원회",
+      "노동자참여",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "5d454d292326e463",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGWWFpa2h3ZzZqT3EwT1AtLVM3aWF5dDJNam5Rc0p0N3g1Nk00S3p4S0REME9GSHRCdk5rSTRIa29lVlhZa0hpQU01MXFfX2JsQTVHeE5XaF9wOFBTS091WWwyaTIyem1EbDFibXFB?oc=5",
+     "title": "산재 위험 신고하면 5만~500만원…신고 몰리면 감독관 부담 우려",
+     "summary": "산재 위험 신고 포상금 도입으로 신고 활성화가 예상되는 한편, 행정 및 현장 감독의 부담이 커질 수 있다는 우려가 제기됩니다.",
+     "point": "정부 지도·점검에 대비해 사업장 내 법 위반 요소가 없는지 자체 점검을 강화해야 합니다.",
+     "tags": [
+      "산재신고",
+      "감독대비",
+      "안전규제"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "6304c2a160159056",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wWTBsN21VRkhhc2tuUzlwRF9VVlpjTl84SWN1X1NsNFprM1lud0UybGdzUjlPam0zekpGOXZNMDBnZlNJX193NWIzSFJ1ZWVp?oc=5",
+     "title": "함안군, 4분기 산업안전보건위원회서 ‘2027년 산업재해 예방 종합계획’ 심의",
+     "summary": "지자체 산업안전보건위원회에서 내년도 산업재해 예방 종합계획을 심의하고 관련 대책을 논의했습니다.",
+     "point": "지역 내 지자체의 산업재해 예방 기조에 발맞추어 사업장별 연간 안전보건계획을 점검해야 합니다.",
+     "tags": [
+      "산업안전보건위원회",
+      "재해예방",
+      "지자체정책"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    },
+    {
+     "id": "f800d5798ddd968b",
+     "cat": "case",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "국제신문",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUZBVmJNU2psbS1vRVhtdGdMQXFSY0pMZW5XSkFZUTd4VXgzYXhsSU1IY0ViS2pXMko1RTRVd2M5U1BvMTkwcm9jTXFCRVI1aTBMZFE5TDItTEFaWWdZRnNPaF9tLVNJdFZRWjhndElzLXNiaWJtMldKNU5KZW1Ka0V0NnVKOWtUbWRhSUZ3?oc=5",
+     "title": "‘작업환경 논란’ 울산 배터리업체 노사, 근로자 건강보호 조성 최종 합의",
+     "summary": "작업환경 문제로 갈등을 빚던 배터리 제조업체 노사가 근로자 건강보호 체계 조성을 위해 최종 합의에 이르렀습니다.",
+     "point": "유해인자 취급 사업장에서는 노사 간 소통을 통해 작업환경 개선 및 건강보호 조치를 지속적으로 마련해야 합니다.",
+     "tags": [
+      "울산",
+      "작업환경",
+      "근로자건강보호"
+     ],
+     "addedAt": "2026-12-24T03:00:14+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-24T03:00:14+00:00"
+  },
   {
    "date": "2026-12-23",
    "items": [
