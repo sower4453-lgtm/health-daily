@@ -1,6 +1,310 @@
 {
- "updatedAt": "2026-12-24T03:00:14+00:00",
+ "updatedAt": "2026-12-25T02:53:45+00:00",
  "days": [
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "886b258c1926d85e",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "한국신용신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84VUFXTURrRENVVUNvTU5DR0hrS1hCNHpOT1c5VFUzSkJycFNfdVhTTXNTaFJIV3l5V21BOGRJZGp5V0dxWTJmYjVpM0Qydzg1X21EZERSNGNzcU8xZTgtT3V1UU5PQTJmWVVN?oc=5",
+     "title": "제조·운수 200명 사업장 안전관리자 전담 의무화…위탁 금지",
+     "summary": "제조업 및 운수업 분야에서 일정 규모 이상 사업장의 안전관리자 전담 의무화와 위탁 금지가 추진됩니다.",
+     "point": "사업장 규모별 안전관리자 선임 및 전담 배치 규정 변화에 대비하여 법적 기준을 재확인해야 합니다.",
+     "tags": [
+      "안전관리자",
+      "법령",
+      "제조업"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "7fe3f7ab575ab92e",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "사례뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FMUZIcXFHQ3gxT3RHNWFWMG5GOVdQLWVWelBveEU4SElHRGx6b0JuMTExWW1MRngtWWNSOUxFVHhiWDBnOTlnRUl2enA4SXNTQkFZR3lFYlFmNG5QeGNBbzFtOWVYbEpzeTN5R9IBb0FVX3lxTE1yNkg2QWk4TnZNSEttTDVNYmp4dktodGEtYW5aQ0RQNUJEX0xfZXhNVlhHOTV2Ml9mWVlleEN4ejJKNUZpWnpCMEdQNWNmZVdJY1lYV2IzRURuZ18xc2htWkJaQWpwR3RMMXA3V3FXbw?oc=5",
+     "title": "추락 방지 없는 작업 신고에 50만원 추진, 회사는 신고 뒤 무엇을 겪나",
+     "summary": "추락 방지 조치가 미비한 작업장에 대한 신고 포상금 추진과 관련하여 기업이 직면할 수 있는 영향과 대응을 다룹니다.",
+     "point": "추락 위험 요소를 사전에 철저히 점검하여 안전관리 위반 사례가 발생하지 않도록 대비해야 합니다.",
+     "tags": [
+      "추락방지",
+      "산업안전법"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "5ae7cc0dbf03db73",
+     "cat": "case",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "이지경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ROGdOQmowS1lGNDJMNi1makg5MmZKYjVqTVYteFlKLTh3RnN0MWw0b3BaNWFnWlBXblNVZEZYYkJXYkM5YmpkaEU0UFRETjIxcDB6b3dRVmNGSC1acVNLenh4M29WaGxjZHIxeTNR?oc=5",
+     "title": "현대건설, 에코델타시티 사고 6개월 만에 중대재해 판정…안전관리 책임 도마",
+     "summary": "건설현장 사망사고 발생 6개월 만에 중대재해 판정이 내려지며 기업의 안전관리 책임이 도마 위에 올랐습니다.",
+     "point": "유사 공정에서의 중대재해 발생 요인을 분석하고 현장 안전보건 관리체계를 재점검합니다.",
+     "tags": [
+      "중대재해",
+      "안전관리"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "6611a9e282acd2b6",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "포커스경제",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96QmZIRGVjYU5aUlh3NEdIMEhFdVZvMXcxeFptU1NIRlhKMmgzWFNzM192Q09EX1ZzRHhFY014Wm9Xci16UkZkUjlRZ0lxYTMtT0d6MUNPMW5GRUhYU2kxSXlBX2JKRlpxdjFUR1JR?oc=5",
+     "title": "안전일터 포상금 제도 시행…산업안전 위반 신고 시 최대 500만 원",
+     "summary": "산업안전 위반 사항을 신고하면 최대 500만 원을 지급하는 안전일터 포상금 제도가 본격 시행됩니다.",
+     "point": "현장의 안전수칙 이행 상태를 철저히 관리하여 위반 신고를 예방해야 합니다.",
+     "tags": [
+      "안전일터",
+      "산업안전"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "bfcbd92cd1a4bdcb",
+     "cat": "fund",
+     "imp": 3,
+     "date": "2026-12-24",
+     "source": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04aUo4UG95cWl0aXpKc1dwaG5BSGxCYnVhSDZyUjJkV216LTVVeEFpeDVuVTFWZWZRYkh6cmxLMUl0bUJ1bTk3TzFaRWVqT252VXlwNDFqdVhpdHRfbkFET2lobm9wc2wwUjVqNDdJeVlKV3hrVFE?oc=5",
+     "title": "[정부지원사업] 고용노동부, 대·중소기업 안전보건 상생협력사업… 2027년 1월 6일까지 신청",
+     "summary": "고용노동부에서 주관하는 대·중소기업 안전보건 상생협력사업의 참여 신청이 마감됩니다.",
+     "point": "정부 지원 사업을 활용하여 중소협력사의 안전보건 역량을 강화하는 방안을 검토합니다.",
+     "tags": [
+      "전국",
+      "정부지원",
+      "상생협력"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00",
+     "deadline": "2027-01-06"
+    },
+    {
+     "id": "d4ffe87cd78ff737",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "한국방송뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrQ0dhWWJBeWNvak1VeUh1bUViajBlUDU3dFQ3enBmZEt5VjZVTnpUWEtIQTd2czFpTnl0el9BZ3RLZ0JoZXQ4TVlWc1VCU085SnBDSjFqbzN4QkRQRHc?oc=5",
+     "title": "'안전일터 포상금' 내년 시행…고위·중대 위반 신고 500만 원",
+     "summary": "고위험 및 중대 산업안전 위반 행위를 신고할 경우 최대 500만 원의 포상금을 지급하는 안전일터 포상금 제도가 내년에 시행됩니다.",
+     "point": "사내 안전보건 법규 위반 사항이 없는지 현장을 철저히 점검하고 개선해야 합니다.",
+     "tags": [
+      "안전포상금",
+      "법령개정"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "dc9f3f7b1dcd110e",
+     "cat": "law",
+     "imp": 3,
+     "date": "2026-12-23",
+     "source": "안전저널",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uN1poaDhFQ2F1S2tIRHBmLVRlbm5hUEw5YWlSQXY0VmdVc2M2SkZjaDRudnZLLWZ3Y2ZsYlBsQkhkcm5hRFdJcWl0ZEcyeEx6RzJlaGtnQ1pQdG1jQ2kxQTdLbzd5TVU?oc=5",
+     "title": "산재 위험 신고 포상금 지급기준 마련...중대 법령 위반 신고에 500만원",
+     "summary": "중대 법령 위반 행위에 대한 산재 위험 신고 포상금 지급 기준이 구체적으로 마련되었습니다.",
+     "point": "근로자 신고에 대비하여 사업장 내 법적 안전기준 준수 여부를 상시 모니터링해야 합니다.",
+     "tags": [
+      "산재예방",
+      "신고포상금"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "1414d6d4d80bd032",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "중부매일",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lckhjMG5jWVp6WXdKbENrbUxUQnFRRlo2Q1RCbTdzRmFvNmt5TER0cTZWcEtvRGs1YW9yb194ajV1ZUdDYkxIcVNwdDNWUEZGNzZaeXd0ZV9vaklWSEhyR1J1QWRzWE1NS1HSAW5BVV95cUxONlBUWkNQX0lSUmU2T0Z0NzVnV2FZUTZwaTE4ZnltMTFiaWZraTcwYy10WTB4TnFEUHRsa0l4bDU3WndLWnlzSzNwVjA4N3NIQWxQeG9uWXl1YVJyTWpNZ1ZJc2EtNi1uWk5OVnBZQQ?oc=5",
+     "title": "법이 닿지 않는 영세 일터 메웠다…단국대병원·충남도가 짠 ‘지역 산업안전망’",
+     "summary": "단국대병원과 충남도가 협력하여 영세 사업장을 위한 지역 산업안전망을 구축했습니다.",
+     "point": "소규모 사업장의 취약 노동자 건강 보호 및 안전망 구축 사례를 참고합니다.",
+     "tags": [
+      "충남",
+      "산업안전망",
+      "직업병예방"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "fafdb9ce6fc31f58",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lbFpaUmFkbWZTQ3BobDlvVkxpTnFITGVVTktFVWpHRE56czdXcFhPcTR6Wm5yaDd4V0dDRGNDUUplQmtuT3RCYW84NnNYOXVqcFlyVUZ6RTNlZw?oc=5",
+     "title": "한국공항공사, 김포공항 옥외 근로자 600여명에 한파 대응 지원",
+     "summary": "한국공항공사가 김포공항 옥외 근로자를 대상으로 한파 대응 지원에 나섰습니다.",
+     "point": "한파 대책 기간 동안 옥외 작업자의 저체온증 및 한랭질환 예방 조치와 방한용품 지급 상태를 점검합니다.",
+     "tags": [
+      "서울",
+      "한파대응",
+      "한랭질환"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "4283128da985e417",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJMS1sbEpZbkpLWFFmSEFFS1ZVaV90WmVyT3JJOE44Y0xjbTJwRElsTUhPZHg4c2lrV1drd0FOSnNPdDJ4SkNOdEFGTnQwZkZRTjkwVHhhd29WTXk3eWNFVTV0M1J3em9m?oc=5",
+     "title": "서울시설공단, 공사장 근로자 휴게시설 표준모델 24일부터 배포",
+     "summary": "서울시설공단이 공사장 근로자를 위한 휴게시설 표준모델을 마련해 배포했습니다.",
+     "point": "사내 현장 휴게시설 설치 및 운영 시 법적 기준과 표준모델 지침을 참고하여 개선합니다.",
+     "tags": [
+      "서울",
+      "휴게시설",
+      "근로환경"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "7a251839d5887b64",
+     "cat": "notice",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "코리아 이슈저널",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BN002TTk3SjlmLTVvd1RsZkd2aFVDdmtkSEl6NEJCdGxIRW9SMXdjclNPMk91RTRPT0IwUmo4SVhyeWtQMDFsTmZNZl9kOS11VW9XZC1FTENEOEdPUFhDZWRpQmZmOHRDRV95OV9kQ3J3Y0ZUMzhtRHF3RXDSAXZBVV95cUxPcFVHWDZoVzNjTHpZajdfM29oY29xZFV4alBqa1Z3MHQwODVtOEJ6U1YzMGg3eW03ZzZ1QkZVT1N4bEJudy1TWEhIRTUyUTh6WEFQd0VyTXN0amF0d2FGRzF3bC1NVDFwNDRhY1lKTkp0c3BIa2ZR?oc=5",
+     "title": "서울시설공단, 근로자 휴게시설 표준모델 마련해 시공사 지원",
+     "summary": "서울시설공단이 시공사를 지원하기 위해 근로자 휴게시설 표준모델을 마련했습니다.",
+     "point": "근로자 휴게시설 설치 기준에 맞춰 현장 휴게실의 위치, 비품, 냉난방 설비를 점검합니다.",
+     "tags": [
+      "서울",
+      "휴게시설",
+      "건설안전"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "4931552e81a2e718",
+     "cat": "law",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "이뉴스코리아",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56eW1wSEcxUnAxQVJqMEZwUVlva0RJOXJKMUd5U2pKdTQ2N2NmZ3JxVGRjZHpNZHFPV2t5QjlkdUItT2I0dExsNHkwdUhPQ3c?oc=5",
+     "title": "안전일터 포상금 최대 500만 원, 사진 찍고 7일 넘기면 못 받는다",
+     "summary": "안전일터 포상금 제도의 일환으로, 위반 증거 사진 촬영 후 7일 이내에 신고해야 포상금을 받을 수 있는 세부 기준이 적용됩니다.",
+     "point": "근로자의 위반 신고 기한과 기준을 파악하여 사업장 안전 관리에 만전을 기해야 합니다.",
+     "tags": [
+      "안전포상금",
+      "법령"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "c9c82bdf8af123c3",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "일요서울i",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrVWpjUTJwR29nRl9DaFczOURhMmhkRTB3TW9DaHVwQ3E0bXpPbUZaNnlNY1I4dVM3dkZTNnA5Yk1XRTUxNG1GU2tRcHpCaFhPZmxnZEdvQVRodDNwQ3hLS09FYmthOHpWcmZIWFJraw?oc=5",
+     "title": "최저임금 인상·산업안전 규제 강화… 임금·고용·안전 전반에 변화 예고",
+     "summary": "최저임금 인상과 함께 산업안전 규제가 강화되면서 임금, 고용, 안전 전반에 걸쳐 큰 변화가 예상됩니다.",
+     "point": "강화되는 산업안전 규제 동향에 발맞추어 사업장 보건관리 계획을 정비해야 합니다.",
+     "tags": [
+      "산업안전",
+      "규제강화"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "f2741de0647a77b6",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "뉴스미터",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90azBvdWVKeS1LV1RIWWoxcl9UTUlheEgzNThqNVR2ckpFaHM5dV9YMWJsbGZMdlY1djlMVDZNeXdaMm1xTzZVVUNZd3duM09M?oc=5",
+     "title": "예산군, ‘2026년 4분기 산업안전보건위원회 정기회의’ 개최",
+     "summary": "지자체에서 산업안전보건위원회를 개최하여 지역 내 안전보건 현안을 논의했습니다.",
+     "point": "사내 산업안전보건위원회를 내실 있게 운영하여 노사 간 안전 현안을 해결해야 합니다.",
+     "tags": [
+      "산안위",
+      "노사협력"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "0b2adb690eaf5ccc",
+     "cat": "job",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "음성신문",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoUXgxbTN3R01HUzd4bEVJVGdLQzFaalo2VUVGeVBoWHdIMWNrMXFMLURYY0pLazZkUktDLUdHZmVBcmJ2a0dGSWw5RmR1TF9JdzluMDUzdy1qeWY1dU5xVkpUSEM3Q1hUU3kw?oc=5",
+     "title": "음성군농업기술센터, 2027년 농작업 안전관리자 1명 채용",
+     "summary": "음성군농업기술센터에서 2027년 농작업 안전관리자 1명을 채용합니다.",
+     "point": "",
+     "tags": [
+      "충북",
+      "채용",
+      "안전관리자"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "9700f0fa70d7f773",
+     "cat": "info",
+     "imp": 2,
+     "date": "2026-12-24",
+     "source": "고용노동부 정책자료실",
+     "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261201287",
+     "title": "2025년도 근로자 건강진단 실시결과",
+     "summary": "근로자 건강진단 실시 결과 자료가 공개되었습니다.",
+     "point": "자료를 통해 사업장 건강진단 현황을 파악하고 향후 보건관리 계획 수립에 참고합니다.",
+     "tags": [
+      "건강진단",
+      "통계",
+      "고용노동부"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "0d251c899acf150e",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-23",
+     "source": "베스트일레븐",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zRDItWGtFWU5sakJFN1ZRUTNTakhTbkVfYzlfcGpibXFuWTNuWE91OUhpZWl5aEZPMVpXZi1ZTHIyZnZhVFZ4M2YxYU4yQ1kyVHB6Y1MwdmlSWDNJVEVhUE1GRTk1ckxqY1FpVWJ3?oc=5",
+     "title": "안전보건경영 성과 인정받았다… 충북청주 FC 모기업 SMC엔지니어링, 이천 이어 청주도 ‘근로자 건강증진활동 우수사업장’ 선정",
+     "summary": "모기업 SMC엔지니어링이 이천에 이어 청주 사업장도 근로자 건강증진활동 우수사업장에 선정되었습니다.",
+     "point": "근로자 건강증진활동 우수사업장 인증 제도를 참고하여 사내 건강증진 프로그램을 점검합니다.",
+     "tags": [
+      "충북",
+      "건강증진활동",
+      "우수사업장"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    },
+    {
+     "id": "ad58c59290b34ce2",
+     "cat": "news",
+     "imp": 2,
+     "date": "2026-12-22",
+     "source": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oeEVhN2hwTlROSWV5WU1oemRReEY3dHVaUDlmZFZkQUllb1lkZC1wOFdSV0k5bFZvS0h1YUlZYUZmQ2FfMDFSUHpRSXpYZGplLVBoaFo4eWNsQmEtTVlv0gFfQVVfeXFMTmh4RWE3aHBOVE5JZXlZTWh6ZFF4Rjd0dVpQOWZkVmRBSWVvWWRkLXA4V1JXSTlsVm9LSHVhSVlhRmZDYV8wMVJQelFJelhkamUtUGhoWjh5Y2xCYS1NWW8?oc=5",
+     "title": "욕설·성추행도 참아야 했던 학습지교사···‘위험한 현장 벗어날 권리’ 만들기까지",
+     "summary": "학습지교사 등 현장 노동자의 위험한 작업 환경을 거부할 수 있는 권리에 대한 사회적 논의와 변화 과정을 다룬 기사입니다.",
+     "point": "사업장 내 위험 작업 거부권 관련 동향을 파악하고 현장 안전기준을 점검합니다.",
+     "tags": [
+      "노동권",
+      "현장안전"
+     ],
+     "addedAt": "2026-12-25T02:53:45+00:00"
+    }
+   ],
+   "updatedAt": "2026-12-25T02:53:45+00:00"
+  },
   {
    "date": "2026-12-24",
    "items": [
